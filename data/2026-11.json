@@ -609,6 +609,25 @@
   "orgs": []
  },
  {
+  "id": "4ec0537ea563204a",
+  "title": "우수한 수익률에 TDF 설정액도 '껑충'",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ySFFWMnlnUEdHUnRTSkNjWk1jeVVGY2MzOURYZTU2Uk84X25CSEZkQlg1R0dzakIxcnp3WU5Mck5CeWthV2E3d2lqYmNPLWFKYzF1NTlRZjR5cV9FajFLdVRrR1BSeExa0gFuQVVfeXFMTkVTanI0dVNaWnFTbXJrOHQ0d2pYU2hxMktoQ0lJeWJVZnM1NnhrQW5CREUxZlQ5NUNzTVI4Wk5UU0RQSURpb3N3anVic1d2ZEc5VFRiQzZnNFN0Q2tXTGo1VmpSSGpjYmNzXy16V1E?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-11-30T21:55:00+00:00",
+  "collected_at": "2026-12-07T02:03:33.637386+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "수익률"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "b15bf0f47a3f0460",
   "title": "분급제 코앞인데 금융위 수수료 기준 변경 통보…GA 대표 30여명 오는 '1일' 긴급 회동",
   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110749",
@@ -1526,6 +1545,23 @@
   "orgs": []
  },
  {
+  "id": "dd832bfbc7917c70",
+  "title": "스페이스X GPU 연계 금융상품 등장",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Nc1J2TzhsOWhlbEdQMHRKMVZSTlRHUXlBVHBuLXpWRzJPbFFORzRHazJkUDJXLXJMTkR0UGREMjQ5MmNXaVVnU3dGVXBCVXJjYVRGZk5GMEpsdw?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-11-30T09:18:15+00:00",
+  "collected_at": "2026-12-07T02:03:33.637386+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "3456b1b021f2f6b0",
   "title": "NH농협은행, 2027년 ‘초지능·초금융·초격차’ 전략 추진",
   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94137",
@@ -2218,6 +2254,29 @@
   "orgs": [
    "국민건강보험공단"
   ]
+ },
+ {
+  "id": "ef05a3de533321d5",
+  "title": "흥국생명, 로빈과 ‘AI OCR’ 상용화 보험금 접수 자동화 시스템 상용화",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TSVJmR25RbGF0dWxFVVB3bXJYX0dEeDZVSGVsb3Q0czlPWTUxcWVJMDZkTDRCVlVrZDJKX0IzYzFDY0ZkOVg2Rjd0QUxEMFNONmZ0UHlSRV8yalNQOW1YUUpxa3pwUWs?oc=5",
+  "source": "인공지능신문",
+  "source_type": "media",
+  "published_at": "2026-11-30T08:00:00+00:00",
+  "collected_at": "2026-12-07T02:03:33.637386+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "사회·인구·기술 변화"
+  ],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": true,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": []
  },
  {
   "id": "e00aa4fc5cda89da",
@@ -5995,6 +6054,23 @@
   "score": 3,
   "feed_name": "보험저널",
   "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "6259e2dfaae7d5c7",
+  "title": "증안펀드, 오늘부터 자금 납입…규모도 추가 확대키로 [종합]",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JWFBDTmI5ZXdhMFR4ZjA5S1dEVWJzbHpKMnZSeDdBV1ZpbXVzUTI4SDltRDZzdXJkRTEwS0dlbl9TaktHYlBKZ3I4NjZQQ1UzMnNNbjZ6dHAyQQ?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-11-30T02:24:40+00:00",
+  "collected_at": "2026-12-07T02:03:33.637386+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
   "companies": [],
   "orgs": []
  },
