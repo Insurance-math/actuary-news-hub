@@ -1,40 +1,47 @@
 {
  "last_run": {
-  "started_at": "2026-12-08T06:53:52.242481+00:00",
-  "finished_at": "2026-12-08T06:54:26.080097+00:00",
-  "candidates": 1470,
-  "added": 741,
-  "failed": [],
+  "started_at": "2026-12-09T05:01:52.868543+00:00",
+  "finished_at": "2026-12-09T05:02:29.299054+00:00",
+  "candidates": 1331,
+  "added": 407,
+  "failed": [
+   "주요 경제지·보험",
+   "사회변화·보험",
+   "기관·금융위원회",
+   "손보사·현대해상"
+  ],
   "noted": [
    "금융위원회 RSS"
   ],
   "blocked": {
-   "Vietnam.vn": 1,
+   "Vietnam.vn": 2,
    "VOI.ID": 3
   }
  },
  "sources": {
   "보험매일": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 5
+    "low_relevance": 7
    },
    "filtered": [
+    "정착지원금 보증 막힌다는데…GA, 경력직 영입 부담",
+    "수수료 규제 겹겹이…GA업계, 2028년부터 ‘한파’",
+    "의협 “건보공단 특사경법 본회의 통과 땐 총궐기”",
+    "제주·전남광주 우박에 차량 1천71대 피해 접수",
+    "금감원, 오는 16일 국·실장 인사…내달 8일 팀장급 이동",
     "예보, 가상자산 정보 확보 시 사전통지 배제 가능",
-    "화보협회, 겨울철 전통시장 화재 피해 예방 나서",
-    "판매수수료 추가 규제에 GA업계 비대위…공동 대응 본격화",
-    "에이플러스에셋, 성평등가족부 ‘가족친화기업’ 인증 획득",
-    "수수료 규제 강화…GA 운영 형태별 경영 부담은"
+    "화보협회, 겨울철 전통시장 화재 피해 예방 나서"
    ],
-   "oldest": "2026-12-03T01:46:58+00:00",
-   "newest": "2026-12-08T05:13:04+00:00",
+   "oldest": "2026-12-04T00:33:29+00:00",
+   "newest": "2026-12-09T02:25:32+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -43,17 +50,19 @@
   },
   "보험저널": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 14
+    "low_relevance": 11
    },
    "filtered": [
+    "‘업무정지 갈음 과징금 산정 기준’ 재검토해야… 선량한 설계사 보호하려다 GA 존립 위협",
+    "[팩트체크] 표준해약공제액, 계약체결비용보다 작은 건 아니다… 두 금액 90%이상 거의 동일",
     "AI 가입설계 속도 '초단위' 경쟁…단순 지원 줄며 ‘설계 매니저’ 역할 재편 신호탄",
     "4년 분급하면 \"더 받을 줄 알았는데\"… 단기납종신·경영인정기 기본수수료 ‘10~20% 감소’ 추정치 나왔다",
     "[칼럼] 강제해촉당했다고 수수료까지 포기하지 마라…법원 “해촉 사유 불문한 수수료 미지급 약정 무효”",
@@ -61,12 +70,10 @@
     "GA 비대위 본격 가동…판매수수료 추가 규제 반대 ‘10만명 서명운동’",
     "2027년 '고액보장' 셈법 달라진다…‘10억원 리필’부터 진단비 체증까지 (영상+)",
     "GA 잠자는 고객 DB 깨우는 법…‘동의 공백·고아계약 민원’ 넘어 사후관리로 승부",
-    "‘뱅크 3.0·디지털자산’ 앞세워 중동 정조준…한화금융, 2년 연속 ADFW 출격",
-    "[강관우 칼럼] 낸드 8% 하락에도 D램 상승…삼전·하이닉스, 'AI 신뢰' 회복이 관건",
-    "수수료 개편 불확실성에 GA M&A ‘올스톱’…소규모 법인 인수합병도 줄줄이 지연"
+    "‘뱅크 3.0·디지털자산’ 앞세워 중동 정조준…한화금융, 2년 연속 ADFW 출격"
    ],
-   "oldest": "2026-12-03T07:21:02+00:00",
-   "newest": "2026-12-08T06:45:25+00:00",
+   "oldest": "2026-12-06T11:51:43+00:00",
+   "newest": "2026-12-09T04:45:10+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -75,30 +82,30 @@
   },
   "한국보험신문": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 50,
    "kept": 50,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 18
+    "low_relevance": 16
    },
    "filtered": [
+    "KB국민은행, 초록우산에 1억원 기부… 고객 목소리를 따뜻한 나눔으로",
+    "하나은행, ‘양띠 아기’ 위한 적금 출시 사전 알림 이벤트 개시",
+    "우체국쇼핑 출범 40주년… 지역 농어민과 함께 성장한 공공 유통채널",
+    "은행 공동ATM 8개 지역으로 확대… 금융소외지역 접근성 강화",
     "우체국 알뜰폰, 연말 신규 가입 이벤트… ‘골드바 10g’ 증정",
     "신용회복위원회, ‘지역사회공헌 인정제’ 복지부장관상 수상… 3년 연속 최고 등급",
     "우리은행, ‘통합 AI 거버넌스’ 가동… 위험평가부터 운영 점검까지 한 곳에서",
     "우리은행 ‘우리WON인증서’, 한국인터넷진흥원장 표창 수상",
     "KB금융 ‘별방 수면회’ 성료… 음악과 이야기로 채운 크리스마스의 밤",
-    "신용회복위원회·금융산업공익재단, 신용상승 미취업청년 1074명에 ‘신용개선격려금’ 지급",
-    "무보, 방산 중소기업에 해외 시설 자금 900만 달러 지원",
-    "대산문화재단, ‘제34회 대산문학상 시상식’ 개최… 시·소설·평론·번역 부문 시상",
-    "한화금융, 2년 연속 ‘아부다비 파이낸스 위크’ 참가… 중동 금융시장 협력 확대",
-    "[1160호 장영우의 만평]"
+    "신용회복위원회·금융산업공익재단, 신용상승 미취업청년 1074명에 ‘신용개선격려금’ 지급"
    ],
    "oldest": "2026-12-06T15:00:00+00:00",
-   "newest": "2026-12-08T05:53:39+00:00",
+   "newest": "2026-12-09T04:51:20+00:00",
    "at_limit": true,
    "needs_split": false,
    "gap_risk": false,
@@ -107,9 +114,9 @@
   },
   "금융위원회 RSS": {
    "ok": false,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
    "last_success_at": null,
-   "consecutive_failures": 57,
+   "consecutive_failures": 58,
    "entries": 0,
    "kept": 0,
    "skipped": {},
@@ -124,63 +131,48 @@
    "note": "점검 중(게시판으로 대체 수집)"
   },
   "주요 경제지·보험": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
+   "ok": false,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
    "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 100,
-   "kept": 100,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 27
-   },
-   "filtered": [
-    "[팩트체크] 자동차 사고당해도 이제 합의금 없다?…달라진 보상 기준은",
-    "올스테이트, 잉여자본 기반 주주환원 확대 기대...투자의견 '상향'-캔터 피츠제럴드",
-    "“렌터카가 골프공만한 우박에 부서졌어요”…수리비는 누구 책임?",
-    "[단독]수천만원 주고 설계사 스카우트?..GA, 지급보증 가입 막는다",
-    "GA 이직시장 과열에… 칼 빼든 서울보증",
-    "퇴직할 때 꼭 챙겨야 할 8가지 [컨설팅]",
-    "불이 꺼져도 재난은 끝나지 않는다[내일을 지키는 안전망⑥]",
-    "[고침] 사회([팩트체크] 자동차 사고 당해도 이제 합의금…)",
-    "금융권 특별기여금 15조원 더 걷혀...\"예보료율 낮춰야\"",
-    "금융권 특별기여금 15조원 더 걷혀...\"예보료율 낮춰야\""
-   ],
-   "oldest": "2026-12-02T00:21:26+00:00",
-   "newest": "2026-12-08T05:57:27+00:00",
-   "at_limit": true,
-   "needs_split": true,
+   "consecutive_failures": 1,
+   "entries": 0,
+   "kept": 0,
+   "skipped": {},
+   "filtered": [],
+   "oldest": null,
+   "newest": null,
+   "at_limit": false,
+   "needs_split": false,
    "gap_risk": false,
-   "error": null,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: <url>",
    "kind": "search"
   },
   "주요 경제지·금융시장": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 100,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 61
+    "low_relevance": 67
    },
    "filtered": [
     "'AI반도체 밸류체인 투자' 등 ETF 5종, 신규 상장",
     "'AI반도체 밸류체인 투자' 등 ETF 5종, 신규 상장",
-    "\"원화 강세·엔저 현상에 일본인 한국행도 '그림의 떡' 될라\"",
-    "日 개인용 국채 '5년 2%' 열풍…8개월 만에 작년치 넘었다",
     "[인터뷰] 황점상 쿠시먼 대표 \"부동산 사서 묵혀두면 돈버는 시대 지나\"",
-    "\"연 8% 노린다\"…삼성SRA, 국내 부동산 구조화대출 펀드 '최초' 조성",
-    "'롯데 덕평'도 팔렸다…올해 대형 물류센터 거래 잇따라",
+    "\"원화 강세·엔저 현상에 일본인 한국행도 '그림의 떡' 될라\"",
     "\"위험자산 '1타' 자리 AI에 뺏긴 비트코인…반감기 4년 주기도 끝났다\"[2027 코인 전망④]",
+    "'롯데 덕평'도 팔렸다…올해 대형 물류센터 거래 잇따라",
     "\"삼전 20만·닉스 130만 본전 매물 소화해야\"…연말 급등보다 연초 랠리",
-    "[고침] 경제(JP모건 \"AI투자로 성장혜택…韓 장기성장률 2…)"
+    "[고침] 경제(JP모건 \"AI투자로 성장혜택…韓 장기성장률 2…)",
+    "미래 'TIGER 머니마켓액티브 ETF' 순자산 4조 돌파…석 달새 1조↑",
+    "“하락장에서 가장 비싼 실수는 ‘멈추는 것’”"
    ],
-   "oldest": "2026-12-01T07:00:42+00:00",
-   "newest": "2026-12-08T03:00:00+00:00",
+   "oldest": "2026-12-02T05:30:00+00:00",
+   "newest": "2026-12-09T01:33:00+00:00",
    "at_limit": true,
    "needs_split": true,
    "gap_risk": false,
@@ -188,9 +180,244 @@
    "kind": "search"
   },
   "사회변화·보험": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
+   "ok": false,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
    "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "consecutive_failures": 1,
+   "entries": 0,
+   "kept": 0,
+   "skipped": {},
+   "filtered": [],
+   "oldest": null,
+   "newest": null,
+   "at_limit": false,
+   "needs_split": false,
+   "gap_risk": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: <url>",
+   "kind": "search"
+  },
+  "금융위원회 검색": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
+   "consecutive_failures": 0,
+   "entries": 100,
+   "kept": 29,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 29,
+    "junk_title": 68,
+    "too_old": 3
+   },
+   "filtered": [
+    "[노이즈 제목] 알림마당",
+    "[노이즈 제목] 알림마당",
+    "[노이즈 제목] 보험정책",
+    "[노이즈 제목] 보험정책",
+    "[노이즈 제목] 보험정책",
+    "[노이즈 제목] 보험정책",
+    "카드뉴스 - 홍보자료 - 알림마당",
+    "[노이즈 제목] 알림마당",
+    "[노이즈 제목] 보험정책",
+    "[노이즈 제목] 보험정책"
+   ],
+   "oldest": "2021-03-11T20:44:42+00:00",
+   "newest": "2026-12-09T03:25:18+00:00",
+   "at_limit": true,
+   "needs_split": true,
+   "gap_risk": false,
+   "error": null,
+   "kind": "search"
+  },
+  "금융감독원 검색": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
+   "consecutive_failures": 0,
+   "entries": 18,
+   "kept": 12,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 12,
+    "junk_title": 1,
+    "too_old": 5
+   },
+   "filtered": [
+    "[노이즈 제목] 보험모집질서 위반신고",
+    "Ajupack/Audit Report/2026.12.08 - DART - Repository of Korea's Corporate Filings",
+    "Hana Securities/Prospectus (Shelf Registration)/2026.12.08 - DART - Repository of Korea's Corporate Filings",
+    "DAISHIN SECURITIES/Prospectus (Shelf Registration)/2026.12.03 - DART - Repository of Korea's Corporate Filings",
+    "Supplements to the Universal Shelf Registration Statement - DART - Repository of Korea's Corporate Filings",
+    "SK SECURITIES/Prospectus (Shelf Registration)/2026.12.03 - DART - Repository of Korea's Corporate Filings",
+    "KB SECURITIES/Prospectus (Shelf Registration)/2026.12.08 - DART - Repository of Korea's Corporate Filings",
+    "Supplements to the Universal Shelf Registration Statement - DART - Repository of Korea's Corporate Filings",
+    "DAISHIN SECURITIES/Prospectus (Shelf Registration)/2026.12.03 - DART - Repository of Korea's Corporate Filings",
+    "Supplements to the Universal Shelf Registration Statement - DART - Repository of Korea's Corporate Filings"
+   ],
+   "oldest": "2017-03-05T11:01:54+00:00",
+   "newest": "2026-12-09T01:10:02+00:00",
+   "at_limit": false,
+   "needs_split": false,
+   "gap_risk": false,
+   "error": null,
+   "kind": "search"
+  },
+  "자동차보험": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
+   "consecutive_failures": 0,
+   "entries": 49,
+   "kept": 45,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 11
+   },
+   "filtered": [
+    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
+    "자보 학생들이 개발한 혁신적인 3D 프린터로 지지 구조물 무용화",
+    "캐시카이(J11) 종합정보",
+    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "마이바흐 S-클래스(X222 F/L) 종합정보",
+    "경찰, 안민석 교육감 허위사실공표 등 3건 불송치...국회 위증 고발 건 남아",
+    "“아이고! 내 목·허리야”…돈 더 달라고 떼쓰던 ‘나이롱환자’ 철퇴 맞나? [수민이가 궁금해요]"
+   ],
+   "oldest": "2026-12-02T07:24:18+00:00",
+   "newest": "2026-12-09T00:25:19+00:00",
+   "at_limit": false,
+   "needs_split": false,
+   "gap_risk": false,
+   "error": null,
+   "kind": "search"
+  },
+  "자동차보험·제도": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
+   "consecutive_failures": 0,
+   "entries": 42,
+   "kept": 42,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 22
+   },
+   "filtered": [
+    "[최수영의 과실비율 구조보기] 정체 고속도로 진로변경 차량 추돌… 법원 “4:6 책임”",
+    "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
+    "LA 두 자녀 보육비 월 3142불, 렌트비 추월",
+    "“치매 한방 치료 과학적 근거 쌓는 중… 환자들의 ‘지푸라기’ 되어 줄 것”",
+    "\"1년 렌트비 지원해주겠다\"…신축 단지 상가 여전히 공실",
+    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "가고 싶은 정비업체 고수했다가…수리비·렌트비 일부만 보상",
+    "[신간] 수의한약사용설명서 : 한종현",
+    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "카이엔(957) 종합정보"
+   ],
+   "oldest": "2026-12-02T08:03:03+00:00",
+   "newest": "2026-12-09T01:51:03+00:00",
+   "at_limit": false,
+   "needs_split": false,
+   "gap_risk": false,
+   "error": null,
+   "kind": "search"
+  },
+  "기관·금융감독원": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
+   "consecutive_failures": 0,
+   "entries": 100,
+   "kept": 100,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 1
+   },
+   "filtered": [
+    "금감원, 오는 16일 국·실장 인사…내달 8일 팀장급 이동"
+   ],
+   "oldest": "2026-12-03T02:41:20+00:00",
+   "newest": "2026-12-09T04:45:10+00:00",
+   "at_limit": true,
+   "needs_split": true,
+   "gap_risk": false,
+   "error": null,
+   "kind": "search"
+  },
+  "기관·금융위원회": {
+   "ok": false,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "consecutive_failures": 1,
+   "entries": 0,
+   "kept": 0,
+   "skipped": {},
+   "filtered": [],
+   "oldest": null,
+   "newest": null,
+   "at_limit": false,
+   "needs_split": false,
+   "gap_risk": false,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: <url>",
+   "kind": "search"
+  },
+  "기관·보험개발원": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
+   "consecutive_failures": 0,
+   "entries": 56,
+   "kept": 56,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 1
+   },
+   "filtered": [
+    "연탄 나눔부터 보이스피싱 예방까지…금융권, 연말 온정 나눔"
+   ],
+   "oldest": "2026-12-02T05:33:00+00:00",
+   "newest": "2026-12-09T04:34:03+00:00",
+   "at_limit": false,
+   "needs_split": false,
+   "gap_risk": false,
+   "error": null,
+   "kind": "search"
+  },
+  "기관·손해보험협회": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
+   "consecutive_failures": 0,
+   "entries": 67,
+   "kept": 67,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 1
+   },
+   "filtered": [
+    "화보협회, 겨울철 전통시장 화재 피해 예방 나서"
+   ],
+   "oldest": "2026-12-02T08:12:48+00:00",
+   "newest": "2026-12-09T04:50:17+00:00",
+   "at_limit": false,
+   "needs_split": false,
+   "gap_risk": false,
+   "error": null,
+   "kind": "search"
+  },
+  "기관·생명보험협회": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 64,
    "kept": 64,
@@ -200,263 +427,8 @@
     "low_relevance": 0
    },
    "filtered": [],
-   "oldest": "2026-12-01T07:00:00+00:00",
-   "newest": "2026-12-08T06:36:45+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "금융위원회 검색": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 100,
-   "kept": 27,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 27,
-    "junk_title": 69,
-    "too_old": 4
-   },
-   "filtered": [
-    "[노이즈 제목] 알림마당",
-    "[노이즈 제목] 알림마당",
-    "[노이즈 제목] 보험정책",
-    "[노이즈 제목] 보험정책",
-    "[노이즈 제목] 보험정책",
-    "[노이즈 제목] 보험정책",
-    "[노이즈 제목] 보험정책",
-    "[노이즈 제목] 보험정책",
-    "카드뉴스 - 홍보자료 - 알림마당",
-    "[노이즈 제목] 알림마당"
-   ],
-   "oldest": "2021-03-11T11:18:03+00:00",
-   "newest": "2026-12-08T04:38:44+00:00",
-   "at_limit": true,
-   "needs_split": true,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "금융감독원 검색": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 18,
-   "kept": 11,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 11,
-    "junk_title": 1,
-    "too_old": 6
-   },
-   "filtered": [
-    "[노이즈 제목] 보험모집질서 위반신고",
-    "DAISHIN SECURITIES/Prospectus (Shelf Registration)/2026.12.03 - DART - Repository of Korea's Corporate Filings",
-    "Supplements to the Universal Shelf Registration Statement - DART - Repository of Korea's Corporate Filings",
-    "SK SECURITIES/Prospectus (Shelf Registration)/2026.12.03 - DART - Repository of Korea's Corporate Filings",
-    "Supplements to the Universal Shelf Registration Statement - DART - Repository of Korea's Corporate Filings",
-    "DAISHIN SECURITIES/Prospectus (Shelf Registration)/2026.12.03 - DART - Repository of Korea's Corporate Filings",
-    "Shinhan Securities/Prospectus (Shelf Registration)/2026.12.03 - DART - Repository of Korea's Corporate Filings",
-    "HYUNDAI MOTOR SECURITIES/Prospectus (Shelf Registration)/2026.12.03 - DART - Repository of Korea's Corporate Filings",
-    "- 전자공시시스템",
-    "Supplements to the Universal Shelf Registration Statement - DART - Repository of Korea's Corporate Filings"
-   ],
-   "oldest": "2017-02-18T07:38:31+00:00",
-   "newest": "2026-12-07T23:36:04+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "자동차보험": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 48,
-   "kept": 44,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 8
-   },
-   "filtered": [
-    "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
-    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "D-MAX 종합정보",
-    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "자보 학생들이 개발한 혁신적인 3D 프린터로 지지 구조물 무용화",
-    "“아이고! 내 목·허리야”…돈 더 달라고 떼쓰던 ‘나이롱환자’ 철퇴 맞나? [수민이가 궁금해요]"
-   ],
-   "oldest": "2026-12-01T06:54:24+00:00",
-   "newest": "2026-12-08T05:56:00+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "자동차보험·제도": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 42,
-   "kept": 42,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 21
-   },
-   "filtered": [
-    "[최수영의 과실비율 구조보기] 정체 고속도로 진로변경 차량 추돌… 법원 “4:6 책임”",
-    "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
-    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "가고 싶은 정비업체 고수했다가…수리비·렌트비 일부만 보상",
-    "[신간] 수의한약사용설명서 : 한종현",
-    "\"이젠 살짝 스치고 뒷목 잡기 안 통한다\"…'나이롱환자' 잡는 보상 기준 보니",
-    "LA 두 자녀 보육비 월 3142불, 렌트비 추월",
-    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "D-MAX 종합정보",
-    "자율주행자동차 사고 신속·정확한 피해자보상"
-   ],
-   "oldest": "2026-12-01T06:54:24+00:00",
-   "newest": "2026-12-08T02:45:00+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "기관·금융감독원": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 100,
-   "kept": 100,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 3
-   },
-   "filtered": [
-    "맞춤형 약관 교부, 방카 7%·설계사 48%...금감원 \"전 채널 확대\"",
-    "금감원, 금융권 해킹 대응 인력 긴급 확충",
-    "미스터리쇼핑제도 대면판매방식 점검 탈피"
-   ],
-   "oldest": "2026-12-01T22:24:36+00:00",
-   "newest": "2026-12-08T06:46:30+00:00",
-   "at_limit": true,
-   "needs_split": true,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "기관·금융위원회": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 59,
-   "kept": 59,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 8
-   },
-   "filtered": [
-    "이번주 국내 주요 금융일정(12.7~12.12)",
-    "GA협회, \"판매수수료 추가 규제 저지ㆍ설계사 생존권 확보를 위한 비상대책위원회\" 확대 개편 추진",
-    "맞춤형 약관 교부, 방카 7%·설계사 48%...금감원 \"전 채널 확대\"",
-    "\"수수료 분급 앞두고 또 규제\"…GA업계, 비대위 구성해 반발",
-    "금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’",
-    "다음주 금융당국 일정",
-    "예보, 가상자산 정보 확보 시 사전통지 배제 가능",
-    "금융위 \"예보, 사전통지 없이 부실관련자 코인 거래정보 요구 가능\""
-   ],
-   "oldest": "2026-12-01T07:00:00+00:00",
-   "newest": "2026-12-08T06:24:56+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "기관·보험개발원": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 53,
-   "kept": 53,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 4
-   },
-   "filtered": [
-    "[금융가 이모저모] 금감원, 부서장 파견근무 지원자 전수조사 왜 |",
-    "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
-    "연탄 나눔부터 보이스피싱 예방까지…금융권, 연말 온정 나눔",
-    "치매 금융, 진단금은 기본… 간병 가족 생계까지 챙긴다 [마이머니]"
-   ],
-   "oldest": "2026-12-02T05:33:00+00:00",
-   "newest": "2026-12-08T06:19:56+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "기관·손해보험협회": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 61,
-   "kept": 61,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 1
-   },
-   "filtered": [
-    "화보협회, 겨울철 전통시장 화재 피해 예방 나서"
-   ],
-   "oldest": "2026-12-01T21:11:00+00:00",
-   "newest": "2026-12-08T06:32:00+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "기관·생명보험협회": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 61,
-   "kept": 61,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 0
-   },
-   "filtered": [],
-   "oldest": "2026-12-01T08:00:00+00:00",
-   "newest": "2026-12-08T06:32:00+00:00",
+   "oldest": "2026-12-03T08:00:59+00:00",
+   "newest": "2026-12-09T04:55:11+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -465,22 +437,21 @@
   },
   "기관·보험연구원": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
-   "entries": 63,
-   "kept": 63,
+   "entries": 65,
+   "kept": 65,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 2
+    "low_relevance": 1
    },
    "filtered": [
-    "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
-    "마프레, 美 세이프티 15.4억달러 인수 추진"
+    "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은"
    ],
-   "oldest": "2026-12-02T05:33:00+00:00",
-   "newest": "2026-12-08T06:26:21+00:00",
+   "oldest": "2026-12-03T06:00:00+00:00",
+   "newest": "2026-12-09T04:19:32+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -489,30 +460,30 @@
   },
   "재보험": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
-   "entries": 34,
-   "kept": 34,
+   "entries": 41,
+   "kept": 40,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 13
+    "low_relevance": 14
    },
    "filtered": [
-    "주말 코리안리거 경기 일정 (한국시간 KST): 손흥민·이강인·김민재 중계 & 스탯 | All Football",
+    "[뉴스 TOP5] 신협·코오롱모빌리티·에쓰오일",
     "사이먼글로벌그룹, 미국시장 개척 인재 모집",
-    "한-카타르 경제협력 확대…LNG 넘어 AI·첨단산업으로",
+    "‘대해킹의 시대’… 페이코·네슬레 무력하게 당했다 [사이버테러 비상]",
+    "국내외 동시다발 해킹… 페이코·네슬레도 당했다 [사이버테러 비상]",
+    "한-카타르 전략협의회서 에너지·첨단산업 협력 논의",
     "산업부 카타르 국부펀드 투자 첨단기업에 연결",
     "日, 호르무즈 우회 원유에 추가 운송비 지원…관련 2개 법안 통과",
-    "한-카타르 전략협의회서 에너지·첨단산업 협력 논의",
+    "한-카타르 경제협력 확대…LNG 넘어 AI·첨단산업으로",
     "버핏이 고른 일본 5대 종합상사…주가 6년새 6배 올랐다 [워런 버핏 별세]",
-    "K리그1 2026 순위표 · 경기 일정 · 실시간 스코어 | All Football",
-    "Al Ula 대 Al-Saqer (4-0) 경기 결과·하이라이트·골 기록 (사우디 퍼스트 디비전) | All Football",
-    "자메이카 대 캐나다 (1-3) 경기 결과·하이라이트·골 기록 (Women's WCQ CONCACAF) | All Football"
+    "주말 코리안리거 경기 일정 (한국시간 KST): 손흥민·이강인·김민재 중계 & 스탯 | All Football"
    ],
-   "oldest": "2026-12-02T04:19:00+00:00",
-   "newest": "2026-12-08T06:13:42+00:00",
+   "oldest": "2026-12-02T05:03:00+00:00",
+   "newest": "2026-12-09T01:40:45+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -521,15 +492,15 @@
   },
   "생보사·삼성·한화": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 100,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 22
+    "low_relevance": 14
    },
    "filtered": [
     "여자농구 삼성생명, 신한은행 꺾고 공동 선두…이해란 26점",
@@ -537,14 +508,14 @@
     "삼성생명, 신한은행 잡고 공동 선두로...작년 1월부터 맞대결 11전 전승",
     "[AI그래픽] 6일 WKBL 신한은행-삼성생명전 기록, 삼성생명 3점슛 성공률 42.3% 우위",
     "‘이해란 26점 폭발’ 연패 탈출 성공한 삼성생명, 신한은행에 역전승… 공동 선두 도약",
-    "[AI프리뷰] 4일 WKBL 용인 삼성생명-우리은행전, 강이슬 복귀한 우리은행 기세 올릴까",
     "‘이해란 26점’ 삼성생명, 신한은행 꺾고 공동 선두",
-    "[여자농구 인천전적] 삼성생명 73-69 신한은행",
     "'이해란 26점' 삼성생명, 신한은행 꺾고 공동 선두",
-    "‘이해란 26점’ 삼성생명, 3점슛도 11개 ‘펑펑’…신한은행 꺾고 공동 선두로"
+    "‘이해란 26점’ 삼성생명, 3점슛도 11개 ‘펑펑’…신한은행 꺾고 공동 선두로",
+    "[현장인터뷰] 왜 삼성생명은 신한은행 강할까? 삼성생명 하상윤 감독의 분석 \"우리 입장에서 2가지 정도 요소가 있는 것 같다\"",
+    "[여자농구 인천전적] 삼성생명 73-69 신한은행"
    ],
-   "oldest": "2026-12-04T00:00:00+00:00",
-   "newest": "2026-12-08T06:24:01+00:00",
+   "oldest": "2026-12-04T02:20:59+00:00",
+   "newest": "2026-12-08T22:05:34+00:00",
    "at_limit": true,
    "needs_split": true,
    "gap_risk": false,
@@ -553,22 +524,21 @@
   },
   "생보사·교보·신한·농협": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 100,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 2
+    "low_relevance": 1
    },
    "filtered": [
-    "대구시의사회, 취약계층에 ‘든든도시락’ 온기 전해",
-    "대산문화재단, ‘제34회 대산문학상 시상식’ 개최… 시·소설·평론·번역 부문 시상"
+    "교보 장남 신중하, 그룹 AX 전면에… “관계사 AI 협력 강화”"
    ],
-   "oldest": "2026-12-06T04:14:40+00:00",
-   "newest": "2026-12-08T06:36:59+00:00",
+   "oldest": "2026-12-06T21:32:48+00:00",
+   "newest": "2026-12-09T04:26:02+00:00",
    "at_limit": true,
    "needs_split": true,
    "gap_risk": false,
@@ -577,19 +547,21 @@
   },
   "생보사·중소(국내)": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 100,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 0
+    "low_relevance": 1
    },
-   "filtered": [],
-   "oldest": "2026-12-06T14:36:00+00:00",
-   "newest": "2026-12-08T06:11:38+00:00",
+   "filtered": [
+    "인수부터 완전자회사까지…통합 어디까지 왔나"
+   ],
+   "oldest": "2026-12-06T21:26:47+00:00",
+   "newest": "2026-12-09T04:00:00+00:00",
    "at_limit": true,
    "needs_split": true,
    "gap_risk": false,
@@ -598,30 +570,30 @@
   },
   "생보업권·외국계": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
-   "entries": 93,
-   "kept": 93,
+   "entries": 98,
+   "kept": 98,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 11
+    "low_relevance": 14
    },
    "filtered": [
     "에이플러스에셋, 성평등가족부 ‘가족친화기업’ 인증 획득",
     "[장중수급포착] 에이플러스에셋, 외국인/기관 동시 순매수… 주가 +2.39%",
     "에이플러스에셋, 가족친화기업 인증 획득...\"출산·양육지원\"",
     "에이플러스에셋, 일·생활 균형 지원…'가족친화기업' 인증 획득",
+    "[KTB 컨퍼런스] 씨티 \"내년 국고 30년물 수급, 올해보다 나아질 것\" |",
+    "에이플러스에셋, 장중 1만5760원' 상장 이후 최고가' [종목NOW]",
     "에이플러스에셋, 일·생활 균형 지원 ‘가족친화기업’ 인증 획득",
-    "에이플러스에셋, 장중 1만5760' 장 후 최고가' [종목NOW]",
     "에이플러스에셋, '가족친화기업' 인증 획득",
     "무너진 체형이 성인병 부른다… 비채온 ‘바디체인지·에이플러스바디’, 두 달 만에 증명한 놀라운 신체 정렬 변화",
-    "에이플러스에셋, ‘가족친화기업’ 신규 인증 획득",
-    "Citi Expects Back-to-Back Fed Rate Hikes. That’s Good News for the Dividends at Prudential, MetLife and Aflac"
+    "에이플러스에셋, ‘가족친화기업’ 신규 인증 획득"
    ],
-   "oldest": "2026-12-01T07:09:00+00:00",
-   "newest": "2026-12-08T06:17:42+00:00",
+   "oldest": "2026-12-02T05:16:01+00:00",
+   "newest": "2026-12-09T04:33:09+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -630,19 +602,19 @@
   },
   "손보사·삼성화재(캐노피우스)": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
-   "entries": 7,
-   "kept": 7,
+   "entries": 2,
+   "kept": 2,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
     "low_relevance": 0
    },
    "filtered": [],
-   "oldest": "2026-12-07T07:01:01+00:00",
-   "newest": "2026-12-08T02:53:01+00:00",
+   "oldest": "2026-12-08T06:54:01+00:00",
+   "newest": "2026-12-08T21:10:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": true,
@@ -651,22 +623,23 @@
   },
   "손보사·삼성화재(그 외)": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
-   "entries": 63,
-   "kept": 63,
+   "entries": 95,
+   "kept": 95,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 2
+    "low_relevance": 3
    },
    "filtered": [
-    "삼성카드·증권, 주주환원 ‘50%’에도 실익은 온도차",
-    "삼성화재 우승·농심 5연승 변상일, 32개월 만에 랭킹 2위 탈환"
+    "생명·화재에 막힌 소각…삼성전자, 모덱서스로 19조 출구 [이슈 더보기]",
+    "삼성카드, 38년 만에 첫 노조…성과급·인사평가 개편 요구",
+    "삼성카드·증권, 주주환원 ‘50%’에도 실익은 온도차"
    ],
-   "oldest": "2026-12-05T08:47:14+00:00",
-   "newest": "2026-12-08T06:10:00+00:00",
+   "oldest": "2026-12-06T07:05:20+00:00",
+   "newest": "2026-12-09T04:25:17+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -674,52 +647,48 @@
    "kind": "search"
   },
   "손보사·현대해상": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
+   "ok": false,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
    "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 100,
-   "kept": 100,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 0
-   },
+   "consecutive_failures": 1,
+   "entries": 0,
+   "kept": 0,
+   "skipped": {},
    "filtered": [],
-   "oldest": "2026-12-01T23:44:39+00:00",
-   "newest": "2026-12-08T06:39:54+00:00",
-   "at_limit": true,
-   "needs_split": true,
+   "oldest": null,
+   "newest": null,
+   "at_limit": false,
+   "needs_split": false,
    "gap_risk": false,
-   "error": null,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: <url>",
    "kind": "search"
   },
   "손보사·DB·KB": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
-   "entries": 52,
-   "kept": 52,
+   "entries": 68,
+   "kept": 68,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 17
+    "low_relevance": 20
    },
    "filtered": [
-    "[프로배구 전망] '쇼·우스만 쌍포 앞세운' 수원 한국전력, 의정부 KB손해보험 사냥 나선다",
+    "'빅토리아 28점' IBK기업은행, 흥국생명 제압…한국전력, KB손보에 역전승",
+    "[AI상보] '쇼·우스만 63점 합작' 한국전력, KB손보와 풀세트 혈투 끝에 2연승",
+    "‘쇼+우스만 63점 합작’ 한전, 풀세트 끝 KB손보 제압…선두 현캐 추격",
+    "'쇼·우스만 63득점 합작' 한국전력, KB손보에 역전승…IBK기은도 'V'(종합)",
+    "‘쇼·우스만 63점’ 한국전력, KB손보 제압하며 2연승…IBK기업은행도 흥국생명 꺾고 선두 추격",
+    "’빅토리아 28점’ IBK기업은행, 흥국생명 제압…한국전력, KB손보에 역전승",
+    "[핌in평택] '눈 앞에서 놓친 승리' KB 라미레스 감독 \"기회 왔을 때 잡았어야 했다\"",
     "[AI프리뷰] 8일 KOVO 평택 KB손보-한국전력전, '완전체' KB 시즌 첫 연승 도전",
-    "[아침 배구 노트 12/8] 흥국생명 3연승 도전 vs IBK기업은행 · 한국전력 승점 3이면 1위, KB손해보험 원정 · 맞대결 10경기와 세트별 예상",
-    "다정한 인사 후 눈길조차 마추지지 않았다…유니폼 바꿔 입고 V리그 복귀 비예나와 아히 [곽경훈의 현장]",
-    "‘새 얼굴’ 아히·보이 40점…KB손보, 삼성화재 연승 행진에 제동",
-    "삼성화재 5연승 끊은 최하위 KB손보, 이번주 2위와 1위 만난다",
-    "[프로배구] 실바 의존도 낮춘 GS칼텍스 7연승, 아히·보이 합류한 KB손보 반등할지",
-    "[IS 포커스] 반등 예고' 우리카드·KB손보...부상 변수에 울고 웃는 V리그",
-    "가고 싶은 정비업체 고수했다가…수리비·렌트비 일부만 보상",
-    "프로배구 남자부 한국전력, 선두 탈환 노린다"
+    "쇼·우스만 63점 합작 한국전력, KB손해보험에 풀세트 접전 승리 2연승 신바람 [MD평택]",
+    "\"이민규·하승우와 손발 맞추기 즐거워요\" 새신랑 한국전력 우스만 팀 승리로 미소 [MD평택]"
    ],
-   "oldest": "2026-12-05T07:26:48+00:00",
-   "newest": "2026-12-08T04:50:00+00:00",
+   "oldest": "2026-12-06T10:00:00+00:00",
+   "newest": "2026-12-09T04:56:41+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -728,51 +697,51 @@
   },
   "손보사·메리츠·한화": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
-   "consecutive_failures": 0,
-   "entries": 88,
-   "kept": 88,
-   "skipped": {
-    "no_link": 0,
-    "no_date": 0,
-    "low_relevance": 0
-   },
-   "filtered": [],
-   "oldest": "2026-12-01T07:08:15+00:00",
-   "newest": "2026-12-08T01:03:00+00:00",
-   "at_limit": false,
-   "needs_split": false,
-   "gap_risk": false,
-   "error": null,
-   "kind": "search"
-  },
-  "손보사·중소·인터넷": {
-   "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 100,
    "kept": 100,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
-    "low_relevance": 32
+    "low_relevance": 0
+   },
+   "filtered": [],
+   "oldest": "2026-12-02T06:23:44+00:00",
+   "newest": "2026-12-09T04:50:17+00:00",
+   "at_limit": true,
+   "needs_split": true,
+   "gap_risk": false,
+   "error": null,
+   "kind": "search"
+  },
+  "손보사·중소·인터넷": {
+   "ok": true,
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
+   "consecutive_failures": 0,
+   "entries": 100,
+   "kept": 100,
+   "skipped": {
+    "no_link": 0,
+    "no_date": 0,
+    "low_relevance": 23
    },
    "filtered": [
     "흥국생명, SOOP 셧아웃…킨델란·표승주 활약",
+    "'빅토리아 28득점' IBK, 흥국생명 잡고 여자배구 선두권 추격(종합)",
     "[AI상보] '킨델란 미들블로커' 흥국생명, SOOP 3-0 제압...2연승 질주",
-    "김연경도 웃었다… 흥국생명, 현대건설 꺾고 5연패 탈출",
-    "2연승 '실패' SOOP, 2연승 '성공' 흥국생명",
-    "흥국생명, 드디어 5연패 벗어났다…우리카드도 연패 탈출",
     "[AI그래픽] 4일 KOVO SOOP-흥국생명전, 'MB 킨델란' 흥국생명 블로킹 우위",
-    "[AI그래픽] 1일 KOVO 삼산 흥국생명-현대건설전, 흥국생명 블로킹 5개 우위",
-    "[AI상보] 친정팀 울린 자스티스의 맹활약...흥국생명, 현대건설 꺾고 5연패 탈출",
-    "[핌in삼산] '킨델란 미들블로커 카드' 흥국생명 요시하라 감독 \"여러 옵션 중 하나\"",
-    "[AI프리뷰] 4일 KOVO 광주 SOOP-흥국생명전...SOOP, 창단 첫 연승 도전"
+    "'빅토리아 28점' IBK기업은행, 흥국생명 제압…한국전력, KB손보에 역전승",
+    "'빅토리아 28득점' IBK, 흥국생명 꺾고 선두 추격",
+    "[AI프리뷰] 4일 KOVO 광주 SOOP-흥국생명전...SOOP, 창단 첫 연승 도전",
+    "[AI프리뷰] 8일 KOVO 삼산 흥국생명-IBK전, 오드리 박 침체된 IBK 깨울까",
+    "2연승 '실패' SOOP, 2연승 '성공' 흥국생명",
+    "흥국생명, '킨델란 시프트'로 연패 끊었지만…여전한 중앙 고민"
    ],
-   "oldest": "2026-12-01T08:00:00+00:00",
-   "newest": "2026-12-08T01:00:00+00:00",
+   "oldest": "2026-12-02T06:17:00+00:00",
+   "newest": "2026-12-09T04:50:17+00:00",
    "at_limit": true,
    "needs_split": true,
    "gap_risk": false,
@@ -781,11 +750,11 @@
   },
   "손보업권": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
-   "entries": 54,
-   "kept": 54,
+   "entries": 68,
+   "kept": 68,
    "skipped": {
     "no_link": 0,
     "no_date": 0,
@@ -794,8 +763,8 @@
    "filtered": [
     "자율주행자동차 사고 신속·정확한 피해자보상"
    ],
-   "oldest": "2026-12-01T21:00:00+00:00",
-   "newest": "2026-12-08T06:09:00+00:00",
+   "oldest": "2026-12-02T07:24:18+00:00",
+   "newest": "2026-12-09T05:00:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -804,8 +773,8 @@
   },
   "금융위원회 게시판": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -815,6 +784,7 @@
     "low_relevance": 20
    },
    "filtered": [
+    "대전환위 보도참고 > > 자본시장 대전환위원회 국제자문단 위원 위촉, 글로벌 투자자 시각으로 자본시장 개혁 박차",
     "「투자성 상품 설명 가이드라인」 마련",
     "新산업 창업지원·모태펀드 등 정책성펀드 면책으로 생산적 금융 및 청년 창업 지원",
     "대전환위 보도참고 > > 다올투자증권 지분거래 관련 자본시장대전환위원회 입장",
@@ -823,11 +793,10 @@
     "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
     "대전환위 보도참고 > > 자본시장 대전환위원회 출범, 글로벌 스탠더드에 부합하고 우리 경제 위상에 걸맞는 자본시장 도약 계기 마련",
     "한국형 녹색채권 지침서(가이드라인) 개정, 발행 여건 개선하고 투자자 신뢰도 높인다",
-    "‘청년 모두를 위한 재무상담’의 금융권 상담 지점 수를 대폭 확대합니다.",
-    "가상자산시장 시세조종 혐의자 수사기관 통보 - 제21차 금융위원회 정례회의(‘26.12.2.) 의결"
+    "‘청년 모두를 위한 재무상담’의 금융권 상담 지점 수를 대폭 확대합니다."
    ],
-   "oldest": "2026-11-30T00:00:00+00:00",
-   "newest": "2026-12-08T00:00:00+00:00",
+   "oldest": "2026-12-01T00:00:00+00:00",
+   "newest": "2026-12-09T00:00:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
@@ -836,8 +805,8 @@
   },
   "금융위원회 보험과 게시판": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -859,8 +828,8 @@
   },
   "금융감독원 게시판": {
    "ok": true,
-   "last_run_at": "2026-12-08T06:53:52.242481+00:00",
-   "last_success_at": "2026-12-08T06:53:52.242481+00:00",
+   "last_run_at": "2026-12-09T05:01:52.868543+00:00",
+   "last_success_at": "2026-12-09T05:01:52.868543+00:00",
    "consecutive_failures": 0,
    "entries": 20,
    "kept": 20,
@@ -870,6 +839,8 @@
     "low_relevance": 17
    },
    "filtered": [
+    "제1회 민생금융범죄 피해예방 및 적발 유공자 시상식 개최",
+    "사모펀드를 직접 운용하는 증권사의 내부통제를 강화하여 투자자 이익이 우선되도록 하겠습니다.",
     "「투자성 상품 설명 가이드라인」 마련",
     "2025사업연도 회계법인 사업보고서 분석 결과",
     "2027년 1학기 대학 실용금융 강좌 개설지원을 신청하세요",
@@ -877,12 +848,10 @@
     "新산업 창업지원, 모태펀드 등 정책성펀드 면책으로 생산적 금융 및 청년 창업 지원",
     "'OO증권 최이사입니다. 오늘의 추천 종목은..' 금융회사를 사칭한 가짜 주식거래 앱을 조심하세요",
     "정보교류차단(Chinese Wall) 제도 정비를 통해 자본시장의 공정성과 투명성을 강화하겠습니다",
-    "금융과 경제생활 과목 관련 겨울방학 금융과목 교사 연수를 실시합니다",
-    "2026년 3분기 자산운용회사 영업실적(잠정)",
-    "경기도 특사경 등 지자체와 대부중개사이트 공동점검 결과, 파악된 소비자 유의사항을 안내드립니다"
+    "금융과 경제생활 과목 관련 겨울방학 금융과목 교사 연수를 실시합니다"
    ],
    "oldest": "2026-12-03T00:00:00+00:00",
-   "newest": "2026-12-08T00:00:00+00:00",
+   "newest": "2026-12-09T00:00:00+00:00",
    "at_limit": false,
    "needs_split": false,
    "gap_risk": false,
