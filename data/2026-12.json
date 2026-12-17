@@ -1,5 +1,3561 @@
 [
  {
+  "id": "561e0044f6e9e499",
+  "title": "DB생명, 생명보험사 최초 금융소비자보호 실태평가 2회 연속 종합등급 '양호'",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zcnJPVzB5Z0I1MUt2WUhicFR3Q1ZtTXVRdWVXT3RZUWlsTzlNbkx3dHpuUGdpTlpOejlHLV9seGM1Z0szOGI5aUtKNTJUdzg0YWtxaVNYOGJxMTV5TFg5VQ?oc=5",
+  "source": "아시아경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:31:06+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "제도·회계·건전성"
+  ],
+  "tags": [
+   "생명보험",
+   "소비자보호"
+  ],
+  "score": 3,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "b72acb071036dfaa",
+  "title": "보장한도 가이드라인 2차, 내년 4월 시행 확정…1월 선반영은 보험사별 자체 판단",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34521",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:28:26+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b1c7b0a86f0c4661",
+  "title": "삼성화재 불법사금융 예방·현대해상 임직원 기부…보험사 나눔 확산",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6dEZ6azZBSGFfYnRNd1ZnSkRpMXQ1eGJtazlCRzNVRTJwUFlFa3gzd0FXb2lPVDluZW93a2FDSVJuX3VHeEFTdm1DblIyYUw4djRHU3NaNk9JWi0weUdiVNIBeEFVX3lxTE9leVQ4U3VMQ3NqZWpqVnNBbzYzeEdMaUNLaWoyZ2ZKY2VFNUFjYXVBbVNna2w3ZUFrMGlSWDBFRjlrTTBTT1hYSGtJWFR2eDJJNEZOdnQ2WnZwNHp4a21tOGxpVEFMTThveXJpdlpZcXN4WGNMZnBjMA?oc=5",
+  "source": "뉴시스",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:26:43+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "자동차보험·제도",
+  "relevant": true,
+  "companies": [
+   "삼성화재",
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "79d577ea0abf2c38",
+  "title": "삼성화재, 금융권 불법사금융 근절 행보에 힘 보태",
+  "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94480",
+  "source": "한국보험신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:24:08+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한국보험신문",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "de5cb9359d7a57b9",
+  "title": "치매로 '돈 관리' 어려워지면, 내 생활비와 간병비는 누가 챙길까 [1인가구 노후]",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRX0htZVdsc0VIMG5rQUR3c3JfM2dvalU1dzhqakkySmF3YzZlR2J0eGlqMGxTYXNFUXRwbGJMaUl0YjBRUU52bl9zMjZXeThzOXpWVXRDbzltRm5HWWx1N1ZMZTQ3NUEt?oc=5",
+  "source": "데일리팝",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:22:50+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "치매",
+   "간병"
+  ],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "6d1c284e5247e1a2",
+  "title": "교보생명, 보호아동과 베트남 봉사활동…주택 4채 기증",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZTGEwV3RGSF9mS0l5QnJwcTdyVERnalVNZkRFcWJVWXdKcFpFMWZidWRiLWo4U0ZPTUNtNENDOFlGVnoybHZxLXZ2ZVlxbFlvSkNDODFUQUQwQdIBWEFVX3lxTE4zTU9iSURKVWxETVNOVGNhX3lZZDZHSnJpa3NPOTg4T0N3UTY5ZmU5akgyWml6Qnk0T2ROSWpYTTR6cXQybmMwQjVWcEEtNHhvOC1jajB5Qi0?oc=5",
+  "source": "아주경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:21:31+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "545b4ac52fab8d65",
+  "title": "이문화 삼성화재 사장, '사람 살리는 금융' 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJa1RUR3ZhWTBVb1NqZ3p0RjQtcF8xRndLTGM1Y01jdWJoN1dWZlY5Yk5tTEVxeTFHTElDdFp5ekpaWU9yMGozeXpwcDNTd2tlVTNwRENIVUJyTDJ5RERGMFU5SENjMjE5?oc=5",
+  "source": "뉴스포스트",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:15:56+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c21a3c6386aa4766",
+  "title": "'2026 뉴스핌 스마트금융대상' 기념촬영",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtUmpaaGF5MVA5UmNSTTdESWNGYWNqZDVWRVpXaGhIWFliQnB6RnBPOUR0R184SHJ1YmtzTTZuOVV3VUQybmZqc2oyN2RweU1vbjlHV0tHSTV4dlJ6?oc=5",
+  "source": "뉴스핌",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:15:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "4c4b204f3fd840cc",
+  "title": "고객 정보 탈세 제보에 이용한 설계사…벌금형 집행유예",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111011",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:13:14+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "설계사"
+  ],
+  "score": 2,
+  "feed_name": "보험매일",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a8524666e4e3acd3",
+  "title": "배당 기대감에 보험주 급등…현대해상 15%↑",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111010",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:08:47+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "배당"
+  ],
+  "score": 2,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "e54df50be718d93d",
+  "title": "비트코인 올해 '반토막'…디지털 금 아닌 탄광 속 카나리아",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRd2JIVUFxTVVkWG9mRWp1dnBvSnBMbERReUVZN29xczBaMThISWpOQjB0X2gzSWlBVVp1QUR4d19zSHBORUlnOUhFQ0JUUjhucnc?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:08:45+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "14f6c4c23dc70b34",
+  "title": "교보생명, 보호아동과 함께 베트남 봉사 활동",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMjhpWFFjaGoyOC1KS1dTNFJWcGFwMDRLSDEtZWUzZzBvdEdaZ2lGck4zMmFGY1JDVWd0TDdiRmRUMXJOTzVsV2NIWUx5c1VZb21MUkE2VWJGQ3g1MDltVEo3RjJSVkZ5aXlHZ0JHeHPSAXRBVV95cUxPM2JjV2gwVDBNbW40dG00UFBsQUd4SVBZekk5Vi1PaFVlOEN0OUV1WTU4OTNiNFBaalJGTXpJRDVIMS1aQ2pUcGdTVUUwdTU2LTZnTm9Qd2sxNjlzRlVHdXlDYWpZNjF6OWhoSklFZTRlQlF2OA?oc=5",
+  "source": "이뉴스투데이",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:07:35+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "f63cc8fcf029ad26",
+  "title": "삼성화재, 불법사금융 근절 캠페인 참여… 금융취약계층 보호 앞장",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1M29JZE9xVnE0cVpPR3VEUXFLaHJkd1BsaXo3MzZVU05EY0lUaVMzM0VMUDQ3ZVNOYXBya0hZanZEamNIUlVuRG1ZSVVUWUZhUEllUEl3UTF5cDZfSGJiTnFhMmhNOTQweGdad050dEE?oc=5",
+  "source": "Korea IT Times",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:05:20+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "28635e74e74ba022",
+  "title": "한화손해보험 주가, 급등세... 이유는?",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWjJPTUpiaFZUQ3lrbFV6blhpVnluMDYyS0x5Q0stOUpiWUNKNWNvMXJEckJUc2trNng3d2QwRmF5d0JpQmw0Tkp3MkFmaDZXWmhOdVhYX09tSjdqbG91X0d5VFhMRXZfZEE?oc=5",
+  "source": "금강일보",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:02:18+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "금융시장·자산운용"
+  ],
+  "tags": [
+   "주가"
+  ],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "0c49cbcb3d7bf2d0",
+  "title": "금융권 번지는 불법사금융 예방 행보…삼성화재, 포용금융 실천 이어간다",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1MC1VMHkyU1ZESlFHWjVpZTlpOUNyTVZLdGtLMFVJRlBmQTVrNjZROW11ckhIQnJFcnE4Nnh1dXZYNm5uaHJnbzQzU2I3eGRpSVR3RFNocEgzX2hINUQzbGdYUG4?oc=5",
+  "source": "열린뉴스통신",
+  "source_type": "media",
+  "published_at": "2026-12-17T01:02:07+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "e89508d87c6de42e",
+  "title": "현대해상, 임직원 참여 사회공헌 기금 ‘마음펀드’ 전달…누적 17억 원",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IN3hjOXEwei1EYmNIem9nOHhHMVQ2Z0tZUS1kN3pmbmt3VWJTa2czcFduWmcwUHRlZFRUVG9RcWpadGh5LXQxOHpwNFlPTEJwZjlwZllkYUFSZ1MxQ1VBcUVzcHREOVhONUl3?oc=5",
+  "source": "BBS불교방송",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:57:26+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "8f107fd938f80689",
+  "title": "미래 세대에 커지는 의료비 부담… 지속 가능한 건강보험 개혁 필요",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uM1JGODBzUlhoLWh5MFdjRHV5Y3lIY2o2cGhoM1pyeFAxejJUOEVBYTFOY1hNOHMyV21EWWlWMkVLZXoyU1dzUnNyZVhKcG54Z1haSkJ6LVBpZW01c00xLUc0LWtZRDdrNmRv?oc=5",
+  "source": "충청시사신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:53:11+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "사회·인구·기술 변화",
+  "sub_categories": [],
+  "tags": [
+   "의료비"
+  ],
+  "score": 2,
+  "feed_name": "사회변화·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "2410f8c92cb97252",
+  "title": "삼성화재, '사람 살리는 금융' 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16UkQxSXQwLTlQS0JYcVdzRDlKdmd0SHRDQ1JyajJldS14YTkzZTRnTkpXbFFqN3RRN29nckhzUWRWd3QyenBsRzJaOTdob08wZDM1SmM2VnNqakhQUFZIMVNuRmdQblEycUFtbm5XTXNsZU0?oc=5",
+  "source": "오늘경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:52:23+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(캐노피우스)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "84b9086c1d19e657",
+  "title": "삼성화재 이문화 사장, '사람 살리는 금융' 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oVDVQUUZYUVB4b0lTMV80VmJJUWNTa1k0MjV0bnZvcVBNa3lPYW1hOElXN2UxOUhwU05RM3p4N2l5dGV0dldLZmNMNm1rYnVRMzhTME9qbzAwU3B6eXAyOENBYktyMXFXbzF3YTduRWxvWDRid3hQdXF3cnA?oc=5",
+  "source": "비욘드포스트",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:51:17+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "13fc7a75bdc75f84",
+  "title": "보험GA협회, 우수인증설계사에게 개인 법률상담 지원 확대",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111009",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:47:54+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "GA",
+   "설계사"
+  ],
+  "score": 4,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "c5256ced9fa22beb",
+  "title": "교보생명, 베트남 주거환경 개선·교육봉사 실시",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52azN3NENtakxQY2RGaW5NTGE2bmxQTUxMOGJKSGVfSnhRSk5majBlS19JYTFIZW5BdTNCN0pBRmZBWjdIM01oYklPakxuNzZOY1JaNEF1ZGV1c2s2dWZLaE1kY1hmVjhaa2dDT9IBcEFVX3lxTE85TVhHNEJvR0hUVTBtZHBLMjVXc1NVZnZjQXdIQmdSczZ0dGNOUTE3RlExSmxKSFVYU2h5MThSUUNaUGdzTm5OY2M4clR2dG9URFJxTndsY0h3R2tfZnVkYlFVVWYwZFVqaVRYTmd3Tl8?oc=5",
+  "source": "한국금융경제신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:46:27+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "e59761264daf3cf4",
+  "title": "[보험브리핑] 삼성화재, '사람 살리는 금융' 캠페인 동참 외",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBacnJmcTNneHlOVk1yN3BJbzl3ODE1QUp1QlprdUtrNkZXU05XSUVoNkZZdXBJNnBTZllHMjBQT0EwTm1FM05EVEE5MGh3WURYVVRxck1YZmlfMWNNeHBDSFJIRlBONmp4cmc?oc=5",
+  "source": "서울파이낸스",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:46:11+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c8c97ba4e64751d2",
+  "title": "생·손보협회, 보험범죄방지 유공자 124명 선정",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111008",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:43:31+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "7571a6d1c317b18b",
+  "title": "한화생명, 고객패널 성과공유회 개최…보험 상품설명서 개선",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81dmRtdU5OVEdvUThReUxxN2tqZmFwVHNwRWo3YndRM185YVlFLXNWT3F1X05lY0YzSkdPM2F5REpBTFQtS2FPQWcyc09nM0FJYl8zZzFlOHoyNVl2ZjkzTkxvMGNsdGt1cHFVN2NB?oc=5",
+  "source": "아시아투데이",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:43:05+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "a159af72a8fbecd4",
+  "title": "한화생명, 고객 목소리로 보험 서비스 혁신…고객패널 성과공유회 개최",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VUFZwT3hUcUE3UTc1MmVoalBlNnAwUXdBLW9GdmxmV18zcThpZmRpLXBOeUpmT3dZMy1PUHl0WjhnQU5JWnFqZTVfVVl3eUpId0I5Ulc5X3Z4VlA1NzRwWmwyUUFjVHItN0VZR0NHQ1o?oc=5",
+  "source": "Korea IT Times",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:42:49+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "abd22704a12a1c6d",
+  "title": "[경제스냅] 손보·생보협회, 보험범죄방지 유공자 124명 시상",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xZWttV05Bdk96dmNvTXFFZkhqeG4zc05EZnZFYnRPcTRVNFdUcENVR01sWllDVUZNbGZVT1NpZU1rTFZ5UXZ6M29vNGN0MmZMNjhQU01sZTNmR3PSAWBBVV95cUxQRzhFWE8zM3RYYUt2b0hYMzd4MTJMRWkxUUhlNkR6bnRrTDhYZ1JacDFhT24xNlVoWlVsQnVxUDJFMy00QzVhbmFhZjBFWC12U3NyX0ZqaWUzNC1UbW85b2k?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:41:44+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [
+   "손보",
+   "생보"
+  ],
+  "score": 3,
+  "feed_name": "주요 경제지·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "생명보험협회"
+  ]
+ },
+ {
+  "id": "1c23f664aecffc5d",
+  "title": "[특징주]보험주, 외국인·기관 매수세 유입…현대해상 13%·한화손보 10% 급등",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSWnZRZktsaGVRa1lveTFsUlFhVW9vVkRsS3gxZFpzR0l5a0lNc1RoZzNDSkQtV0dERzFPUEMzMjdqVUpNUmQyc2dPTUJVa2pSdll0bEJBc3BIUdIBWEFVX3lxTE5PVndTMWNLRFNNZHB4WWNERXpyMG9XeXY0Q1laaW5heW5KUTBoSHFlMTgxZ1AwSm40Tk82UGR4TnEwcngtaWVHblo5ZU9DZTFqZHhza2Uycm0?oc=5",
+  "source": "아주경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:40:26+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 3,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "현대해상",
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "5e16f857e27b3a55",
+  "title": "현대해상, 마음펀드로 올해 9500만원 기부…누적 17억원 넘겨",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111007",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:40:14+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "fe5613791c0ecae2",
+  "title": "기업은행엔 '전례 없는' 1조, 산은의 KDB생명 출자 후 풀어야 할 숙제는",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RVjNwZVNZTFVUY2NyTWJuY1YwblE0TnBTTDVGOWx5MDdmRDhUbUdNQl9MZlZKZHktLUZrSEJHa1BVRmlJMHpxUkxHYk9kMXFuV2REQVVnR2N3NU16Rm9xUlhTVWM4WmZSdXpzRUN4X0laMjjSAXdBVV95cUxNZ185Y0dKWWRNSlJMRUhYVEtfMjB3RUVHZmd6c0ZuMXBvQklDclMyRnB5NjBaRFlrYy1MLVZJcFU0Y204eHVFTjd3UXV5a05LaVBic1Yydk5UcWJaX1lFMFljZEZyVTg0MzZsNWU4clFvZ3l3Vl9UNA?oc=5",
+  "source": "뉴스프리존",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:38:33+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "09dd72378e97c508",
+  "title": "[특징주] 해약환금급준비금 제도 완화 관측에 보험주 강세",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSeWZycUtzR2pvRmI0b2h4ZkxTVDEySjJ6VWpjRklLbFVreFFUSWhxOEpsOURmR2wwd2tCU2JlYmF0Tk1wdHBUTlkzSlJaSkhhMmswZklmT3Z1VXPSAWBBVV95cUxNUVRaSEVJaXNSYXdHRmtScGR0alM5YzhqZGtYdFREMjRJM29rNXZlZzdDVWlYYVdxSVA1UzhOVl95Yy14Q3IyanczVG5BcXRHRGhhYlRQTXJnbGxPTnlTMks?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:35:24+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b6e36930fbe601c0",
+  "title": "고객 탈세 제보하며 개인정보 넘긴 보험설계사 벌금형 집행유예",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQ2RoMWxZdFppVzVaTHliRy1CQ1Z1aW5reGpPS3VUU2hteWdYWG90QUVwOVQxSWJnQ0dQelA4cHVfcTlGOHo0WTd5akVXTHJxOFREbUFnNnduRk3SAWBBVV95cUxPWFl2dUpwZkYzSnJMeG1JZGdWV1FMV2RMWVg3Nmw4UmswUGNLaU1BNjk0OWVuZVBTYVdXZm9rZkMtdTJGdGpoTVVXZHZIMzdPLW9sUEY2VVZnZEV4aEtxR3U?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:34:27+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "설계사"
+  ],
+  "score": 3,
+  "feed_name": "주요 경제지·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "027c8325dff89d6b",
+  "title": "미용시술을 통증치료로, 배달기사끼리 고의사고…'보험사기' 잡은 숨은 주역 124명",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34520",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:33:44+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "위험관리·재보험",
+  "sub_categories": [],
+  "tags": [
+   "보험사기"
+  ],
+  "score": 3,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "025134caf853c746",
+  "title": "교보생명, 보호아동과 베트남에 '사랑의 집' 4채 건립",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjV0xNXzdOa0sxQ3NBdkdRcml6eFdCSE9KME9tWFFjYVV2S0dJRmlUWEg3elFGdXkwa2Q0a3U3bXd3eTkxaW1DbWllUVNtdw?oc=5",
+  "source": "전자신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:32:24+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "80d2629cbf9801d2",
+  "title": "미래에셋생명, 감정노동 대책 보강…창구·민원 담당자 스트레스 덜기",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5McnVQZjhLOWswWm9nejBIMVpCRzBFTkNZZWtncWNYTzZoZnB1bmJUUG9xU25TSEt0S3dPNFo2SlR4Z296WGVkdmpXTW9UV2kwMHFVWWU0alk4RFRIRGc?oc=5",
+  "source": "뉴스투데이",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:28:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "미래에셋생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "4e204e29cd40ee6b",
+  "title": "한화생명, 고객패널 성과공유회 개최…'암 분류 기준' 그림 안내",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XNHRwYnRBSElBdTdZcUE2d1ZycWNYMHVpWlIwVUN5Uk5QV3U5LUp3RUxCejBucXRmWWZZVjlyY05JZTBFS0J5MzBTVW1Cdw?oc=5",
+  "source": "전자신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:27:55+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "fd23979e1935fa8d",
+  "title": "삼성화재, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UcE96eWw4ckZMbTBhSjdvdFJMUEVLQXNUQW1lcVRBYS1GWUxwdVVkWnZDSzM2eHJyczlVQ25oT2VYS25BWDE3ZnRHTm1iMF9ZLTZuOHNES0dxeEx6NW02aUFjTmtTNjU1b2ZB?oc=5",
+  "source": "서울타임즈뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:26:31+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "자동차보험·제도",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "0d5ba060b1aa09d1",
+  "title": "보험업계 심상찮은 연말…경영 셈법이 달라졌다",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111006",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:26:28+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "9225969e41f3b0fa",
+  "title": "금융위, 내년 금융정책 방향 민관 의견 수렴…생산적·포용적 금융 전환 가속",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTWRDRElISTJNb1M0eXJhbU1Cbzh2R3cwbm5Mbms5eTlMR1ljMVdHYlVBSGU5TkRBQi1DbWlLaXQ1TEdqWHFfQ2ZUUVVkT0RjN2R0RkY4c2xuNmZ6cld4RVlwXzZJUzhXNzBSazlvVy0?oc=5",
+  "source": "https://www.thedailyeconomy.kr/",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:26:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험연구원",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
+  "id": "161ba6ea3cb9ed45",
+  "title": "생·손보협회, 보험범죄방지 유공자 시상…보험사기 근절 총력",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iQmhOWjlfMXNLdW9ieThXRDNRZzBMNmJMSGRVMmFGR1VvOGhIMmdSY2syN1RnM3FCUzNfWUk3Q2ZYZVVrMWdScjhOaFJnSUlFRUM2MVZpdTU5Z9IBWEFVX3lxTE9XQ1FlclRRZG1zSkFGdjI3UmtWeTJRWndPRzhUeEtjUnZTTUx1RUtSWHdLU2ZuV1lLcFZkazRjeldfZUFtNzd2QUhLUWI5emVTUEIyWDFOVzc?oc=5",
+  "source": "아주경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:25:49+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "위험관리·재보험"
+  ],
+  "tags": [
+   "손보",
+   "보험사기"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "bf63b220cb1a9d4e",
+  "title": "DB손해보험, 경산시와 딥테크 창업 지원…팁스 선정기업 입주 연계",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yOFNoWEg5bkJYZkotVlF2S0ZmLVFORFhQdnZfejBEcUxHY0lkRGRFczRYSXI5QlZXYXRpSzhjOC1YeERBWHg3TGVMU0lncWhHbHhNSXU4NXVrQmJrXzluU3JkNXQ3RHcw?oc=5",
+  "source": "데일리팝",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:25:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "aebbc87b23477d84",
+  "title": "교보생명, 베트남에 ‘사랑의 집’ 4채 건립…보호아동도 봉사 참여",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NMF9ORG9XWXREbE9oVTVNM1BZZlJ1OHYyNWVKaFFHT1liamNnYVE5NzVRVDFDamxiXzRVZzh2VjlUbWVvSy1jU1VVYXkwYUVla1RVenV5TkE?oc=5",
+  "source": "더트래커",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:24:27+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "37a315c0d23b5e3d",
+  "title": "[카드] 이문화 삼성화재 사장, '사람 살리는 금융' 릴레이 동참",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94dGlSRVFFYjlKZ3Fpbk52RzBXbnUwaGZKU0ZkV2EzQlI3dWJsVE5aQlZQVEFBcFBTa1Fnc1RuaVJGQzJGSnM1Y1hpWnI2a1ZFU3h4WjU4Z2lfcVJtSXl3N3RiNjEydw?oc=5",
+  "source": "프라임경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:21:21+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "41b7e9841030295b",
+  "title": "한화생명, 고객패널 성과공유회 개최",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SRFBSV2pDRW02QmxfcmZfVXhqS2ZlZzdZVHJGRTdVd2J2eW9rTm82akxIbHRTRHl1dnpKQVVYRGxfQXJ6M3kwZC1iSFdYMXNSUFE1d3JmYlExV3ZCVHBsWnRBOWhWOHdKcExrMXRvOA?oc=5",
+  "source": "내외일보",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:21:16+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "0938e0334205c67b",
+  "title": "서대문구, 구민안전보험 일상 상해부터 폭염·한파 질환까지 보장",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53WVBTbzN3NWNYS0lnMXZ5LV8yN0hiSUhHc2tKTW1xdldyWTVSQnBqRHBGRnVwTWtBUHhQSUE3WF9XTEExaG93RURzMmszdXZfQzJSQUtUNm56SENwY21tZlRXLUU?oc=5",
+  "source": "매일일보",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:19:31+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "사회·인구·기술 변화",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "사회변화·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "054912dbc37ce7c3",
+  "title": "'판매수수료 추가 규제' 반대 서명 '10만명' 돌파 눈앞…GA업계 공동 대응에 힘 실린다",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34516",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:18:56+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "판매수수료",
+   "GA",
+   "규제"
+  ],
+  "score": 2,
+  "feed_name": "보험저널",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "0a069b5064642750",
+  "title": "국회 교통안전포럼·손해보험협회, '교통안전 시민감시단' 출범…130명 내년 10개월간 활동",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34510",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:17:56+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "국회",
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "3fb204b04ae0db3d",
+  "title": "한화생명, 고객패널 의견 반영…상품설명서 개선",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111005",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:17:33+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "df90690e70261ee9",
+  "title": "현대해상 임직원 '마음펀드' 30년째…누적 17억3000만원",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sRTcwN1NuVzlYcW9Jak1CdmxTcjVXalhnRXpzR2QyaUNpaUpNaGhEdXA2c3RPVWtJUW1ld3gzQnpHSU5KaXQ3ZXJodnVFdw?oc=5",
+  "source": "전자신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:17:18+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "10f95bffa0daf9b6",
+  "title": "삼성전자·삼성화재, CES 2027서 북미 특화 주방가전 공개·‘사람 살리는 금융’ 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxc1V1SUFWM1M1MlZTaVYzNzFYTkZMZE1Ycm1KWW9vUXRVbUpLZkNMR1FRTGFheDJ4WENTMTNsbVhaTnQyZnVVQUJraDlRay1HWkNqMFpTQl9NS09TVG1vU05NUlBqUGc?oc=5",
+  "source": "여성소비자신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:16:17+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "0efcec8939606044",
+  "title": "iM라이프, 사내 동호회・임직원 시각장애 아동 ‘촉각도서’ 제작 봉사",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzTlVscGxLNzh5T1ByYl9UUWJJUU5kUzI4TEt4ZXc0eEZrelcxdUYyblp3WmdVdnRQSlp4UzZOdzlKM0pJWFNVY21PajdMS1RJeXJNYUpUWHljdVpJNHhFN2V0bjNqQjRRb2VF?oc=5",
+  "source": "한국증권신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:14:30+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "iM라이프"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "9b206e5366be5b14",
+  "title": "이문화 삼성화재 사장, '사람 살리는 금융' 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1udlJrUDBpMVdqRTVGYk0wRlYteTRPWEJZNkE5eDZSZmRKal9rRzczc3pwZEphdkowMVptUnBfSUNqdGhaYkNDZlhoNkoydw?oc=5",
+  "source": "전자신문",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:13:41+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "d072733da6adbf60",
+  "title": "iM라이프 사내 동호회 '꼼지락', 연말 맞아 시각장애 아동 위한 '촉각도서' 제작",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34518",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:13:24+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "iM라이프"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "835051039e5458f6",
+  "title": "한화생명, 고객패널 제안 반영 상품설명서 개편",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MNHFRQTMyelpqTDJuVktucXRjdVpoaV9OZ1dPcDhmUWxubTVfWnQ0d20ybmF3d3VPYXZxOXczTWdFYWQxUnppa0E0VjJTVlVieGJscHNwWGpwMVVGTlFDM2kzRy00dw?oc=5",
+  "source": "PRESS9",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:13:07+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "2350b25802b48e30",
+  "title": "삼성화재, 포용금융 실천 행보…'사람 살리는 금융 캠페인' 동참",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzZ2pSSVFwQTRKSVJVeE1fSXNUamZuSGRKUDNXMFF1a09peF94ejFZYjNyczdqWnVQbkszcGV5TnFOVXhSZ3daNG5wTnpmaE1JZXFpOFVsTm13bzBka0VuUFRwQi1ScHJHWHVv0gFuQVVfeXFMTlliWkFZOWxhN2U2RUFON1pGOE9HNWdkV3ZfM0EwWGZzbzFVR3FYVHd4QzA3aDROZ1kyOVBxVkxBanJrcVJ1Vl9XRFJqR2hRWlN5YmkwOGtSSERGNi1IRGJsS1VFMU1BSTZLMmZHNkE?oc=5",
+  "source": "뉴스드림",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:12:28+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "dadcb2f91c1253ae",
+  "title": "한화생명, 고객패널 제안으로 '암 분류 기준' 그림 도입…내년 1월 상품설명서 개편",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34517",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:12:23+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "53228fb4c8e3717d",
+  "title": "밸류업 훈풍 다시 부나…손해보험주에 뭉칫돈 유입 뚜렷",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fTXJONFZiY3FhVjMwMl9yT2RzeFFvV21CdFFxQnlwck9hOEJfV2pSa1lRYnNxMDZBUWN1RjNLWERBdU1FVzY2MkQ4LWtITU94a01fOUllR3E4NjJEQXU0dUlkWWZSTHlOOF9tNE94cEY5ZHPSAXdBVV95cUxOdmw2MG1vZ0YwNjF6S2k2VWNNbjFleDZYVTFjZHhoT05oaHltODdoQXFHamZUTk5CSXhEd1Q4QUJ3QzVHSzlGaFR4UnpSRVU4WkpQdDBCcENiZXlzRDNxUE1zcl84eTkyNnNqLVBoY0VwYUdLOU5NZw?oc=5",
+  "source": "핀포인트뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:11:01+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "4000b9205a9c7664",
+  "title": "KDB생명, 1조 유증 '숨통'…\"수익성·매각 변수 주시\"",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UWGd6a3ZhTmgwaW5JN3pjMWpkdmxEVEl1cGFYYUxWaXBqOXduNUVYR2piVDEtRXFpTmRQRTFlNzdDOU02U1RyRnpTNjdnakJSLU1aUGJIWC04RWtvdnZoV05iaXBtYTMx?oc=5",
+  "source": "뉴스포스트",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:10:10+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "76b768fa0eaf7c68",
+  "title": "교보생명·교보교육재단, 체육꿈나무 장학생 14명 선발…중·고교 6년간 연 200만원",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZd0xsRFltQXJCbnNrVDNBbGVoMWZpTjVTWDhxdFBJY2Z0UXk4WXpFTDBNVTNqbmN2Y1VNb000QmJpNURMdVlyclNCRWxKSXZPZTVuUHJIaFAyaXQtel9tc1JJVnEwbjVp?oc=5",
+  "source": "데일리팝",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:10:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "105f62a06558378f",
+  "title": "특징주, 삼성생명-S7(삼성전자/SK하이닉스 등) 테마 상승세에 5.03% ↑",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tZ1dITjIxZWQ5UU00ckFPQVZQZGxzbjZENGtGZHZESUhrd3ljb0lkTlgzUmNiV0FaWlFuYjQwOU01QTUyS2RHc29EcmJ3XzQ1Z3c?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:05:56+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "삼성생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "8d847df005592e6f",
+  "title": "이문화 삼성화재 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iSmV2Yk1jSEZBcFg1SWNJWkl0NFIyNjk1RWdyQkZjcEVwZVgxVXUwY1JYR0ZKRHZXdzMwWTc2UTZUYXViVzFoZW1IcHRyUmJsaGNjc05oQ1RuODFsNWdiZUFZTHBoYk9QcHB4UjlrTmVzdWRO?oc=5",
+  "source": "파이낸셜포스트",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:02:50+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "자동차보험·제도",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "3357b95fa5f933a9",
+  "title": "삼성화재, '사람 살리는 금융' 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0THVqcFBWM19lWUZFQXhQRDRsR2xjOHpQNFpaeV85eVNoWk1XdVA2UW9VX2pxRmxFcmRsMXd1X2tYM0M3Z2Z2NkZfeTdWMVRYcUlOX1VQT01zVUxlMEViUkNOaS1pWUtkMUxzajY0cw?oc=5",
+  "source": "내외일보",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:02:23+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "a2ee91f64a0cd96e",
+  "title": "'우회전 차량에 또' 서산서 초등학생 통근 버스에 치여 숨져…60대 운전자 \"아이 보지 못했다\"",
+  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPMUxpdW1aeG1PZFVfMDZYbWxOUmJublFPYk1qWDliTjFHU0xCaElLbmhzQ3BpZ1c5QVpsWjF3cUUzMnRpWERFYk85eUc3MlRVdXJMaWNmWllSVFdfOXRoaWlvaDdsRjhNbGFKZ1BYZC16OEFDVHJQWjktWGxGbWpEb1ZyeUVrRzk5Ukh2azJXTGdqOFk2OWp5M1A5VmJqU2VvaVJHUDFjRkJ2SVRWaFFlUDNyWmRrMnF4VDNpaW1KUjZBR3Y1ZDdLaUZyRkZ1WmVaU2NiU0V1Um04MlFBT3czNXR0ZzZNdG1ZVTVjZTJwZlphSVVrUzJhYlhQOTFCdjYyZkVHY1J2eGFrQjV2aFZTb0hMY1dGTjBP?oc=5",
+  "source": "데일리안",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:02:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "5b5e11aa87ff4c9f",
+  "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByeXV1QjIzQTh1TVE5bEU1b3BsUjVISlFDa3Azc01aOHoxS3R2ZmRPcWVoOHA2QTQ1ZVN2SVZ2TER3ZWd4RW9VNWY5UnJpQQ?oc=5",
+  "source": "www.dt.co.kr",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:00:46+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "fe90c63120e99180",
+  "title": "[초점] 산은 KDB생명 1조 수혈…기본자본 15%대 그쳐",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fYjNvNHBjZWRhcjg3WjJmeGJMR2RlbThYVHNiMm54ZzVncF9qOGRMUWtwek9ETDFnSVY1a2FVeElHaUFCalpJaFNuNmVackhHeVluSER1dHhya2RGSERCLWYxNVBOb0wy?oc=5",
+  "source": "자본시장뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "51aeb8f5c3a91b81",
+  "title": "금감원, 2026년 하반기 은행권 내부통제 워크숍 개최",
+  "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250542&menuNo=200218",
+  "source": "금융감독원",
+  "source_type": "press",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "내부통제"
+  ],
+  "score": 2,
+  "feed_name": "금융감독원 게시판",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ],
+  "department": "은행검사1국/은행검사2국"
+ },
+ {
+  "id": "bdb9cfd03157e0a5",
+  "title": "26.10월말 국내은행의 원화대출 연체율 현황(잠정)",
+  "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250539&menuNo=200218",
+  "source": "금융감독원",
+  "source_type": "press",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "금융감독원 게시판",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ],
+  "department": "은행리스크감독국"
+ },
+ {
+  "id": "bb60e4734eb2d2c3",
+  "title": "손보협회, 시민 130명과 교통법규 위반 감시…내년 1월 가동",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rX2hERDBacGV2MDAyTlBzaEowUVc3YlFvTHdUeUNFWGM3anQzNzV6Wnp6WWhBQmg4THdqb0hwM3g0a2h6RXFzQ0k3ZXpITDl0cmtSRlhTTFhseXF5a1pYWWY5R0lKQ1lhQjVtUmFrOWJXZw?oc=5",
+  "source": "중앙이코노미뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:58:25+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "ba6c7377260cef4f",
+  "title": "삼성화재, 불법사금융 근절 릴레이…iM뱅크 이어 삼성생명 지목",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SSXJuSEJ5WGl1akRmczZrdl9WeXFqWnhfOWc4NVRNbFN5dGdrbEtaNFEwaEc3YzBUZ080ZE15X2F6cF9XLWdmbGdzcjBUREo2LUhReUdael9QU1RQd3ZYYzdiXzZ0VUxDcEZoNVdZZU9fQQ?oc=5",
+  "source": "중앙이코노미뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:57:51+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재",
+   "삼성생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "21344a829df68cae",
+  "title": "AIA생명·AIA프리미어파트너스, 소아암 환아 지원 '꿈나누기기금' 1억2400만원 전달",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34515",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:57:44+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "AIA생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "5c5d05d0b2297ccc",
+  "title": "현대해상, 임직원 나눔 ‘마음펀드’ 30년째… 누적 기금 17억 3천만원",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34514",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:56:17+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "db01f0f5722df136",
+  "title": "삼성화재, '사람 살리는 금융' 릴레이 동참…다음 주자로 홍원학 삼성생명 사장 지목",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34513",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:55:25+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "삼성화재",
+   "삼성생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "9ebaaeb1abe12ac7",
+  "title": "신한라이프, ‘소비자중심경영’ 6회 연속 선정",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFUDdTVmlTRTNZRl9UQWRFUnZKZWZVWldpVHJlR3JsNmFzSkx1SGR2emN2M2dKdG1PRjA0QzlXNWNsWmlUYTJZRHBCVk1tQ1BOWGhCRFBn?oc=5",
+  "source": "헤럴드경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:53:57+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "신한라이프"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "bafd8cdfc92a1759",
+  "title": "삼성화재, '사람 살리는 금융' 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iSXNoY04yOUpyMlVPa0U3YV9UaHA0T3diVUQ0REJZMEwtUXJQaWZZQXA4TnVjNkhiX0QwdFZORXhnOURkRk5nSzhnbnB3SnBzVm1iMzN0aFN5X1dxUVhLb0tQY0IyNUN4V1JjN0k0UFM?oc=5",
+  "source": "포인트데일리",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:53:02+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "0790508af752e52e",
+  "title": "경산시, DB손해보험과 ‘딥테크 스타트업’ 지원",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MckdVYW1CTllZMEMzZnBHLVo5UFFfT3c0VUhubFVCcjB5NG1lOG5LVHhNYzlNeVJZTkVjbnlwMHdGaElDMEhKejFSYXczVDN5dE1lVA?oc=5",
+  "source": "이투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:52:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "820858324b58af48",
+  "title": "[보험가] 인카금융 최동락 상무, 보유주식 전량 매도",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111004",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:48:32+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "d652bf82563433df",
+  "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qMVFkdTQ0RjBFVHJsa2xMTklnWS1RRTNXX3owRTF5Q1NRakF4UzRFRFF0dnFJakVaREdlN2NEdnV3aF9ISjJmdzVpMU1xZWdlQmJ1YmNR?oc=5",
+  "source": "헤럴드경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:48:07+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "6bd78cd630e875ad",
+  "title": "삼성화재, '사람 살리는 금융' 캠페인 참여…불법사금융 예방 앞장",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11STlKeVRMY01nck1ZZ3FLRU5May04eFlrZTZDb2V6QS13TVJhRkN4SE5OdzhxQTllWFV1TWFMMjQxZUtCZnROaW5pTFAwcmpsNWIxMFVXSnl5UQ?oc=5",
+  "source": "파이낸셜뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:43:22+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "b275307fb92130c1",
+  "title": "니티야 라만 LA 시장, 노숙자 주거비 지원 프로그램 확대 추진",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ObDNEZk5VTHpXZHRrS0JkazJicDhwQ3pyc3E1VklXZXhQUUVUbUpiY3plbVdSQ1V3NWtQZ0ZJM1hRX2ZQZ3ZaTHh5ZWc4VEVMQjcwSlVsZGlvRlJXV0oyQU5BNlo?oc=5",
+  "source": "라디오코리아",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:43:04+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "자동차보험·제도",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "001cd865c53bc864",
+  "title": "롯데손보, 재보험 카드도 꺼냈다…자본관리 다각화",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111003",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:38:34+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "위험관리·재보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [
+   "재보험"
+  ],
+  "score": 4,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [
+   "롯데손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "d037cc60ec274f60",
+  "title": "롯데손보, 감자·증자에 재보험까지…자본관리 총력",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcThTbTBsX2hydHhkUGdQZVVwM2dZQ0pHcm5vZFoyeEtvMWJDdjRIaWRuNWoybzhyZ2k0dzJSaUVpNnNWdTJ2eXRjc1h0dDlUNlV0WGFESzhOcjIyTklLd21ZejhPOGo3?oc=5",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:38:34+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "위험관리·재보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [
+   "재보험"
+  ],
+  "score": 4,
+  "feed_name": "재보험",
+  "relevant": true,
+  "companies": [
+   "롯데손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "0f26a3c97a336783",
+  "title": "보장성 줄고 저축성 불티…고금리시대 생보사 판매 지형도 바뀐다",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNZ0huYkpnZjNSTS1mbGdyUUVBS2Y3VjNDcGRQUU5tOFFGbGw4SmdlVldtOXlTYU9uMWRfZkt0Qk5TMUdQSVNyZVNUQ2JHUW5xVHhZcms5eElUMDBjYzNxOTJOemEtRnJsRFlnZHdYSWfSAXRBVV95cUxPTXREY3FJT2tWRGxnSU9FdmJEZDNiVzJRV1NIZ1VMV3FkaWtsUjdxOE5Wd1UwU3lPUmZIUVlBbnJGSWtjQTZmN0xpaDJhR2x2b1NGV3U5QjUxRGlLczc2TU5RdzQtc2NjX0o3N2pGcmdHY2JTbg?oc=5",
+  "source": "연합인포맥스",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:36:31+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "금융시장·자산운용"
+  ],
+  "tags": [
+   "생보사",
+   "금리"
+  ],
+  "score": 3,
+  "feed_name": "생보업권·외국계",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b2135aa31cd77d49",
+  "title": "보장성 줄고 저축성 불티…고금리시대 생보사 판매 지형도 바뀐다",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMRzBoSmpvcWNzcnBaS0JGdk5lblpwM204cGlzT19xb3NYbDRGcHFydFRoM0h0MTlBVW1QcWUyRU1XNEZCaFM3T1kwNDlSUEZGRTEyYmRUNnpzNFpfeFdJRUV3MlR4X28tRHVlUkZxREdaZw?oc=5",
+  "source": "KB Think",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:36:25+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "금융시장·자산운용"
+  ],
+  "tags": [
+   "생보사",
+   "금리"
+  ],
+  "score": 3,
+  "feed_name": "기관·생명보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b97e34075a3d92b7",
+  "title": "월드비전X한화생명, ‘2026 오렌지 산타’ 전개…아동 40명과 특별한 추억",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Yd2RCUHNydEVlbktESWlHMzhndTFNWXJ6UlJLeDc5d1ZUZ0wyWXNmS3ZFcklPZi1iQl9FY1ZMSFo1Z0JJaDJiNk1LWFdMRGFycWdOOXBuai1McWxEZjhENlRmWHJZZVlIbTRxNC04MA?oc=5",
+  "source": "웰페어뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:34:27+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "de6e9e4313873161",
+  "title": "DB증권 \"은행 순이자마진, 4분기도 하락세…내년 1분기 상승 전환\"",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4dngxZTlDYWFtZmxVVEFyOGFyNjJodHNpX0twbG9tcGZkWDN5U3F0UXVIb09VNWMzS3FXeW84NkhFaHpyRnRoSC0yaUpTOGY4c0E?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:32:21+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "cf19e7379ceed865",
+  "title": "이문화 삼성화재 사장, '사람 살리는 금융' 동참",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2eTJUeDhsdVk1cmllUGYzb2g0Z0NrU3Rma3QtU0gtS2VfZmMyVUpXMHBJWHhMUnZkVVVZbUgwNnRFcFVSNWNCUFhVVjF0VjYtbHVqeDBXcW10a3NaTXFWVF9TRkJIdw?oc=5",
+  "source": "PRESS9",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:30:28+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "자동차보험·제도",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "10705ded148a2fab",
+  "title": "흥국화재, 후순위채 수요예측 미달…발행액 1천억→800억원 축소",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lVmpoODlMTzhTWThXOURwTXpIMWdFb3p3TjBjbS1IUjFvT3VwMEhWQkYyZDJXbjIwR3ZmQ2ZNYVE5NmdSbXFKeDVYTjlpNlc5b1E4VzFNakc0TVQ4ellkMXVXUU01UQ?oc=5",
+  "source": "PRESS9",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:30:18+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "흥국화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "eafbff2ddf2262ef",
+  "title": "이문화 삼성화재 사장, '사람 살리는 금융' 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sMXVSaXNsNkhnSmJRZExuOG1qZnpMUUVVMXF2andfQ0psRURneS1tNHZNcTFBOE1ZYXpDWVQ4amxjMHZEVXNQdG5lNE12MlJKOVU2UGJjOHM?oc=5",
+  "source": "더트래커",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:29:38+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "56e69ad04d5cbeb6",
+  "title": "보험사 신종자본증권 콜옵션 요건 강화…기본자본비율 50% 이상",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBybzNFbTZmMTVOaXRBQkluVmp4Skw1aEo2dVNQSkU1a3hhd1FRVDJTR0NGc1NBRnZBZkYtSGsxdGdKc0ZrZkZld1Qza0p3NHAzTjJjZGZsbDZLUVlyblJlRmRMVE9lR1VvVkdCMGdTMVJqQQ?oc=5",
+  "source": "KB Think",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:23:07+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·금융감독원",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "d0a1ad76a371e30c",
+  "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 동참…다음 주자 홍원학 지목",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yOU9UY2lpWlBoVms0T1ByRFdNNC1vX2JJWTlRQXpxR2hMdWtSVzdWbnVkUTB3ZGdpNUFZVmxQcG1zRVBHM2pxcDJTaWd3YzVmYzIwT1g2VGFzVXRORW54RzhiR3E?oc=5",
+  "source": "베타뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:21:55+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "34a919a2cbda9830",
+  "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBleWFZeGlFbDg0SUxoekRJQUIxOWFSbnZSVWdiS2lLeU1yZ3JWczdmaXR5WEVLYk9MLUg0YllQRkcyZzNLREk5NGtIMU9td1BlVnU0NGNUNHRmQmJVWDQ2dWRyd3hHNmNkZUNnRUJR0gFyQVVfeXFMT1dFUnc1TVprcHdaTDF2WlQ1M0VzNU9ycnl0ajBMVnRadEQ1U1JaZFRvcDJ4TDZzTTBGZnlmVTFiYXZsNUxwbTk3NE5LWWwyWm5tTmRJUEg4d3ZpWU8zVi1FZ3pfS2wzUE9hS0JyMVF1LVl3?oc=5",
+  "source": "팝콘뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:19:14+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c3ccbc548113cab0",
+  "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rZGYyT2Rwc1pOdGQyU2ROQi1vWW5Ga2dONnVleUZWN25NUG90eEJUTUkwNWhjbGJoWW4yT1NwV0pSbmdDQlg2YjFtSzBKN3ZpNnQ0SHdZYzVZQlNJTU15d2lwVnROYjB0OG5FZdIBcEFVX3lxTE50WW02Ny1aZUMwemtVX2dnNThCcEFjTG1TZjFzUUlvdDVnbnV3NHFWVmE2NTM4QlN3QkJUNjFmanVtZnJmMXhkWGozczZlai1CWnhvaC1FRXlrdUhjMnlMVm45RnpKWVMzb3Y0ZnJscVg?oc=5",
+  "source": "한국금융경제신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:18:57+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "자동차보험·제도",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "aecbd0b2cf7a24ad",
+  "title": "팰리서, 신세계에 주주서한…삼성생명 지분 매각·주주환원율 70% 요구",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2YwYktuOEdYUzlYY3BkdkRScExUSldodF91VUswanBWSHE5TUxXcmRVOE9tLXV4WFQzUDNHdU9zbDgwcHJseVhHaHg4cUN6ZmVMbl9sT19tM25iQ3RxeThRenFmZFExTng1SnRWcWZlRVBzQnpBNjFKOHRNMldaX0FOaw?oc=5",
+  "source": "인베스트조선",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:18:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "주주환원"
+  ],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "삼성생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "ce434e57fd4e6cb7",
+  "title": "이문화 삼성화재 사장, 사람 살리는 금융 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGODFRSEdYNS1MWDlwZ1RCWDc0d0hYcWxPajFja0pmV1V6dm5iSDRsTTVySk10MnZsUnJjb1JCdnd1b1FqVV8zVnVPMzM1NjhTVmkyV3drR0JNZ9IBWEFVX3lxTE82TWQzUEhUVmxsTVBrZG1GczhQTG1LOVhmRjJjYUQzX1BjWVNELWhKdmV2Wk5aZlpNRGluekR0XzJUTGdvdktZR3FDdUJMN0FMcGxlWHE2OXA?oc=5",
+  "source": "아주경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:17:01+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "자동차보험·제도",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "870e2b5d9e0dedbc",
+  "title": "IBK증권 \"디앤디파마텍, 내년 글로벌 기술이전 모멘텀 관심\"",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PbXEtdHpjTlJsR2p2d1pheU5rTkkwU0lIQkpoeFl0ZnFIRkcxbVAtRlBEeXAteXZOYzlxT3diRVdJNDAzZlJGWGNqX0VJb2xvWnhkdkNMdmc3c0HSAWBBVV95cUxPRUFPYUxMOUFuaUFIM1liTWYxd2JTS0tvVm5uQkxfUl83N296WkV0T1VvMUJJNG5ZSzR4OWxTRjFmbm9Bc001VEZITzBmTFkyT1Z0YjlLTU9fZ2poVGZiOVc?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T23:12:37+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "자동차보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "e6e42d8c98d6e333",
+  "title": "4조원 줄어든 가용자본…삼성화재, 해외사업 확장 여력 따져보니",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aWHEzV3RSU2tldGNQTlcwbHZQTmRoQjBhckhVbXdwUTFxdi1yclIwb0RiOGFpaVU5dFQ5cllHdTNhZXNCYWxmU1NPdTdtdnJEdUFRd1dVa01UcERkakFfQk5SdTk1bm83WS1GeFltRdIBb0FVX3lxTE5aWHEzV3RSU2tldGNQTlcwbHZQTmRoQjBhckhVbXdwUTFxdi1yclIwb0RiOGFpaVU5dFQ5cllHdTNhZXNCYWxmU1NPdTdtdnJEdUFRd1dVa01UcERkakFfQk5SdTk1bm83WS1GeFltRQ?oc=5",
+  "source": "금융경제신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T22:52:37+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(캐노피우스)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "acca2f0cded0a38c",
+  "title": "[해피라이프]보험료는 줄이고 보장은 채우고…생애주기별 보험 설계법",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbGxRNjJSeTliYTNZSlh2YXh0NjdYVVl6Z29TMDhfa0NzTzlFdFB5bEtNVWhZSGVpOTJkUnBMbnBJemZIQ1Z0dlFyMklOOFVpMlNUdXc4UC1tVzNVbzlWUFQtbkh0OEI2T04yQ1JueDFZUExCdGJxUXg3aEpKcXczMw?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-16T22:39:48+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "보험료"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "91dfa2d85f0151e0",
+  "title": "책임보험만 가입…무엇이 다르고 무엇을 확인하나",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2RzlyTnY1TWMtWGpGSG1QbVJJYU5XeDRyYzVZQXhJdzFKcS1Sd0FaZ1NmckREWEExcWpqSGhWSFBxaGFkY1hQYzZVaUlXXzF6SDZZbGFhOG9IckJCSzNGNFVDaXFHaElxcUFCRGIxT2ZRc00?oc=5",
+  "source": "스페셜타임스",
+  "source_type": "media",
+  "published_at": "2026-12-16T22:06:31+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "자동차보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a6ce9a83fe53d193",
+  "title": "\"삼성보다 이랜드가 편해요\"…돈 안써본 대기업이 피곤한 금융사들",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlloZF9udGZ0aGpYX2Q4UjZ0Rl9uVldaWjV4UDljZ0w3ZmYzdC1sTmVhaTlwd0lLYkV5WXVKcmRiaDhoeGJKbERoLTQ2N1ZCTmMxa1ZhNkxRS0VsU1ZwZTB5NnRNRTlFY1Y0enFlMW9IWldseEtYanFGXzNEM25oa1FnQQ?oc=5",
+  "source": "인베스트조선",
+  "source_type": "media",
+  "published_at": "2026-12-16T22:02:58+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(캐노피우스)",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "fa3bdebc558b16c0",
+  "title": "현대해상·한화생명·교보생명 오너 3세, 핵심 보직 맡고 경영 전면으로",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXTEljTnFpeTRBVW1DYWo3NWg5OVl2eVEtMXRFV2hmUjBsMVRvR2tmT01RSTRtTE82Wk1IdmVaWDd5WFBsaHdNNXhEZ1RBM0JfcXhPUUQ5WUhXRUc1UnZXemU3VG4tYWFiVENF0gFvQVVfeXFMTU1oakdoVWJ2dkdibTNpNlRWRkpSaDlWM3l3TFFXT2lxaUJpQXM4eW5vblBvb0dLMTQ0VjZic2JmUHhETm42NUlCbUs0Wm5BNTBCZGc3ZmE1WWxGTVc0eE1tSm9aR2RTZTlIemlZSWF3?oc=5",
+  "source": "한국아이닷컴",
+  "source_type": "media",
+  "published_at": "2026-12-16T22:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [],
+  "score": 3,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "현대해상",
+   "한화생명",
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "13bd492408fecaca",
+  "title": "[한투 보험업 베팅] ①KDB 대신 카디프, 몸집보다 '자본 여력'",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2cjNDbHl1THNJa25JUzZnTU1mSFNqX2cxbDJoZ0dJTE9tU0prdl9XMmc3dWJ3UnBFeVhtSnlBRUs1ZlkzQnhORnJZc2xncW82Qkk1R2djT1pta1FLSVl5X19CaGgwZDA5?oc=5",
+  "source": "FETV",
+  "source_type": "media",
+  "published_at": "2026-12-16T22:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "21c1a2e9faa716cc",
+  "title": "[11월 생보사 GA M/S] 토스인슈어런스…AIA생명 25.4% 선두 유지, KB·미래에셋생명 2위 각축",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34426",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:50:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "생보사",
+   "GA"
+  ],
+  "score": 4,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "AIA생명",
+   "미래에셋생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "6ab102db3084ac00",
+  "title": "[11월 생보사 GA M/S] 지에이코리아…석 달 연속 비중 키운 한화생명 24.9% 독주, 동양생명 2위 도약",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34434",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:45:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "생보사",
+   "GA"
+  ],
+  "score": 4,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "한화생명",
+   "동양생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "6c431523d60fc907",
+  "title": "[11월 생보사 GA M/S] 키움에셋플래너…석 달 연속 비중 키운 KB라이프 20.8% 1위 탈환, 흥국·메트라이프 뒤이어",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34425",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:35:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "생보사",
+   "GA"
+  ],
+  "score": 3,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "KB라이프",
+   "메트라이프생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "4e555eac15e41a46",
+  "title": "[11월 생보사 GA M/S] 에이치케이금융파트너스보험대리점…한화생명 30.9% 독주, 하나·KDB생명 상위권 도약",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34385",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:25:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "생보사",
+   "GA",
+   "보험대리점"
+  ],
+  "score": 4,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "한화생명",
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "fb8828e94b52798a",
+  "title": "[11월 생보사 GA M/S] 프라임에셋…신한라이프 15.3% 선두 유지, KB·AIA생명 상위권 형성",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34433",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:20:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "생보사",
+   "GA"
+  ],
+  "score": 4,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "신한라이프",
+   "AIA생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "b1dfcb04e4ea86d4",
+  "title": "[11월 생보사 GA M/S] 지금융코리아…한화생명 30.8% 독주 유지, 동양생명 2위 도약 속 상위권 재편",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34435",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:10:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "생보사",
+   "GA"
+  ],
+  "score": 4,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "한화생명",
+   "동양생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "4c85de0a5489c933",
+  "title": "[11월 생보사 GA M/S] 에이원금융판매…KB라이프 6계단 뛰어 1위 탈환, 상위 5개사 두 자릿수 각축",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34384",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:10:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "생보사",
+   "GA"
+  ],
+  "score": 3,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "KB라이프"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "443781b5598e1a95",
+  "title": "변호사 안쓰고 AI 활용 ‘승(勝)’…실손보험 새 변수",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjM0wwV2NhZGhHLTBRNGthSEd1emQtYXdrbl9JaURHM1RhelhnOG1BX1duVlBPbkZIQktVXzk5WXY4MDhzMWFpRDZsNHVZYVFKNWhrb0xETFBpZGxtWnlwV0pmTQ?oc=5",
+  "source": "데일리메디",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:09:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "사회·인구·기술 변화"
+  ],
+  "tags": [
+   "실손",
+   "손보",
+   "AI"
+  ],
+  "score": 4,
+  "feed_name": "사회변화·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "ebc0bc005c7732b6",
+  "title": "차기 생보협회장 민·관 ‘3파전’ 예고",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=110997",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:04:24+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [
+   "생보"
+  ],
+  "score": 3,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "생명보험협회"
+  ]
+ },
+ {
+  "id": "7d067dc81bb44bc2",
+  "title": "[2026 보험업 결산] ③실손·간병보험 구조개편…손보사 수익성 관리 고심",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=110996",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:04:24+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "사회·인구·기술 변화"
+  ],
+  "tags": [
+   "실손",
+   "손보사",
+   "간병"
+  ],
+  "score": 4,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "6d2dfe1514a5bdcf",
+  "title": "보험대리점협회, 법무법인 YK와 손잡고 설계사 법률상담 지원",
+  "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94468",
+  "source": "한국보험신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "보험대리점",
+   "설계사"
+  ],
+  "score": 4,
+  "feed_name": "한국보험신문",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "879046e78bc1de48",
+  "title": "[2027 독립이사] DB손보, 첫 주주 제안 여성 이사 재선임하나",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nMHk2OGJ1RjlFbnh3Smc5aUQ0Y0JFZVpJclFEcGRtTDdHdHUwQzNTT255Y0ZwVGdwckVEcFBQcHpQMG5fcGp6MEZWUVpEY3V2Q3RDakZLaXdBNF9DRzB6aFkzcTUwSVNm?oc=5",
+  "source": "FETV",
+  "source_type": "media",
+  "published_at": "2026-12-16T21:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "7904a2a6d8fb6a56",
+  "title": "DB손해보험 대구중앙사업단, 남산2동에 이웃돕기 라면 60박스 기탁",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NU0YtOHQxZGRUYm9Yb0c4ZXhGRDk2NVo4cE9vU0NqY0ZXWXdfUU15MWsxZTlLRUlmUkxfZE9DNHpQalJzajA3eWtUZ3RGZVlLb05XMGlWNk90WUhBdGpyeVdrelVLeGM?oc=5",
+  "source": "씨원뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T20:35:15+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "9839aa0ab4107ebc",
+  "title": "[종목 브리핑] 삼성화재 외국인 순매수 500억원 줄어",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zcE5UcGtXbklrcU9EQWV5WTJMT19QMTg5Uk5LVnNiSFg5aVNtX1psY3NoZ0FxV1RRMEp6clpWcFBOci1SSC1zSzdYdkJNUWFDb3VIQ254WVEzNkpZalJjaWV3WDYydw?oc=5",
+  "source": "비건뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T20:03:38+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "1b80633bf7106599",
+  "title": "국민연금 돈 20년 굴린 최광욱 … “자사주 소각·배당 확대로 1만피 가능”",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WaXUyTHl6dE92STNXbkRZVmJzRnpJVFBpeDcteDVBS3hmT1c5VzRwOGdydnI0SmNDT1drTlZCTXZ5N0E5YWxZOGdwRjBOUkctSkE?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T20:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "자사주",
+   "배당"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "1969b0788897d16c",
+  "title": "“변호사 3명 꺾고” AI로 소송 이겼다…대형 보험사 상대 1심 승소",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hRmlPYzlxalRlc0RnWkdlMzhQRk0zVzBvV2hzQmgwREFlV0VzRUh4T1lkTE5Lc1VXTTVTWGhsMUxrRDJTTmw0cm1YcXdxMkJUUXllcVRXQU9TZ1ZjVkl3dENpYw?oc=5",
+  "source": "한겨레",
+  "source_type": "media",
+  "published_at": "2026-12-16T16:25:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "사회·인구·기술 변화",
+  "sub_categories": [],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "사회변화·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "caa1d9f80f2c6a22",
+  "title": "산은, '매각지연' KDB생명 1조원 유상증자 추진 : 네이버 블로그",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUVBYR3F4Rkx0UTU1UkxNNHVkRjBLNXkxRl9kVVNaTFZPbmxnT1NMaU0wZFBxY0FvajBFRFdBZDh4QklkR1VnNjB1TDB3ZEhDeWRJZm5oendSSHpjOHhVSnYxdlI5YlA0Tk1LcFVqeXJEOHRMWm8xeDNtUGZlRUdtWjB3TFdpdlN6RE44dHpWQQ?oc=5",
+  "source": "Blog Naver",
+  "source_type": "media",
+  "published_at": "2026-12-16T15:33:03+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "070d274a8b9ef7b3",
+  "title": "금융위, 보험해약환급 준비금 규모 축소 추진",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNnRDVmZZVnBaWDZ1QkpFRDZtZXhoeWp0YVd6LUJwM3ZfZkdsdU1kT0RCTDZmR0xibTc3RHlHNDRGRnJkbjlDTWFPNmVzZmgtSUFUM1JRWTE0ZjdtNUpqQVhld3JkQTh1cDk2U25KRkRqM09iRWfSAWZBVV95cUxOWFk0VldWVll0X3FWemhhNXZqdjZTOG5tMnBlQWpFT3F0UzBrZTRyRlZGWVA0SDFxM0dUejUxR01TaDJOSHVOYXFWRWdUWVZLVm1FSVp4WUVvUlRjRlFLREduOGhsTWc?oc=5",
+  "source": "동아일보",
+  "source_type": "media",
+  "published_at": "2026-12-16T15:30:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
+  "id": "4fcebbdecceb149f",
+  "title": "반등한 AI 관련주, 지금 사도 될까…\"추격 매수보다 조정 시 분산 투자\"",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80VTE2UEVXUmIxUTJRSjdob25VRV8tOU5fRUpuY1p4bnY4R2c1Mko5M1FZREdsbVRrNk1rcjUzWVJod09rcW45Rk1CUUhBQ1B1WDRVUU9PRUFySElvdUgwVtIBeEFVX3lxTE5NV0s4b0tZS3Z6MWNRbGtqYnFQVDhpamZBRENGZ3ZqY2E2VVdJa3ZNdGVDdFNfNU5La1M4UXJ4elBEcDBVVDVvRExBWXM2S1poX0tOdmhUdHZFWE9hWks5enh5SEg1ZjFjRFAtdGRkcl9FUDEzaVNTOA?oc=5",
+  "source": "뉴시스",
+  "source_type": "media",
+  "published_at": "2026-12-16T15:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "AI",
+   "투자"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "87f026130c6b9feb",
+  "title": "한화생명 '오렌지 산타'…지역 아동 40명 미술관 초대",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0SlJIY2w2UTJfcmdjTTkxTVVGc1hXRFQ2OHFDTjloZkVnd2E0RGVHUGpsZFdlLVByUDZ2YnNmM2MxTTdYaDNXVHVLSTlZVjUzeEJia2dFUjByWjlyaWl6YjFCQjVtRTZKN0hIeWttVm0?oc=5",
+  "source": "코리아리포트",
+  "source_type": "media",
+  "published_at": "2026-12-16T14:54:52+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "47312511962badfc",
+  "title": "'28득점 부키리치' 정관장, 흥국생명 완파",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pQ3RSTFE3aFdESFF0eXZiT3NaVVpsSUZUeG5wT1IwLVkzb3JmcC1Bcl9LdHR4NnQxMUtsc3N0c3VjMzJDd0N6Wjc5RldKUlFjM00zMjkwZF81ZGfSAWBBVV95cUxNODZOLXN2cEF0ODNPZWdxbHdVSU1vclJrMUI0Z05CZ1hSMU43dmpXNGN4MnRqODhaMURkQ1ZDTUx4UlAyczhtZzc1cmRDWUxDOVFTb296X0hkVDBYUnBnbXo?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T14:32:04+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": false,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "f97c8468cd2d400b",
+  "title": "’28득점 부키리치’ 정관장, 흥국생명 완파",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtNTFKMmlQQlpjRHZ2ZWMwT09fQ2J6NThYaEJzY1hsZl9hLTVDd0FyUk1UX21tRXZKckhhblNkTkRIOU5MbW8ybG5HWHEyOGI4bW1DRUl6X2d1Z0hmWTA4MWMwRWF4ejA?oc=5",
+  "source": "연합뉴스TV",
+  "source_type": "media",
+  "published_at": "2026-12-16T14:31:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": false,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "adf9d3194e1eb262",
+  "title": "한화생명, 퐁피두 한화서 ‘오렌지 산타’ 연말 봉사…지역 아동과 문화 체험",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vZEtKWXRxemZIRXdhS0trbEQ4WTdZUXYwQ1dVbXFKWEh4MTBBMC1ielFYSzgteWxSd3NNZjlSVW9MWkk1OGJSWnhkX09OWDM2RjJqTkpPSlViaVFmaW0yU0VZaVhieE9tbjhv0gFvQVVfeXFMUFE4TVE5YWZRZFFTbWlJckVlVVhld0d3Nk5iQzVnTUlKRlU2OGVHM1Zib3N6QVR2a0xvcC13SHNQNUZhX0ozNTRNMmFwR2NXM2hSQ2Z0Z0pIRUc2MmJSX1Z1cVB0c0VfX2FERkVxbnRJ?oc=5",
+  "source": "더퍼블릭",
+  "source_type": "media",
+  "published_at": "2026-12-16T14:05:30+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "ee41fe46b43a091f",
+  "title": "6년 손실 끝나나…'5% 美국채'에 월가 돈 몰린다",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVBsSjZQUmF3N3g0cmFCY3hicksxYUNVWk1QZDJhODBhUE9KdUZhZnlDVTA5ei1zTnZONy1kT1NvNG9HejdGUUYzbzl6QVJ5ODhmUGJFcU5rSEdMNnNhS0VVM283S1ZEeXJDc1N2Q0t5QkVJeXI2dmRLaFB3N2R4cw?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-16T13:54:14+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "국채"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "cab1da535dee77da",
+  "title": "프로그레시브, 11월 희석 EPS 1.03달러..전년비 37% 감소",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVmdvTlBVNDByMjI1dk1ZRDgzTlZod3Jxa2l5VzhucGl6YlBuUGdPZ0hYQlpWdnluREZQSWs0d2Z6YlJWWjdDY0ttdTd0Zks0Umc?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T13:47:11+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "5d7b33fd11dd901d",
+  "title": "[AI상보] '러셀 31점·통산 14번째 트리플 크라운' OK저축은행, KB손보 3-1 제압",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rRUhpOWp1LUlGd2N2dXcydmlqNnRkdU9Fb25PcVVDUTRGdXk1RXhxX000Y1BOc1AzRXM0SGh5a005MWozTEZoXzZqbGNQUlViSUZmbnd2cGNSYUtR?oc=5",
+  "source": "뉴스핌",
+  "source_type": "media",
+  "published_at": "2026-12-16T13:16:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "사회·인구·기술 변화"
+  ],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "49d9299ce027af57",
+  "title": "[AI그래픽] 16일 KOVO 대전 정관장-흥국생명전, 정관장 공격 성공률 46.32%",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45WkFBeW1teVRUa1pxdGZkbm43eGJsSzdjUDRRdGpfb0FCdTNyUmpjVW9PX0FZb3M3ZXdWZ0o3RHJJMVZCM0pzNTMtYkZ6WVlYYXJiLUpGcVN1NkZn?oc=5",
+  "source": "뉴스핌",
+  "source_type": "media",
+  "published_at": "2026-12-16T13:04:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "사회·인구·기술 변화"
+  ],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": true,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "029559f1db92a719",
+  "title": "디파이 테크놀로지스, 자회사 발루어 기관용 AMC 출시…운용보수 연 1%",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qcUZ1OG1iSXdPdmhSNDMzMXVQdUExZHdiZG1DeUN4amp5aXF6QWpTTmZqclg2MkItZFFBQS1fVFVUaVB6ZzAyOWxMT2dyV2F5Rmc?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T13:00:52+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "출시"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "f0bf599981590e80",
+  "title": "삼각편대 64점 폭발...정관장, 흥국생명 꺾고 2연",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUduYmlybm1RREhDekstSE5ZT0lxLU9tX3k4ZzlNdFhEYjk4MXBzTkFkaEowbFp6NVRHV0ZQcmVDRVAxZ202SFVtY1UySjBGQ3kzd0MxdjlIaG02S3VHZ0RyNHB4aXZUUkhnMDBMclVYSWhMMUJFSGJvb3FJd2xDaA?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:59:45+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": false,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "7378ab0ebca117f1",
+  "title": "'부키리치 28점' 정관장, 흥국생명 꺾고 2연승",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83SnBKR1MtVmNZOFFQVGpzRFJQV3dnakloUXRvbzV4ekRuVnByUXBwOUFtRkZTeGFhTEJEaU5IbXBHSHNNc0ZJdnppelFUejJid1hNb0M0UzdXTVFTcUxIbG9sYnJVU2E3SkxHZmNR?oc=5",
+  "source": "한국일보",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:55:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": false,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "baa77cc73951f72f",
+  "title": "‘러셀 트리플 크라운’ OK저축은행, 최하위 KB손해보험 격파",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbkFwMDh5a2hLbmRlNTdiSGRaY254VE43bHYyVmZ1d1pLUXZBOFlCNEFoTEVRb0YxR3d5bG9OU09ubXhhWEYtZ014LUdEWUNwX3Y3eG1NOTB1QzBrMVdrZE9UaGk2YlhRbmdEX043Ql9WMGdDTENhQnNkZFF4bzNkRUFJWHpPQTRBa3JpYk0tcF9hNFFmU2lBUmJyMEtTdnFuWC0yUk9WRmFBV2VWc3Z5OENFczNuWUxoZnVTLVI5MHhmR25keV9QVXZ6X2pFZXo1UXlLZ3ZrZzBWU2J0eHpyWmpkMDBtdXdtN1pVMkl0ZzlPX2JqSHR1RldsaGFUZ09aS1hsenBZVGFNQ3My?oc=5",
+  "source": "데일리안",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:47:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "8a844d6749d57787",
+  "title": "'러셀 트리플크라운' OK저축은행, KB손해보험 3-1 완파",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVmsta1lnQlNXUDZReHRjb3V0eEc5RmxKX2ZDN3JqbkdBbUg5anZBZTAyQWJYdzFvUkZNLVNwV1haME9PaWxYa1hiOEx2VXhzUzBfam1KZnRGMVJUbllIZNIBeEFVX3lxTE1CQUxUdUt6YTVjX0plWEJ2SnhiM29xUG9Vb3ItTWEzZFFKQjd5Qi1nZGU0bWg3Y1NlcE11RkpjTmExaVlUUnJKV2VBRzlxUTVxR3RDQjRpUE11Yndzd0JrOGRlbW9KV2lUOGJOVGsyY0FyWU1zXzVhUg?oc=5",
+  "source": "뉴시스",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:39:44+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": false,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "d05f51be43ed552d",
+  "title": "신한라이프, 소비자중심경영(CCM) 6회 연속 지정... 국가대표부터 시민까지 스포츠 ESG 후원",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15MWpFSlVQb0VaWnoyMGdTNTFWUi1MNld1TW9jcXd3bTc3RkZfb0hhUFFuQ3BZemg3bHVMV2xWZm1sYjFjRGtVSE8zYk4zdkNNQUZiSWZaRC1ld29UVXNyM19wRWdXdW1xNjFQdG51dw?oc=5",
+  "source": "STN SPORTS",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:39:33+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "신한라이프"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c3cf5d5c966907e4",
+  "title": "메트라이프, 11월 사이버공격에 미국 복리후생 포털 데이터 유출 확인",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0lzU2xWOVZaUm9STEl2Z1pTWjg2UGJlenRyQV9JMjJXRlotc3BGX3lrelJBaDBzU0ZhU2lvNDVpRVpHVDhSYl9zSGItVkRWUlg1SmFqZnNOV09yZDd3UGVaOHZ5VEJ2VXVWMEhRTkp5WEV0WE5aaWZtM3pUdHp2X3BBXzRHWHdpY09WTUttQVpEeUFhd2hsX2NoX0dWVHM4N0thSXNteFN3YU9ha2E0QU9CYw?oc=5",
+  "source": "CEO Economy",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:36:12+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보업권·외국계",
+  "relevant": true,
+  "companies": [
+   "메트라이프생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "038c97c160c8b066",
+  "title": "[AI상보] '염혜선 노련한 볼 배급·부키리치 27점' 정관장, 흥국생명 꺾고 2연승",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tdVVNM0U3MXRRUkhOZFFXelh0dmpWZzNGcDNaYUxNLWNxOWh2aG5FWXFNOFU4dmh6aXVHckwxalNqMEhmR1k2SWZsVVZNcWZpcUxwTkRxMFJ0TnhL?oc=5",
+  "source": "뉴스핌",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:24:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": false,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c24f6d4f8be3e911",
+  "title": "'삼각편대 폭발' 여자배구 정관장, 흥국생명 꺾고 2연승",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iWkFuZFNzcUtOay1TM1NVRWtTUjZQUkljQUg5UVJQdWF4WVVPRFV5dWZTTUkwaVJqWXZqS3RNV3hDWVJZMk5JLU9OTzFhU09Wdl9sTS1zM3hkYlHSAWBBVV95cUxQWnM0VWZtU0RCTzhJY3QzeHBtbGdhNWJQQ2c0c3ZySWwtM21ndnVlQ1k0a3c3RnkwSHY5OTduazE5RC0xZEJOLTNXV2YxQ09JSk1yRXFSY0R5NTlGSXFuY0c?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:23:18+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": false,
+  "companies": [
+   "흥국생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "f69094c70c1b49dd",
+  "title": "‘러셀 시즌 1호-통산 14호 트리플 크라운’ 맹활약! OK저축은행, KB손해보험전 3-1 승리로 하위권 탈출 발판 마련!",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KY2R6emJvMnE5QWxQTzBUX0MyMUVrM09sT0FldmtXVWxHcFpCZzRJbm9pS1pqaVBobF9DV2lzR1ZiWWYtd0RVaEptelNCcEZZNUFtTjYyczQ4aEp5UzYwaFF0THlvUGxLX2pkdzlnWmVoQQ?oc=5",
+  "source": "스포츠동아",
+  "source_type": "media",
+  "published_at": "2026-12-16T12:13:47+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "4c5483577e3a912e",
+  "title": "기업은행, 부실채권 2.4조 털어도 잔액 증가…산은 KDB생명 1조 증자 추진에 인수 실익 '시험대'",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KZk0tXzlIMDJxcEw1SEE3Y2JEb0t3UWNZLVIxWHdwZVZCcXlZc2JfLTZSYlNUUmtwc3hVcWFMa19BQmR4djB1aURNNTZjRG1NNzUtQzYwZ0RFN1dzdVBLVV9JVDZ5azJ4?oc=5",
+  "source": "녹색경제신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:58:23+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [
+   "생명보험"
+  ],
+  "tags": [
+   "채권"
+  ],
+  "score": 3,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "4aa1dba39e6de785",
+  "title": "[사진] 경기 함께 호흡하는 라미레스 감독",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yRF93T3d5UGlUWUUtbjlIemZzU1ZnUjEtU0hsMExOeEF2RnN2R0VPQXhQNkpnWDltRlJQNG5pcVhtT3FMQ0hZS1UwNnJMUXBYQzRxYzNCVmJ0VlFVSjhneVpJUDE4MXdSYUHSAW9BVV95cUxNbGlhakxiVm5JcS0xaU1GeUI2c3dkUjBJRThPaXh3YklqcFViY3VaZUhnbFN1YlhCSmJ4LUNJY2ZYNGNzRGhrU19OWEZBdFVLUDJiU2taYmxJd0U5N0w2bjctMlFhZFVRelhzQlNPREk?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:53:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "8739be27c93758cb",
+  "title": "[사진] 라미레스 감독, 그게 아니야",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pM0t2YmQ2MTJ6WXZyVWtJUmJ6NE5jRUFCaW5iY2tfbjZHYTF4eS1uNjhLV2xfMUFxWktWVzVHcXRoei1kNTI3bllxWHFlWVhZUldFd3FuM1ZuOFlLWC0tWHVWNmtRWXBMMWfSAW9BVV95cUxNNDY4Sk9SYlUyNERRdlVNQVRzODhjR0kzZ05hRUI4NTliZE84cTUyV1loU1g0T29YekxLS0RKWGY3Y01TM1d4X3VJd3U3cWhnQWtvUHVLV2FwRmRReFJwVjhfWlAtazhnRUYzQ3dTTE0?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:53:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "5bb6c8966f5b22d8",
+  "title": "[사진] 아히, 높이가 다른 스파이크",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oeHdISXlDOG1Fc21PZF9YM3ZneHhCTEdteHFqenQwUkpvUkFiRXppSU11VG1zeDA4Y2xEOWVGNG9ZcHFjWVlWVWllWE53RUFYMzlNdmVmbWRrVUNGdWExckRzOWpCU0toS0HSAW9BVV95cUxQdWVzUnhINDdLQ2hVbWptVElZZllKRkdFaHAxSUEyWWN1WjFncTJ0eXFIQWM5QXZ2V2xpWHRpTHRYWm9jOXFQMW1FV0YyYmJWUlU4Z1Y0Tm92YWNhWDU0cURhSDlob0dpZmVtb1lQeVk?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:53:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "bda0ef2434ce77ff",
+  "title": "[사진] 득점 기뻐하는 KB손해보험 아히와 선수들",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWElMSkwtT1NnSS0wdVBvdlpvZXN0a3lJOTJuRXFMY05fWnJuU204ZUtaN3dGRDB3dzJqaEFvMGIxNDVGNjZYc3Z5U1U4RlduMHRhQUZvOW93UWxZcWdWOWM2MnFGcThZd04wbHJuMWoyQUFuSDRoeXg3OEhMNm9yUEVMNlc4eXFn0gGcAUFVX3lxTE1BZkdVQzQycHh0NVk5bXpnMEx1d0haSjVMMGZ3UHBaek45RWx0U2ZGYjhZY29DaF9GdHJ5d2E5UmZPT2EwRWpMUFRDWm5zUll0S3pyenRmcnhTSngybXN5R01IeGlFSzBleHI4WmQwaEhPRldTMFlSR1hkcnFZUjB3VXNxeE5QSjJvRll3S0JYOE9uMktrQTljTWxQYQ?oc=5",
+  "source": "Chosunbiz",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:51:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "7b24918ba42e3a5d",
+  "title": "[사진] 득점 기뻐하는 KB손해보험 아히와 선수들",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdGt4M0Q2WllpSmNnVGpjbldBdzJIOGlDVC1URkxLay04NW54aUFxX3lDUFYyLTdzZ2NucmVTNEFPcDJUUEJfblhNTmI0Y1BvWmVKaFFiNmxEV2hVQ2l4TlhfNENFS1dHS1c2dGxzSHpuRFdyUG0wejhtV2xiUEw0UnkzV2M0OElo?oc=5",
+  "source": "조선일보",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:51:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "1874b9837ad5e5e4",
+  "title": "[사진] 득점 기뻐하는 KB손해보험 아히와 선수들",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRYzJsMEotS2E4RGVDUVFMU2JjV3E4cDlIcXhfd1VCM3BtV1FSSWZ3SGRiUURDay01V0JCUndIYWRXRzYxQklYNWZXVUsyMkFuamlaQ0xURzZTSTNGVlhxYy1YTEM3QjlQeFHSAW9BVV95cUxQRXpLV0I2VFVlYTNqMmpPRkthWlRPNS1kWENvSGZ3MEQzSndDSHg4dTVyTnVJYjRHNUpuc1hhM0ZuRTUxeVFudzZnaTg2SWtBSTdzUWVYUkxNWnFpOVIxRU81d2xvLU5xamNsR2tQZGM?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:50:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "dd3924f7cb993b3d",
+  "title": "[사진] 득점 기뻐하는 KB손해보험 아히와 선수들",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0NXFsNWo5bTRkMk5DN0FBN1RnYXFuS0Vla0JxaHRGdzZsUlVhNl8zRThVV3ZxQkhYRkkwbWtncU5aaVBXMTMyWHRSNWdYQUhfQTJ5Mw?oc=5",
+  "source": "OSEN",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:50:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "c91a67fdedf5bf25",
+  "title": "[사진] 차지환, 스파이크 받아라",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ibUl0a0pienBKeGFBZ0x1UUFEbXo0NEJYNDR0OER0NjZ4OVlwME4yMk5YcWo2WC0xLVZaMkJjdm1SSnNfa1Y1RVNvTVZRbWFuQWVXRkhlOUN3VHdnazBwWklwdzlKX0RMQ3fSAW9BVV95cUxOZDlVY0g4Q194R0xyamFwa2dlSWlfQkgxWDVHX25VLVNGVHE3Y2l2YktaZWFVZDlYWm1xelk2VDhFV0JHdG9OVlVTLUk4c3hseWZHZUU0dHgwUTFDYW4taml5MF9kRmRRUlRURndNTFk?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:50:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "fd59cd859baaad87",
+  "title": "[사진] 임동균, 내려 꽂는 스파이크",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JRTFLM05Ob0Q0X0FiZkVVcFJsLWxQc1BJVFgtNlhsamlpUVhkNEhhNVFkVmw2MkMtVkFsVDFXN2xzQlFNaFRNbWVHM0Z0UjlXd2g5LUs4T2dINjZIWHc5cjZvOFpRSTBoN2fSAW9BVV95cUxOREp0MXo2MnEwdTg0c3VDSlNFQlMzdklIeGpnUzJXbzNjN0RwY1Z4UXVDaktadzA4dmluTUpEQTFnNjVkQ0FYX3lUT1pVMkdxblBkNXN1eWIwa1NTMXltLW1TREFjdnNEa0lTaGsyTUk?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:49:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "85aa3c7652994f88",
+  "title": "[사진] 전광인, 블로킹 피해 살짝",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wYmt4OS1YYmpQN0FjR3NOV3NVUUhwSUJybWFrQmdJcDR3aTNPRkVlMnRuU0dtVXQ5ZzRrWVhWVVpnRXdGc0RCSFUzMFNwT1R0WUNncmd0TTc2TDFQaXc4eHgtdG1QRy1sQnfSAW9BVV95cUxNbUtOVDBMeGlrckw4eE5wZUhyZnc3NFFXWlZaMWV2Q3V5OGxMMnU1c05mMDNES3hNV0lLVXFCZGQ5UTB3eS1JUnJ1bG5mYXVxdGVQZlBBUlhaX1RpRVpPVExHSnNEb0lqWkxOdGJMcm8?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:49:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "6044fc2da08958c9",
+  "title": "[사진] 차영석, 빈곳을 본다",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00Rmp2TXpNQkxGZEdCQXZNMUJlaTdBQlZHOUR4NmM3bEdQckpHV0VJb25GQWZXT09HQkdKNzNlTENuWFZ2U3VtUFN0NkxyQlZxQmZ4VTRVOXBsNUNYN1ZCNTZrMlBvV3kzUFHSAW9BVV95cUxNWHRIMnlOcUpDMmdUYzN4b1RkNW5lZmdWNDlGVF9remNUYUszVThGeXptVGVKMkYxVzVvUmRncl9EQXdZNGZfQlhablppY0ZOMXhCb0R5eFNCNldlU0ExbEE1NGZyQl9rR2tJMG1sUzA?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:49:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "badeafdd65ee5a25",
+  "title": "[사진] 차영석, 고공 스파이크",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MeUQyLVBRamN5OUVBUGVNZTE0Q0RLM1NNT3lrV0g0VU1uNzBXSWotNTJZMGMwNnd4RUhJNUU3ZVh1aUlJQXQzMjI5dHNTYzdEbmF2Z0xvS2Z1Y1cyakMtcU1mcExQOGhjdkHSAW9BVV95cUxQR3VLZTZVX2dCYkw0dkt1S0tubzh5WGl5LXMwcDJfYTFNSHdFT0pmZXYtUmE4Tm4yY2FlLWJ1NHZEWkFYaEYtWHJ2SklPNDF2cW4yQkwwdnZhNXRNY0RqT1dTeHdGTFFiMUVGTFFnbEE?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:49:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "78d0eb2d2fbaa1f9",
+  "title": "[사진] 차영석, 스파이크 찬스",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nUk9taHdydWZRcENsSVo5Zm1sX3JmSjVDc3JxWmdFdzl2STNtX3dfUElXWlFaU1VuQ0o3d0lZcDQ2d2RPRUs0bzV5SU80eXZWSGNNN1BjY19DN1p0OHd4cTRlMjYtcUIxSEHSAW9BVV95cUxQdThIR09TUkhERFVmdkN3V2FaaEdFdnFWTGdkRmcwOHBobVNETEhIOVF2bExXVzFjeFhMY3RJLUJTXzFnV2NZcHR6NF8zaEJGRWgyRnVlM0RFaEFMWE1iME5faWFENVFFXzZqVWVnNmc?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:49:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "e98c276db04d77c0",
+  "title": "[사진] 포효하는 아히",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xVlB3UjZpckJXeTNtOU9uQnV6T1ZXUnFpSHQyYXZ3WmVUM2dSdVExSDhFYkRFQTZmeHBtTmZwby1UUU9zMVZ3UTNWTXo3WlVRbVN0LWtKejZ2N200bi1yZm9wb2FUYm9ROVHSAW9BVV95cUxNbkVNc2pjSndTWDFnbGFlZEJHcnJnejhoOUJ1QUxnTUxuSWo3VXNoTGtDUDVGc08tX3FGREJYeVFaYVRnNFUwdENLaXNULWhvUHZyQkM2N3daMklkQ1dsWW0tQ1o0RU9TRjZ6aWtoTms?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:48:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "0ca21c93459a1a9f",
+  "title": "[사진] 아히, 득점 성공이다.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nYmVTd3ZpdXN2bkZyb2dvd2VYZnliX0F5cVVZQUFjY2p6eGwyUi0zRnA3b09ZMVFVUk5tek9hVTVvQVZ0M25WUVFjeDk0NHdyMXJWWVZuQVFEZzhaWHB2Ukxpd2J3ZXBVR0HSAW9BVV95cUxORngtRGxsNVBrQ2MydDVjclhEY2U5bllkSVZhNkxOcHdweFZNRVFnUVJnZkJkbzRCd0FKYzZMQkZBLTVXMF9MaE85TXZfOExJTzRabmdfR0NLcTRLNHd4cUZRTXl2Z2Foa0pvZ0otTjQ?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:48:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "29975e4be39b8634",
+  "title": "[사진] 페이즈, 블로킹이 너무 낮아",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5md3NZdnFlaFd2UUdtVXhsc3E1RXJiM3FBU1czQkVhdmExZkZwaXJTcW5XbWcxZ2dwaHE4bmdLeThETGtZVGczZmdmRTJvUE1sU0RPTF9rUURjVS1QSjh5NHdNbk5ZOW14ZUHSAW9BVV95cUxQQlNxQnVlVENoYjBLMlpSUWFlSUMwWFlLdXFTLVlONm92WTNUNmtMYno2U3U0aUIyN0VITm93cGN2YlJUcWljbXB2dzJLOXZrQzZSQXlkWjU0UmlMZjhjMzBVYWI3Q3h0eURHN3JHWU0?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:48:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a7fba92423e8e598",
+  "title": "흥국화재 600억 영구채로 흥국생명서 자금 수혈, 채권 미매각 이어져 '주름살' 깊어져",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkOTNwTmZEOEh6UWp6a0duVDItOEY3YTBuU2RkYTZLWDhrOFRLdzh4MFZ0VWNQYWotSW1FV2RsZU9lRE1VNzRmUXllRFBaUHVlRWZsWVNEVHN5SW5rcV9pRVBBZG9LV0tnNllsUXd0RFB6NzA?oc=5",
+  "source": "비즈니스포스트",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:30:26+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [
+   "생명보험",
+   "손해보험"
+  ],
+  "tags": [
+   "채권"
+  ],
+  "score": 3,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "흥국화재",
+   "흥국생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "d1a28207d317584d",
+  "title": "가격보다 '대주주 적격성'…예별손보 매각 안갯속에 5대 손보사도 '불안'",
+  "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34512",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:08:55+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보사"
+  ],
+  "score": 3,
+  "feed_name": "보험저널",
+  "relevant": true,
+  "companies": [
+   "예별손해보험(구 MG손보)"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "86d221783b26aa8b",
+  "title": "문신사 리도카인 5% 이하 사용 허용...책임보험·의료폐기물 처리 의무화",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NNTBUZ2FERUdFRElmN2Q1aHVmUjZ0VXZrS3BFdmpaZ3ROcGhpNnNUUElEZk0xbkNHSEs5TGxkWHQ0WXcxci1LWGFaeWFhQlc2MjJuRXFrbUtTdW43OTkwU0I1QkZIM0l4TkE?oc=5",
+  "source": "의학신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T11:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "6a4dd0993358e1ea",
+  "title": "경산시·DB손해보험, 딥테크 창업 지원…팁스 기업 임당유니콘파크 연계",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnBlcHE4bjZWWktsRk5mSzNxd0pkT0NDUXpZOUNXcm5HYjNGTjFJVHZFeU1DTEFTM1ZRX1IwSWhmdDdoTEV2R3RsVENtcWpnNDh5WTlqbzNVc3Z2czdLRkZJeGEwOHZmZG5tdlA0c05BSVlFRFFfMzhkS0U0WHl6ag?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-16T10:38:21+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "84bb6f9078966b4e",
+  "title": "손보협회, ‘2027 교통안전 시민감시단’ 출범",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmdVJxSkpubFBld2F0bUNMUlJ0SDRfWUJYSHVYWG9IbUsyTlN2UTRHNnlOYWgyY2xUeFJycGFsaEM4WTlaaE90Yld3Ql9YemhPMm8yS2t0X2x4dFpTeW9DSXhmSXlQSG1ybElTYVpPY1rSAXRBVV95cUxOUTZ3LVVtaEpJbUFvZlZTRzdJNHdiMDRYNlVTeTZiNFMweW1OdU9hWlJPbVFLR2VoRFlXWnQwTFZuQkpfYWphcXNUS0U4cmRSRVEwU2RsUWhFZmVqZnA1dC1hbFJoWTFMbHlVUm4xWXZNMW4zcw?oc=5",
+  "source": "이뉴스투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T10:27:18+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "780f59f2225b35a5",
+  "title": "[마켓인]회사채보다 낮아진 여전채 금리…새해엔 역전 현상 완화되나",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnlDWXFXdXhraVV0aTdacVVCa3ozS01mVlJ3cGFPbnJYYkNKSWoxenlYLWFTMUxUVVBVcndZOFg0clJWVDh5Q1IzZnpicGk0TzVlemZqblBmVWZ6cXltbURONDQzT3k3Zng2RHN4OFR5bmhRR000bkVNb3RhNWRNYw?oc=5",
+  "source": "이데일리",
+  "source_type": "media",
+  "published_at": "2026-12-16T10:16:04+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [],
+  "tags": [
+   "금리"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "5360325659422c4a",
+  "title": "손보협회·국회 교통안전포럼, 시민감시단 출범",
+  "url": "http://www.fins.co.kr/news/articleView.html?idxno=111002",
+  "source": "보험매일",
+  "source_type": "media",
+  "published_at": "2026-12-16T10:14:05+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회",
+   "국회"
+  ]
+ },
+ {
+  "id": "0bd050cd4dbfa33b",
+  "title": "DB손해보험, 2026년 결산기말은 배당기준일 아니라고 안내",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVZDh2ZjNzSE5zdGlrYU4zdzJFbXd1cU1kWWpza1Bac2hrTUUzNVVQQkJIY2JKTlUwM3NIRW02djV6eWlyTEo0TFpuMExNVzJqMEtBUGRVc1ZlT0JwZ1lnZ2pMdXZLeV8tU1RJNG5GUmdnQlUzY2JBZnQzbw?oc=5",
+  "source": "디지털투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:53:14+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "배당"
+  ],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "3174d1fac66e3aef",
+  "title": "교보생명, 빙상·수영·유도 등 7개 종목서 선발…누적 장학생 84명",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqUjhzSkFkSmRtZjhScUo1VXBEODFQUkJJQmlvLVFNejNZQjZEMU43UzByRjFybDBEeUR5YU9kaWFJNGxkVzZPeTA2NEI0cGxkNGUtOGcyWWhGeDY1TVFBcGc5Y1JNeWl4?oc=5",
+  "source": "시사캐스트",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:49:40+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "1f7a233ed13e1e9d",
+  "title": "DB손해보험, 경산시와 스타트업 공동 육성…실증·멘토링 프로그램 추진",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdGt3RDlQRENFZHpfU2hMbFJ6NlVfZkhhaXhYTDJXMHU5dzBSTkRwdkxidjlNY2tYWUlDTFk3V3J3SHl6Y2dnVlJBUWgyQTR6VXJ3MDZJTWdTN1FQdm5Kbzg0bkhJdmJK?oc=5",
+  "source": "시사캐스트",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:49:34+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "5566d8347ae717b5",
+  "title": "[보험 NOW] DB손보·AXA손보·카카오페이손보·한화생명·푸본현대생명·현대해상",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtWWZULTlQMWV2N3lmNnhTT0cxaGhmVy1mU3YtNVBxcEluRDR3Q1p1UFRrMjNIaXZ1NjdKNmcyakV0eUVaa2RzQTlRZUI4NG9qV1hMNU0xT1hEcWlPdXkwQVllcnpMVkQ1QVE0MTZBVE0?oc=5",
+  "source": "위키리크스한국",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:48:49+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [],
+  "score": 3,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "DB손해보험",
+   "AXA손해보험",
+   "카카오페이손해보험",
+   "한화생명",
+   "푸본현대생명",
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "e5d10e5174c8422a",
+  "title": "희망브리지 - 한화손보, 12년째 화재 피해 여성가정 지원",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVaTVpdU5Yc2JFbm5pOEhyV3M3c2wwTC1nN3B2UkFvQzdhZnN4Wkl5aHp6QXZJRlRrY3N2WXVISG5yQi03b052ajB1cTROVWVKMFl0MWRVSzQtM1RUa0JlMllTbHNXV1hqMncw0gFuQVVfeXFMUGc5akNOMDloV0ZZWml4WXo5LTFhd0xMWjFkdllHTzljajFMdENkclM5VlBMWGg4SDk1MUF4MGpZMGtRT2lQWVZ1RmpZQVM1YXNITWhUa2xYRGVfeE9jY1ZwaFpGQUdSWVZvQVZTZUE?oc=5",
+  "source": "세이프투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:48:26+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "e6747eea78c4e4dd",
+  "title": "교보생명, 체육꿈나무 14명 선발…중·고교 6년간 장학금 지원",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KSU5lcnoxSjI1bUswZVNSUjRON1I4M004NWV1SkxoakY0Vm5yV2o5T1RhRDlfZGh4QU5oUGZFWUk3VTc1bmtLRHNuWVpycldPNG4wZXQ2elRPYlhVVjVDZXlTQzdxZ0loYjVR?oc=5",
+  "source": "서울타임즈뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:46:03+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "086a9e1b40f51638",
+  "title": "씽크풀 : [주요주주 지분공시]DB손해보험주식회사, DB증권의 지분율 0.18% 확대",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZMERvbWRXTE0wVVFkMmZfeU5kNlZVdXpHeTRiWFpaWDZLcXYyZnZlYjBSeXd1N092QmNDM1Y5Y2NZWFozZkg0VGxkTDZfOEVMWGxETg?oc=5",
+  "source": "ThinkPool",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:45:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "ca38c4c67d2ebfcc",
+  "title": "손해보험협회-국회 교통안전포럼, 시민감시단 출범…교통안전 사각지대 줄인다",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtXzN1RUFYNGRETFFfdDMxcW9fMGhWTVhPM3VjQ0ZibFZ3Q2d3ak1KYkJzd1UzcXZDNjlsV0VwQUY2VHdSZ3BSOXgyTVl3RGVDc1d3RkFycGI0T1luSzJ0UDNuMHBWZlRVUE1V0gFvQVVfeXFMUG1odGRqanhOR0d4cjFfdExkdnF6a3VLSFYyLXEwdGFxTG5XelZ5cWxCcnRQcGF0M0VLZU85cU9ockRWZjFsNmtuUl9MWnJkVk5MdzdPTUpDQVIzRVBHbVRPY3FHcThtN3ZGcUNfYmZZ?oc=5",
+  "source": "더퍼블릭",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:38:51+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회",
+   "국회"
+  ]
+ },
+ {
+  "id": "e70dce3e7da1d303",
+  "title": "변호사 3명 선임한 대형 손보사…챗GPT 활용한 개인에 1심 패소",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Wd0MtalZtUGdlSXh4bkY5R3dKUzdyUm5CWGxOWXpZUXJ5ZElJZEczTzRJX1NkNmJCLXZ0N3F4WnhXLUp1cHVfZXFXTDlaMmNscWY1RHYyNTFqcUdlR2ltTTdWV2VtcDh2NVBqRTB3?oc=5",
+  "source": "S저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:38:28+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보사"
+  ],
+  "score": 3,
+  "feed_name": "손보업권",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "5c4921b2a849fb2f",
+  "title": "삼성화재해상보험, 2026사업연도 결산 배당기준일 정기주총 이후로 지정",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xdGhqTTAzQmMxeU1HVHI3UmVpUk56Rk11cUhnTHFfRElFTnVMVF9sNFQwdEpOaXRjbkMyVGpwbGJMZnJnSjRnTDYtNU1HcGNRRzgtempseENHVWtHWk94aUpIQlZkdG5yak1Oa2hicEdWQmtZOEY0X2NOUQ?oc=5",
+  "source": "디지털투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:32:15+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "배당"
+  ],
+  "score": 2,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "40d5c1e9b67779d1",
+  "title": "손해보험협회, 시민 참여 통해 교통안전 사각지대 해소 나서",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzZllxVXJoQmo0LUc5eEQtNHA4QU40VzVGLVZ2NmJqR1ZMZkNiRUczcXdoSHlYR3pmeTJxRXZKSTlXemhMQmw5S0FXR1owdGtMNFNUbUhPRnB3YXhDaFJMMXlScS00MlZvT0M3XzR30gFyQVVfeXFMUHBFYmZzWEg2TjNNbTNpQjFzMTRPanRLOUY0cXhDT1ZyY1Y5am9RVVpueVhSazFKR1FISHJhbk5NX0RqNngxNHV3Z1k0N28xYWoxdEZPRzZ5MzdEWkt2V1NVbWxXeGc2SjlYdTctWHlhM2tn?oc=5",
+  "source": "팝콘뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:25:47+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "3670fbe583aac241",
+  "title": "시민 130명이 교통법규 위반 신고… ‘교통안전 시민감시단’ 출범",
+  "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94467",
+  "source": "한국보험신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:24:35+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "한국보험신문",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a53c198ef8ca2025",
+  "title": "이억원, 내년 금융정책 밑그림…\"양극화·고금리·AX·GX 대응\"",
+  "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOdENlNlZ0LW5uUDFFR0RQSGljN0NKWU1KNnNNcmZ4WXdPUGZZNW9lZWVray1aUG5YdTZzNGRWZEhqZERGdnZZSjJoSWxReFJfN3k2dFp5QkhSVWJyTHpRRDNnTVpHMDl3UFdhTFN6c3dzZ3plVnZPd25LdjZNaXVKaklYRExoWUE4SjNtb0p2MExuVXhrQ3d0VFpQV29faldIRXp5ZUlXbDFQVmtwb01adkF4Wk5LdU9PNnJEOFliMGhEX0xBelQ0TV8xdW93Yk1CQ3U5QkEtMF9uNmJ4bWxjUmlZZWNQN0hobU13RXdiRlZPVHVDZlVfUHFhQmNHa2VfblVvWHVFWXdOLVpCYS1aZnBzRlJVOEdoVWo4aWZWX3pQUzNUenVIU25DM1ZIdw?oc=5",
+  "source": "데일리안",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:23:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [],
+  "tags": [
+   "금리"
+  ],
+  "score": 2,
+  "feed_name": "기관·보험연구원",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "98022422920766a3",
+  "title": "최태원 \"한·일 경제공동체는 미래의 보험…전력망 연결·의료부터 협력 필요\"",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KU3J2UHpQY2YtV3BLQ2ZWcEczYW5wMDB2U205dzhoNU1uZVdpOVlPZUd3Zk5lZ3puVWxlRTV2Zm1HLVU0UWY5SkZ6aG80ZWh4cmJNTEdPMlhIUQ?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:19:27+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "3082b3a9c254dade",
+  "title": "MERITZ SECURITIES/Prospectus (Shelf Registration)/2026.12.16 - DART - Repository of Korea's Corporate Filings",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3cENBeWszVjdGUExtNGlXV3B4T1ZHWFBLR2NaeGNEZ0ZtV0VscElIc3RnbWx2WnVNQnRLcjZfOWM2bHNpa0dMdzJQUEFiU3JIamVadUhBemZyNkZLMVo5VTNMcWhYOEFnTjQzUEVfM2djc1pK?oc=5",
+  "source": "금융감독원",
+  "source_type": "press",
+  "published_at": "2026-12-16T09:17:51+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "금융감독원 검색",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
+  "id": "7ca4b79033535857",
+  "title": "실손 1만원 더 받고 보험료 2배 낼 판… 보험금 청구의 역설",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sSldMaGF2cHRCd3NfeVJQejRTd1hzRzJ1X1hYZnAwWEo2d2ZBMF8xOVJUX2R1Z1VUQ0JtbXVacEF4alVwVHVRUWxqZU5qWXVWQ3hVYTZQckpTY2dVS1VCVENZeFI0QXI1ek5rN3hZUnhkem1JN29yeS1R?oc=5",
+  "source": "서울신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:13:22+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "실손",
+   "보험료"
+  ],
+  "score": 3,
+  "feed_name": "기관·보험개발원",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "a58e6dbe4bbc8f9e",
   "title": "희망브리지·한화손보, 12년째 화재 피해 여성 지원…누적 240가구",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TLXk3RVZTVWJ4bGl1UER5QlB1ZlJxMlpZeWJLZ21TMlZVNFYybWNkT2VhSGx1WUVIWTV4SFNNdXNQQkFpSVBSTmNrUVVELTJDdVE4RDNQcndtUQ?oc=5",
@@ -7,6 +3563,25 @@
   "source_type": "media",
   "published_at": "2026-12-16T09:09:48+00:00",
   "collected_at": "2026-12-16T09:20:01.183188+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "48679de55484896c",
+  "title": "희망브리지·한화손보, 12년째 화재 피해 여성 지원…누적 240가구",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OeVc3SVFtZ3BhQnpjVDJkTXdxQnJkTUhrWDBuT3hJdGdTbUJXMUNtLTlvZHc1M2JILUdIbXNhdEYwcHN2QkdXckZhVFJwSks5LWx6N1JSNW05b1E?oc=5",
+  "source": "부산파이낸셜뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T09:09:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
   "category": "손해보험",
   "sub_categories": [],
   "tags": [],
@@ -113,6 +3688,25 @@
   "orgs": []
  },
  {
+  "id": "ac9b44839584a52a",
+  "title": "교보생명, 체육꿈나무 14명 선발…6년간 지원하며 스포츠 인재 육성",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zWFg0aHBiV3VKWnh5b2xoTHhjX3VuSFpjckVWeG40M3poaVFHX0JGRlYzc2tkSTVfVUhtSWU0Qm5xQWdFOE5jN0RPaHpnYl9uNEFORjdsTFhDX3Z5N1l5S3EzcFY0MmNabXBCdUpPY9IBc0FVX3lxTE5RazZfLVlaQWZnd2paa2tmbi1CZmFJWGtxQWlpWmEtSVBSMzFyYXRQUEx2WEctY3V4d0UzWFJvdUJFUXI3NHUyTC1VVDZNd3kxZDBCWXh1b0FPZ3IzOGRjbTF3WkVuVzhxT2F1b0NHd3JWQUk?oc=5",
+  "source": "데일리한국",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:57:18+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "3d29a6dde3d8c417",
   "title": "[금융풀이] 연말에 사도 결산배당 못 받는 이유…금융사 기준일 2월 이사회·주총 이후로 갈려",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKazRobkxRMzhueXhiUWFMSmNDYUZ5ZnBxaXJUUmJ2OHdPTE1HNEJRa3dmWTBoa2xISjB3emdxSTBYd2wzUnYxUUcyMmN0MFh6M2pSemVBYTR3cjBHVlZ6bmxKOUthejB3V2lj?oc=5",
@@ -154,6 +3748,23 @@
   "orgs": []
  },
  {
+  "id": "3c4117ab34297937",
+  "title": "미국경제의 종말이 시작됐다",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbjRBUEdpZmlSN0k0ZUFJRU44U2tkNDhtaXNra2xVSXg4RGF6YkFyV3Q0NVhIa3RCdnN1VzJWcEg2SUJXbm9VdHlSZTNoV2EwWVV0Tmk1dEt0UV9IQW5oc2p6T1JHSGJPS05NazlHOVF4cjNTRkZSa2hrOVJVUF9meERTakJPZjFiblE?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:55:14+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "b8dfd25569a5b023",
   "title": "[인사] 금융감독원",
   "url": "http://www.fins.co.kr/news/articleView.html?idxno=111000",
@@ -190,6 +3801,49 @@
   "orgs": []
  },
  {
+  "id": "db93ae975379f7b1",
+  "title": "국회 교통안전포럼·손보협회, ‘교통안전 시민감시단’ 출범",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Rd2tzQ0JFb1dnTVdCRE5mRmJDaEUzT3NhU1hVdFVfSjR4eTAzeXdpUHlSV0xEZS02eEVfaXcyWmZRYUVDbV9xS3Q2Qlh3VWNMWWhsM2xVWVVnNHowdEVoT3dFSmQ1WGxyLVpV?oc=5",
+  "source": "서울타임즈뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:50:45+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "국회",
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "3f4288af3911d464",
+  "title": "손해보험협회, 시민 130명과 교통법규 위반 감시…신고 포상금 지급",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QYUxuaWtvcTJxbV9DU0pSMnBibkJKWkZDcTZnd0xtU3pxaU93ZG8wUnVPV1BwRDc4V0ZHN0F0NXFRSFBGbGRvQ2xycXBHbk5lYzhKbXpGTms1RlpqelFHV2RPSHF0OEFYWUloNDA3QdIBc0FVX3lxTE03U2RxZGQyUk5OV2c3WFBwYW5lLWctSTh4RkhGcmVGVkhxcmVHQ3BMU0lJTkxHdVRPVDFWc1VJR09KdXVWZjdZSFJDTTdmaW8xOFpGRlNHMW5mZng5cjNQTnRpdDBVWk53YWNqM2VpUTA0aTg?oc=5",
+  "source": "데일리한국",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:49:05+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회"
+  ]
+ },
+ {
   "id": "07a5e0ce946478d1",
   "title": "딥테크 스타트업 발굴·육성 나선다…DB손보, 경산시와 협약",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqdDNuNi1OYVdiUk9uY1hLVWplZ19hN1poRHFqOThQMW5pZ2FMaUhBSFE1WVhxMVFLREMtSllVeGFqbW9IdTZqVHlEeHdvb2ZOeHdMb1pzYlVhYUxnTXYxV21DZUxCQzRkM0VBaA?oc=5",
@@ -209,6 +3863,28 @@
   "orgs": []
  },
  {
+  "id": "6444d330a1152fae",
+  "title": "손보협회·국회, ‘교통안전 시민감시단’ 출범…130명 활동",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmVTM1M0hWRWpSMTNiaDNEQmdBbU5FX3dFWjJTN2ZEQUVkdERfSHJVakJHbWljNkRTUFFyMTJDN3hxakRBN2RiRmpGdDFyYnlRMmV6bTY0VEdabFlneEZxZk5kZTdBTGh3NFFJRg?oc=5",
+  "source": "뉴스락",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:47:42+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회",
+   "국회"
+  ]
+ },
+ {
   "id": "f489d8f9ad863d12",
   "title": "[보험 뉴스브리핑] 교보생명, 체육꿈나무 6기 장학생 14명 선발",
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HYTc3a0s0eHdSc1NpTy0wRnRzWGRYeGkyZXlGM3ZSaDJWbHZhOUR6N0l1QUMzdmxCSDJuVGhVZ21qejJ1SGU4U3d3VE9oS3pkVHdYbEttZE5VdVUyUkE?oc=5",
@@ -226,6 +3902,49 @@
    "교보생명"
   ],
   "orgs": []
+ },
+ {
+  "id": "7da77a86ed8688b3",
+  "title": "손해보험협회, 국회와 교통안전 시민감시단 출범",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RQlBYc2ozRmdlcEU3YzN3eTFDS2RzQ2xrSDZObHZ0MjVLcjMzUXo4VTRiTnFEZjZmNFN5Yjk4NmZreWZka0ctZFZfVVNTb1R4R0htVXRDc0tpa1EySUF3cmxacWI1bmtNNXB1SFBB?oc=5",
+  "source": "아시아투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:44:59+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회",
+   "국회"
+  ]
+ },
+ {
+  "id": "3da379f6e818c0c2",
+  "title": "심평원, 건강보험 심사기준 AI가 읽는 형태로 첫 공개",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1SlpiMndpS0ZjdEJ0dFpYcmVuMXdPNjBDTnpvRmZUVHZ5LUdORTRScjNLekU2LVlmMkhDV0xpRmJzM3lkaGowaFk1YjA3MGpvaHEzaGEtd2xVVTlvSy1wYXU1Zl9fdnp1eVHSAW5BVV95cUxQY3lOb0dfMDNIbFlTOWFTeG9kTWdnRENiNzhpYmNiVTloNDhaNmh3M3R2dEtjcG1WeTU2TEdsTlFybDNmdGRZNmFpeEgxeWVkZ0Ixc2RvMEp5NnlMSy1YZjhqdTBlWnQxalYwN1FRUQ?oc=5",
+  "source": "더메디컬",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:42:22+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "사회·인구·기술 변화",
+  "sub_categories": [],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "사회변화·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "건강보험심사평가원"
+  ]
  },
  {
   "id": "505194ee4c753fee",
@@ -248,6 +3967,25 @@
    "DB손해보험",
    "현대해상"
   ],
+  "orgs": []
+ },
+ {
+  "id": "3435cec51dc1b9c0",
+  "title": "보험사 해약환급금 낮춰 배당 여력 높인다",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95YmVBejFQblR0ZVpROFFoNktpdGRZU19sWjI0TER1UGc5UTZOdDZsUUxtbERVcEtpTWlCVjRjMmlpNjJiMjVHTnBpOS1CRm5Fd2JwbEYxNml0QkVmLUlQM3JJS1RsYXdaRWdWUG1KY9IBc0FVX3lxTFBpZ2YyeWRYb1pjc0JaQ1I1SG8teF9RemJXQ040blpZN2dIc2R5SkhLVjdJYm1qN1F5VkU4RXBveXpTRGdBSG9TVWY2LXp5SEU1QnlHSHJSUTBWRGtmVExxcUY3Q2FhRFFrbkJoeTJ1LVNDekU?oc=5",
+  "source": "화이트페이퍼",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:41:45+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "배당"
+  ],
+  "score": 2,
+  "feed_name": "기관·보험연구원",
+  "relevant": true,
+  "companies": [],
   "orgs": []
  },
  {
@@ -289,6 +4027,28 @@
   "orgs": []
  },
  {
+  "id": "5ceebbc61f0ba33d",
+  "title": "손보협회, 시민 참여로 교통사고 예방…국회와 맞손",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxYm8tUnBiNWxrZ2FDU2RXQ1RHZkhpWkpIUWxoN1FqdF9OTG1UOG5zM19DSTU3SHVKUzZZWHFNM2ZXcjV6NU0taXE0QmNISk1RVHppUjRha1RNLXZWdmxQZ21PVWI1WjZxUDlkNnN2MHE2QQ?oc=5",
+  "source": "프라임경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:33:34+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회",
+   "국회"
+  ]
+ },
+ {
   "id": "0b420e012c8aa516",
   "title": "ETF가 5% 이상 보유 149곳 … 운용사 입김 세진다",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XLTlxdUt1aVV5OWdwOUNaa2hkNXVjZXAzNkNqNkhvejFfZzFrUXd0czVSUmU4aU84UWczZDVvZHllUDVMMzNYTFhRZFBYNnZpZ0E?oc=5",
@@ -321,6 +4081,23 @@
   "score": 2,
   "feed_name": "주요 경제지·금융시장",
   "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "85a3cecb0674f6c7",
+  "title": "보험사 9곳, 법인세 7조 폭탄 무슨 일이…",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0wdTA1WTdnRmtTbFJpMExZYlc0djlmYUZnWTN6dm5VOElDNUZZa0JBYy15ZFVFMldYOGxoaWxDUmEtdUp0ZVE?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:31:17+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": true,
   "companies": [],
   "orgs": []
  },
@@ -410,6 +4187,64 @@
    "한화생명"
   ],
   "orgs": []
+ },
+ {
+  "id": "ab0cf8c0c7e20f7e",
+  "title": "시민 130명 참여하는 '교통안전 시민감시단' 출범",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxbDNmSVJUY0ZOWWFDTTgwYjQ3N3ZSUkd0cDNvSk1Pem5YM19pYi1KTGh1OFZHZEVZdHlCd0hid1VQQTZheTBKTDNDcjhMTUVBR3M4NHdDd1dhRXRaWnlVRmxpd290cmtBMUhLVnd0ajPSAXRBVV95cUxNS3l2UnY0N1FfZU94VnFaWndseGlkdGlmNlpvX0ctYWVpOGhNUUVTT2o1dUU4V0Uzd1p4bE9HQ3hfNDVnbmpRVlgxOGM2ZERFX2diT2R2VjRDaVBNQXQtTTF2a0VLbW9McDEzMUNwbnpIbXlSWA?oc=5",
+  "source": "포인트데일리",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:23:31+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·손해보험협회",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "9d5edea170b81665",
+  "title": "“달러로 돈 벌려다 환율에 운다” 환테크 손익방정식",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WOEFOVEVZZDMxalZCVU5leTZ4MHJSUS1QMHdxMGlNMF9aRGhUbFZPZC1OMjl0amF5ckJzVWl0bTJVTkQwUndVS19wZEZvNFQtX1NHdQ?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:23:18+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [],
+  "tags": [
+   "환율"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "051a090adbda95b7",
+  "title": "국회 교통안전포럼·손해보험협회, '교통안전 시민감시단' 출범",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mSElqV0pPdy1EYzBueGc5eExBdkZGOGd1eU9reUI4YS1DLTVGOXRKMFZDMVJDS2d3UUk4YXlmUEFRR1JxcWZ6VmZMRkM4TkUxWUE0RmRJcGVrTXdqLW91YzQ0Z3F1VGFrZnhB?oc=5",
+  "source": "보험신보",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:20:15+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "국회",
+   "손해보험협회"
+  ]
  },
  {
   "id": "bd85eb1f03b42380",
@@ -515,6 +4350,26 @@
   "orgs": []
  },
  {
+  "id": "a5fe0e9bf887156b",
+  "title": "산은, KDB생명 1조 유증 결의…투입 자금 2.5조 '딜레마'",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QRFlNbmdLNFk4b2hGeGc4MWNhbVVyd1NQVlh3N3haRWRrRnJoM2Z0YjhweWRCWmlsLWR6c1hnXzdDanBUTmdSNFFCTElxTjR4S2U0OWFReXFuMVJOOWhodmtsNnRCdVYyUlZieFQwMNIBc0FVX3lxTFByc01QZWNuN1hCVVR0OTBRRVEzWEdPNUlIeE50dXF3VW9Zd0h3cVlXSW00RWloM0ljb3VGTUlwcldoRFBOWXNSRnZLQ3BlU3FkOHVhYlJ0ZTlfZzRFaVYya284c3AyampzeVlPbWFSVG52Qm8?oc=5",
+  "source": "뉴스웍스",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:04:11+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "439ff9933e1370d3",
   "title": "흥국화재, 800억원 사채 발행 실적 보고… 운영자금으로 조달액 전액 사용",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jSkc0bWctN01oSWc2LXZVWVdwZFJNUzdsV3ZQbFMwWGxqMkN4VVd4azRzYzdFRkowdkpDNno4OU1QVTFrMDlvUDdDMjBzbzVCMjJyMXpnVFZBcE5BbDdZZ2xtOWFpRDJNWVRmNw?oc=5",
@@ -557,6 +4412,25 @@
   "orgs": []
  },
  {
+  "id": "53fd9e9a5da5bb7a",
+  "title": "‘러셀 트리플크라운’ OK저축은행 vs KB손해보험 하이라이트",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WZEltdko1dm9ObndlbC1uXy1lTTRDbUFia3JJWkNjMk52cXZqaC1BRDRxMXBXa2VIc2dhNU5UbkhCdUUzUlZxWlJnMnpzZTNMNjV0SXlmQlZ5OVhKXzhOS1NNdDJSVkpjM1BpSjRCa2xXbHBi?oc=5",
+  "source": "programs.sbs.co.kr",
+  "source_type": "media",
+  "published_at": "2026-12-16T08:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
   "id": "977be6cc2a26a398",
   "title": "현대해상, 지역사회공헌 인정제 최고 등급 S등급 획득",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBucjJyb3NneUJ3ZVVmWlZhVkQ3VHlIa0owd05sUUxlNzlYYlBNcUhWbWxoTlJsN2lHeE5kUGN5dE9ycjVNZXhmZUxhZlhRZ2pac3JfODhZbkJuSGJHbDhHSy1XekxhZWt1Smw0?oc=5",
@@ -593,6 +4467,25 @@
    "KDB생명",
    "DB생명"
   ],
+  "orgs": []
+ },
+ {
+  "id": "c68a679d22cb312d",
+  "title": "2면/‘단종레 투자자’ 100% 손실 … “200만닉스 와도 본전 못찾을 판”",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WGVSVUNCeEhLTTV5SkV2TC1YS0JtWG9JUWVWSWtnb2gyT1FLSUxIMFdRQmM2WG1GWXFrYnA1YkhXVFNiZ2t5bEVBeWF4QVByaGc?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:57:20+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "투자"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
   "orgs": []
  },
  {
@@ -656,6 +4549,28 @@
   "orgs": []
  },
  {
+  "id": "f0c91c47c18c7418",
+  "title": "국회 교통안전포럼·손보협회, ‘교통안전 시민감시단’ 출범",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OOWlYWHJVVEVKR052TWJjY2lLS2N2enIwOGxSVG9ZeU5FSnRjbGRRSHFEWVNvSWJ5aktWdjB1Rm4xSG1sU3dPVENTb05Hbldkcmc5ZWdWakh2YWoxT1dKNWNvb3hCcHQtZEtCUG5ZalFCSkF2UXc?oc=5",
+  "source": "파이낸셜리뷰",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:53:26+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "국회",
+   "손해보험협회"
+  ]
+ },
+ {
   "id": "f8e7862977c537a0",
   "title": "[더밸류 브리핑] 오늘의 금융계 소식...한화생명·교보생명· 카카오페이",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkdmF3bmkyenl3UVdVWS1GQVd5eFFjTGtyTzBDS19DaWhxY08wSVBXenhPR0VwdFF4anVYTVlRSkJTQ0twVXlES3Q5MG1CbjdVNk9uMg?oc=5",
@@ -714,6 +4629,47 @@
   "orgs": []
  },
  {
+  "id": "5913adf1b605e3b4",
+  "title": "현대해상, 지역사회와 협력 미래세대 성장지원 공로…‘S등급’ 획득",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZTXN0Um5xek1ab0NwNHl5VmQ0cGV5YUZrdU1VVkhySWprQlh1alpacWxEUkVreHNKQ2wtS3NLNFNpNkZWWHlOUVZRSmlIRzYtdXBTZXBDZlNSRUJsXzBXb0QwWElCVzFLU2g4?oc=5",
+  "source": "백세시대",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:48:41+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "8d284cbd42ea0dac",
+  "title": "손해보험협회·국회 교통안전포럼, 시민감시단 출범…교통법규 위반 신고 강화",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GaEQyZGdlMzY2eUF6eEpsbTZzeUJJd1dVNlNsRkJmZ1cxT2VyOWE4WllwMHVhcTVoSktwRzdsTDh3NmNuaW82S3FKZFUxdEw0S0JCZ1MwcVc1TjgtcVRNRl9QSDROUzhMWDNfa0NEQkM3UdIBckFVX3lxTE5GaEQyZGdlMzY2eUF6eEpsbTZzeUJJd1dVNlNsRkJmZ1cxT2VyOWE4WllwMHVhcTVoSktwRzdsTDh3NmNuaW82S3FKZFUxdEw0S0JCZ1MwcVc1TjgtcVRNRl9QSDROUzhMWDNfa0NEQkM3UQ?oc=5",
+  "source": "메가경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:45:35+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회",
+   "국회"
+  ]
+ },
+ {
   "id": "c47eac8ac047cd1b",
   "title": "AI가 읽는 건강보험 심사기준…심평원, 의료비 심사·청구 디지털 전환",
   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRmRwRHJ0YVF4NkNHaUZGUVkyX3pfaDRrbkxNMWlDbkhhX0NpTHQyU3ZRa2wxdTFHSmpUQ013VUxSdVZwQVRnanRiNFlPN2hiOWVUNUVKNjA1TTlPVXVGczhFaUQ4U3NDc1lmWFY4OVRzZ2E2ei1pQUEtVzJ3OHJUYnd4TnVicEU2SnFRWGFReUdseTFPY1RSUTl4RVA3cHZoMmx5THBVY3BDTnhyeVdfdXdYTl9IcWQ1Nm5tbzN1RXJJSjRkNEoxUFdNSnA4eU82WlYzSFd2Y3U4NFFadThQaXNTbUkxQTNhS2NkakRvSmxnM0NWOVlHSVljM055THdleWV6b3RvZnEwRDA0R3c?oc=5",
@@ -759,6 +4715,28 @@
   "orgs": []
  },
  {
+  "id": "8bf1d460afb90b5d",
+  "title": "대형 보험사 M&A 가속…생보는 다각화, 손보는 해외 공략",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsS3BjbnNYbkI3YXZaUWMtVU9vMWpPajVhX1hGam9wZTIxSkZJSzgtVEZxZV9xRG16a3kwVnRaZ0YtTG5OSTdZbzJNU2s5blM0VjJyb3ViUVBKd2tYMnhNaDZMOEE4U0xwbjRj0gFuQVVfeXFMTWFrSk1OV0VYV1FQaDR1SXZoYXhhejhDbUhKZEppbXY3TkpvV3FPNDFKUVhCTGRuR2UtNHNvRFFoTXY4T0dSUXJMRVF6NjN0Y3A2Zi1QMl9qMEhPWW9Ob0NJWDhITGVZVXBsbzlsM3c?oc=5",
+  "source": "뉴스드림",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:42:11+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "손해보험"
+  ],
+  "tags": [
+   "생보",
+   "손보"
+  ],
+  "score": 3,
+  "feed_name": "손보사·삼성화재(캐노피우스)",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "ece009d26b5b7b4c",
   "title": "한투 매각 무산에도 1조 수혈…KDB생명 정상화 비용 산은 몫으로",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50UlF4Ym1PLXRTZGFxTUZYcXBrM0J2a0tYXzRDSVdlSkI3cDNXblUzOEZXSi0wN3l0RVdxUk1mYkFlTDZSZnBKZHAyb0h0eGl0R1I0OVpJNjRRS2pjQkgzb0VEYnBDX0cwQmc?oc=5",
@@ -776,6 +4754,84 @@
    "KDB생명",
    "DB생명"
   ],
+  "orgs": []
+ },
+ {
+  "id": "5415ee0f70ff7d9d",
+  "title": "DB손보, 경산시와 지역 딥테크 스타트업 성장 지원 업무협약",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90OUUxbWNkRng5bE5qS2VRSnhhRVk2LURtSFpwVzFsSE9USTZ6b0hUNkVDOFRFR3JRekJpVTY2UklqU2YzN1Y4S2JYZ204Vkl4MV9fV2pKOUZRenVvSlFFVFFfU2RQU0xuM0HSAW5BVV95cUxQLVBIRjlrS3NZM2p5QzBWVXBWZXpuZzNKRHNKSi1BdVJIcHBKR05IYndwZDdLSVRaMVRrR09iZklpSHo1emdMd043b3h5MldsUUV0Mjk0THdwbDdwdUVrRUxEZUowRDZrMW4weDZQQQ?oc=5",
+  "source": "아시아에이",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:38:32+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "1521de1ce8d526fb",
+  "title": "손해보험협회, 시민 참여형 교통안전 감시체계 구축",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaQ0VqM1RyTkJBbWZ6VW5JMXZGNm12UjhjOFBiZHhpRXk3X0lTYnQ1SDlOTjl6RzNMVEh1bS1XTGp3dDJKZmxRNjR3MThqb2hQRU1QRUpYemNuSTFrdHA1YlRTYjVpZ3ptNkhiX0lfWUrSAXRBVV95cUxQaHdRUDNYdlB0UkJwY1hsN0l0eHZpT3Q1cmV2bUNWb3JqTkljRTVRWFFDLWxyRWwwM3pkUTJ6X2plek95bE84eGpmb3Q3dy1Ha3U1MTgxR3NiRVVxcXA4cGpwbmdvU3FIRzhwUF9OR3c4ZjhVaw?oc=5",
+  "source": "더페어",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:37:18+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "c5e489c88942fbe5",
+  "title": "[금융권 이모저모]손해보험협회, 교통안전 시민감시단 출범…전국서 130명 활동 外",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wb2hVdnFuOHhjVlN0TEZtUzRUSG04Y0ZDbXpNbHFLb0VHT0tQY0I3WHpuLW85cGpJbzhwanRBbkdoZC1qU3FIWVNUQ281RHF2Skk2eG91OS1QQ0F6ck9ibm5ZRThIa2ZSOVZ4RF9vSQ?oc=5",
+  "source": "비즈니스플러스",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:36:22+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손해보험"
+  ],
+  "score": 3,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "손해보험협회"
+  ]
+ },
+ {
+  "id": "3555baf6ad31f444",
+  "title": "53조원 묶어둔 준비금 제도 손질…보험사 자본 운용 숨통 트이나",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xUEVhb0tpemVmQzY2eDdNNDBmV09JQUozeHpEeDloYWtsWFIxUGhPUFU2cTJuMklhc2RXRE11NzJQR011d044WVlZOUQ4YkkzeHFHSE5wWGhaMlRvN0ppaHJrTGNTWUhaMXpJ0gFvQVVfeXFMT2oyY080a0tZQXNrTGVJb1VRVHZxcGtEUjhWN08yenZ3TzRsUl9KMVRUT2FnUW4tNWdVWlNmeWFpV2VkRjYtSWh1Ykg3Tkd1WkdKeFhtNFpSN0xmZGRxNkh6ZnVsb2l5YnIyUGREUFNn?oc=5",
+  "source": "투데이신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:35:36+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험연구원",
+  "relevant": true,
+  "companies": [],
   "orgs": []
  },
  {
@@ -819,6 +4875,25 @@
   "orgs": []
  },
  {
+  "id": "55fe4c6689109e4d",
+  "title": "[금융톡톡] 생·손보사, 연말 사회공헌 확대…미래세대 육성부터 지역 상생까지",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kNHkxTVdwZExKekM3Q2F5and0dDlNVWRGRHNpYl9KNU5NSmRMcFZCUkExOWVYMGZmZVNTV21YdzVEXzRGZV91NHo2UzVoUVNqanFQWDJzdVFQYjhkM05nWmlDemVTaEh5NTY0UXpuWdIBc0FVX3lxTE1zc1RfZDdFYWpxYWoxcDBfWXlzMm96Nko4WG1fOUZaNjRnbDc2WTUyTU0xU1JPOWliVzFZUG1nQnFIQ3g4QkJiaWxPTmFKVHpzVDdQcy1PendOSXpic2JOb05IcWVMZUZRbDI0aUt0Qkh0cGs?oc=5",
+  "source": "뉴스웍스",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:31:52+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보사"
+  ],
+  "score": 3,
+  "feed_name": "손보업권",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "bb3d461ef0d31f5b",
   "title": "기본자본 규제 앞둔 보험사…증자·감자·재보험 ‘각자도생’ 본격화",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNV9qQ2o1SVJVeFlVQXQ5UU5tcll0amRMaWhVNWY4VDZlUmtTR2Qwa2lJUUJxbWJpYmZiNk9jNnQyWHIyTTZhNmRXd05GSlE3VE1NS0dqclhFR1ozMG43dWUwMlIxc3hJZ3fSAW5BVV95cUxPcm45emFKSTZsTG50eFlBbC1FdWFBT0Y0Y0d0ZDRGOGZncFpsTXZqWURkSER3aEFpSTJjVHBJRHY5cW1oRVBrTWYtSUpzQmdpR1d5TDR3bXp2dWRwUHZ1dTNya2NVTGJNVWlWekhidw?oc=5",
@@ -837,6 +4912,23 @@
   "score": 4,
   "feed_name": "재보험",
   "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a29055a10cb79086",
+  "title": "서울시, ‘2026 기부의 날 기념행사’ 성료",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZbUI5eTVmT0NuanowQ1ZzSUpjOXdyQTNBT2xkclBSMGpLQk82T2xlNkpvM2ZFUnBJZG9GUXk0ZDNwWUhkMnZ6alY4SlFFZDhQSDNqakY1emFhQm9UQWh1azVxelE4d0JmM0NZS21tRnY?oc=5",
+  "source": "투데이코리아",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:30:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·생명보험협회",
+  "relevant": false,
   "companies": [],
   "orgs": []
  },
@@ -878,6 +4970,23 @@
    "금융위원회",
    "금융감독원"
   ]
+ },
+ {
+  "id": "869aed1ee34dd73b",
+  "title": "챗GPT로 ‘승소’... 변호사 선임 없이 대형 보험사 이겼다",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EM1BNZHVZTl9YLVdQMi1vRmZzbVE4dHJINEJrYmNZcE9RU3hzaTBQUDBwNDlGTWw3dm5IMUJQVEVuUVpxR2RIVVBFcEtUU1hxRmFjeF8ydkJzM29NeW14bUZodS1YdkVGcjlqSg?oc=5",
+  "source": "한국경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:24:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
  },
  {
   "id": "4fd23dcb579aff8f",
@@ -1171,6 +5280,63 @@
   "orgs": []
  },
  {
+  "id": "15fe31da5439dc99",
+  "title": "희망브리지·한화손보, 12년째 화재 피해 여성가정 지원… 누적 240호 달성",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9icnNGY3RZMnBLQzA5ejNhemdrbTBVUmw2RF80VUJMVXo2bGZ3b1FXT1pGTFptUTV2Z0h0SlllSlQxWjNSNmJIYzF0dTRlcmN1emoxRnE4S2VLakxwNTNXV010Tll4c250RHZnb2NLdnNRUdIBckFVX3lxTE9icnNGY3RZMnBLQzA5ejNhemdrbTBVUmw2RF80VUJMVXo2bGZ3b1FXT1pGTFptUTV2Z0h0SlllSlQxWjNSNmJIYzF0dTRlcmN1emoxRnE4S2VLakxwNTNXV010Tll4c250RHZnb2NLdnNRUQ?oc=5",
+  "source": "일요주간",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:04:22+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "ab0a35958093452f",
+  "title": "희망브리지·한화손보, 12년째 화재 피해 여성가정 지원..누적 240가구",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DbGcxZy1oak54SDhMRzI3NlJDRUtZdGRxQWczN2RKQkloZFphOHB3Tm9jTzVzU1Vvc3VzUGs5ZkNZR3R2RTFJ?oc=5",
+  "source": "브레이크뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:04:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "554e2354f532769b",
+  "title": "희망브리지·한화손보, 12년째 화재 피해 여성가정 지원…누적 240호 달성",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OMTlaclVvRXNRUHlST1lkaEQ0bm9lSzhrQk1jNENXQkt0N2dKandXS1lUcDdKcV9nNG45OWpPRXVSaUluYkJGUUd1Sk9mNjVIanRBN1lpUEYxS1Z1TXc2OFRYZHM2UTTSAWtBVV95cUxNMmtFa3dJNEJzX2tZeHpLa042S1hBTzRHcTJVc3FNUUl4NURNYjlWVmFIbFdoYXpvcW52Sm1zbEpGdGR5VHcybzhsSUp0cmFzbDVuSXpvbE9JQnNNWWtmSWkySm5UTVAyTGJJUQ?oc=5",
+  "source": "환경방송",
+  "source_type": "media",
+  "published_at": "2026-12-16T07:01:02+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
   "id": "afe8c49b91dd91e1",
   "title": "현대해상 오너 3세 정경선 ‘묻지마’ 초고속 사장 승진..승계 적정성 도마",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QZVA3Y1hTV1Fxem1sZ3Z4cGpCZ1VWUnM3OVlpUHlYclBqdjRqejhfc3k2N0E3RFlhbmx0QmRoQ2hPRXdFbW81bXhyN0FRUWZZZ3Q0T3FJZkhBSzh5WVBQVVZ5cms5eUV3RjFaZg?oc=5",
@@ -1323,6 +5489,29 @@
   "orgs": []
  },
  {
+  "id": "aedb0b39b2c185d0",
+  "title": "M&A 희비…카디프생명 웃고, KDB생명보험 울고 ‘왜?’",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aQ095YWlDSjB5MU1uWF9lbnJXMndKb3NIUVVwRGdPWi1UQWZsMjg2MjBJR2NkSS04dmpLMlN2QXFDM3JMSlQwR0hHMUF2WUltQlpOU2JkSmtuSl9JSkdyYkpJUEJ6b3pZeVBz?oc=5",
+  "source": "시사오늘",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:51:04+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [
+   "생명보험"
+  ],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "BNP파리바카디프생명",
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "f16e3ea42514c4c9",
   "title": "'화재로 무너진 일상, 12년의 손길'…희망브리지·한화손보 240가구 지원",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CUGhEallRSHBJcXV1cU5ZQzRkNWtxb2ZuWV81VnpNR3BXQVRJRXkwelNWSVVDaFRUYV8zSFFlZFpjM0tmSldrcnlLVFhMQ2hQaHI5SzNZS0dBbjhreTIzblBQUW9MTkVj?oc=5",
@@ -1361,6 +5550,25 @@
   "orgs": []
  },
  {
+  "id": "3f40a7142521ce23",
+  "title": "한화생명, 퐁피두센터 한화에 지역 아동 초청",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1blNEUWRlOWV4NlVyc0tCb214NVBUNGhINFRQWlduVnJuNTRhcDRReDA0Z2VjZWJOLXVnbUh2cjVOaVQwV3g5RUQzZDZJemhTMS1telh6Y2tYM3d6VUQ1Uw?oc=5",
+  "source": "메트로신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:46:34+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "18212a275660a8d7",
   "title": "겨울철 허리 통증, 다리까지 저리다면 ‘추간판탈출증’ 의심",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TNHZTb0ZJa3BGMk43OERPUzhWbVVjMElueTZlUmlwSTNoTHZOYS01eS02dFhrNE90M2dLbnRkSWxVSkx6VzBqWGFXUDFRb3czUkpMeEZSaDY4blpsbXFEeVo0TUh6NlF1?oc=5",
@@ -1375,6 +5583,25 @@
   "feed_name": "자동차보험·제도",
   "relevant": false,
   "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "b5b23b17fc5ecff1",
+  "title": "푸본현대생명, 가족친화기업 재인증···일·생활 균형 지원",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03M3ZBX1p0cGFjTzRUNVdhVS15Q1hYZ3FFVTR6ZVduUzdpS3BtRnVCMlBfTGlXaWZBdGRjbnNXdWhnR3BSSFFRcF9ETTRlNFk5amtPREZJWnZBa3hDT0ZpVlM5VEJTbG9C0gFrQVVfeXFMTTVUNkFLMWQybXgwLVQzQmdMM0NjNUhJY0J5Umt4SEhDZmNVb205R3RvSS1UUnJQT2NyUVc2bVRLQlJhNDdJRHFlaXgycTdVQWxKQ2JQQTJVa0w1UVZGSzhnemVrOEgxTkdkU0U?oc=5",
+  "source": "현대경제신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:45:30+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "푸본현대생명"
+  ],
   "orgs": []
  },
  {
@@ -1393,6 +5620,25 @@
   "relevant": true,
   "companies": [
    "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "bb5cd6609939b481",
+  "title": "DB손보, 경산시와 딥테크 스타트업 발굴·육성 협약",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRVRfUVZJdFdCRU03d09hMkM5a21ONjUteUhDTXpsU2ZwRjVxQ1lTNFpPSGtGcmdQclR0NTBfVkZWTUFXdE5KRDZfbmVYZVFrRDRESTFzbmhFS21SZVhheDFHRWw0VjI4UnJ4QjU4b19lVmFvbjlMNGRJWVlsbG5pbEEyZllkWUtvU3dsV2pJbWZwWFlsU1E?oc=5",
+  "source": "데일리바이트",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:44:30+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
   ],
   "orgs": []
  },
@@ -1512,6 +5758,26 @@
   "orgs": []
  },
  {
+  "id": "aa79f16d25627d44",
+  "title": "산은, KDB생명 1조 수혈…IBK연금과 합병 급물살 타나",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02Sk5oWGxuQkk5UGZ4RlVnTi1iQnpOQVB5UDFial9fbnpEMTA1aGVOQXVzUlI3Z1VGTE5LS2QtY3hLZGkyRTV5UmFHTEtkd2VubnhLcGV4akFmdVlqbWxwMHRhaXBFMURGeTV1SE0zVVnSAXRBVV95cUxQdnFZRTlLWm45bktROF9FN19VblVwbUZicVBpb1NMUkE0Z21qTFZBcHQ5VnRMOXA2bUV4b09EcWtGT0VqMy1vb3g4bHhodmNwTkdHS1BCVDllV1BiRXFNUjhxd2NVTDdvVlFMYnByNS1wSDlpMA?oc=5",
+  "source": "포인트데일리",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:40:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "1367052145106b48",
   "title": "건강보험 ‘상품 특허’ 경쟁 판도 역전…생보, 손보 추월",
   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110998",
@@ -1593,6 +5859,25 @@
   "orgs": [
    "금융감독원"
   ]
+ },
+ {
+  "id": "10415f4b9543175c",
+  "title": "현대해상, 지역사회공헌 인정제 최고등급 S 획득",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oVFNLeGxQNmtlQU5yTkNndGF6cDFBLUgxU1htSUdZYU5WWGR5a0V6czBpSXRiVFV1NWpOWk5WY3NPMzM3WnRsOFhqY0FKMnNfSjF5NTUxX201M3N5RlpVelNUdTI4QQ?oc=5",
+  "source": "PRESS9",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:32:45+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": []
  },
  {
   "id": "1599fda09b3cba90",
@@ -1824,6 +6109,28 @@
   ]
  },
  {
+  "id": "f17231f701487f18",
+  "title": "[혼삶지수] 1인가구 펫보험 화제성 1위 '메리츠화재', 만족·호감도는 '삼성화재'가 역전",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tWkd2R0F4YThfSjhZeVRCLVRrWUx6aHlDZDIxanoxMHlkMEY2X0RoZzRTdDRITkh3UWlDQzdoY1d2M1BRSHhrQlhiaFNwanF5ekJnZFNubHRBU1hHNkhKbFJmVGx5LV9m?oc=5",
+  "source": "데일리팝",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:10:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "펫보험"
+  ],
+  "score": 4,
+  "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": true,
+  "companies": [
+   "메리츠화재",
+   "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
   "id": "1a3c2e1639ababf8",
   "title": "[더밸류 브리핑] 오늘의 손해보험사 소식...DB손해보험· 카카오페이손해보험",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xbHRMei1QYkpzTGc2eG5lU1NWTTdLSkFsNXdiSzdxOU9OS2Vud21FX3dVX3piMHZoQUwtellfRE43V1lUcG5BQ0EtN2VrM1AyR1JHdQ?oc=5",
@@ -1906,6 +6213,63 @@
    "DB손해보험",
    "AXA손해보험",
    "현대해상"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "6fda213b1b5f02d6",
+  "title": "금융당국, 보험사 해약환급금준비금 완화 검토",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50WTdtQ19nMHpJT2Nmb2FLZUZSeU9PNXFwTjZIMWVSQmdIaHJVdVUzcTRhNUtqZGM0emk0UEhveWZ6X1JZMnNkRG0xZVhrdVJtS19vaHo2S0Y5bXhSUE41NmFYNl9RbTVTSjdLQlBB?oc=5",
+  "source": "세이프머니",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:04:10+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [],
+  "tags": [
+   "금융당국"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "a22a40e38c5b120c",
+  "title": "교보생명, 체육꿈나무 14명 선발… 6년째 미래 스포츠 인재 육성",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xcnZHZG51bW5salQweU44TWoxNnc3NEJab0hMckM1SUwxV1AwclNJZ2l0U1FFdUZZeEdWQXN3RlZOT2prU1dhVnowRWJlSmNfcXpoZENvbU1SX01vR0g1WTN2MmtCaGFhMU4zcUJR?oc=5",
+  "source": "S저널",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:02:45+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "dc3801579d0ebd59",
+  "title": "경산시, DB손해보험과 딥테크 스타트업 육성 협약",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBRGFKVDJEczVUM2NuNkhpdTNaclhYZldldFI0NFcyM2NEai04LTBqemN6dGJPaVJET0JXRFg1Zkliems4UG5jd2VKcUluVUtPT3ZyWUFZbEUzajdkbHFLMDdhalM4YXo1dXRV?oc=5",
+  "source": "퍼블릭뉴스통신",
+  "source_type": "media",
+  "published_at": "2026-12-16T06:02:39+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
   ],
   "orgs": []
  },
@@ -2193,6 +6557,25 @@
   "orgs": []
  },
  {
+  "id": "3fe0c60a43bd1cd2",
+  "title": "경산시, 딥테크 스타트업 지원 본격화…DB손해보험과 ‘맞손’",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LU2x5eVVCNFJRemlZWGJWUFBidkJlWm51Vmh4TlQwN1AtVEtlVGxuQnk5ektQQkpHcHRUZ3BMbDNWOXRibld4Ni1EVmNYRzJkZ3lpSENUZldlSURwS0lDVGdJaVdPTDF0?oc=5",
+  "source": "대경일보",
+  "source_type": "media",
+  "published_at": "2026-12-16T05:37:55+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
   "id": "e8db10968bad44d2",
   "title": "[금융계 11월 동향] 한화생명, 자산관리 서비스 강화···청년 지원 확대",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fOGh6ZEMtS2dDa2F3eVNnQXhWR05iZkV2VVk4VG9tRmtNdFZsY05zS25kdmVIdk13SHhlbUMwZUN6bDE3QTdsb2xpX1Q5OGpwWHlBaWhJTVhPdVpFNWI5RFhVTk5LRlE?oc=5",
@@ -2423,6 +6806,23 @@
   ]
  },
  {
+  "id": "50bf734b89186a39",
+  "title": "중소·중견 수출기업에 9조원 규모 상생금융 지원 기반 마련",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBablRsdXIwRnhQN2wtUThkMkdGX3dOcGY5TVpRS18xR3lDaVd6SzUxemt5Y213VDZmZnlYN1pMS0stY0pVa0N5YWZnVk5fTkloTkZqbjdnMzIxQUpudF8teV9YUU1aWGNrYzhKdEFFdDI?oc=5",
+  "source": "안전신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T05:11:40+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "15a1a6964a5f503c",
   "title": "보험료 할인·보험금 지급 관행 개선…금감원 적극행정 선정",
   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110993",
@@ -2546,6 +6946,25 @@
   "orgs": []
  },
  {
+  "id": "005388b32cd6ee1c",
+  "title": "경산시, DB손해보험과 손잡고 딥테크 창업기업 성장판 키운다",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zb1VsQV8xaW1rUXBZd1VEVlpSYXAwVmJZbDlUaThUOFdCZG9zbzV2NnVVSTRJNG1rUVNOTFJFdklfejZ2Ql8wZjFySC1QbjhyZXJ3aV9ULXQydTFuY3kwX0FWQnBwelRtNjcyNk9SOWZBQQ?oc=5",
+  "source": "프라임경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T04:58:24+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
   "id": "8db5a934a3b3d7c9",
   "title": "국민연금 '퇴직연금 진출' 재확인에 증권업계 '촉각'",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hT2hRS2thNEdHQzFGbWhjMF9VZ1NrV2Jab1ZBSzQ5VGE2YnU5anJlYlluOHBjM0d4SmxLLUI4bmprN0ZTQ2NBMGNfa1hNQ1Vta0FKdk9BNUZDT2dSOVl4WtIBeEFVX3lxTFB2NVNmQnJyLThpLUxsOXBac2JGWGE3SlU1RW12SXNWeEpfSXlMNXZPYkpCeDF1MXViREk0OWVSOUM2VmFvaExCdXRkN0xHSlFmNXRHUjdoYlFVZnkzNVZIRDdTTW9BRXhLVmtvT290b0xyMklLbmp5dQ?oc=5",
@@ -2601,6 +7020,23 @@
   "score": 2,
   "feed_name": "주요 경제지·보험",
   "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "3338dbbc90e1c957",
+  "title": "'첼로로 세계를 잇다'…발달장애 청소년들의 아름다운 '도전'",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pWXZuUmJTc3dXQnNEa3ItQWdod1FqNEg1azdpZDZtMVpvTkNGcXZuQ1VtZzBNM18yMGxtT29tX0xZdlM3X1R6MXNDMmVfcFAzSTJjeXc4WUg5bFRtQks5UXRUcF8zN2Vx?oc=5",
+  "source": "한국NGO신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T04:52:55+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "재보험",
+  "relevant": false,
   "companies": [],
   "orgs": []
  },
@@ -3643,6 +8079,44 @@
   "orgs": []
  },
  {
+  "id": "7201caa690dea25e",
+  "title": "[금융-라운지] 하나금융그룹 / 우리은행 / 신한은행 / 미래에셋증권 홍콩법인 / NH농협은행 / 교보생명",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9INzIwUlVCUFRJM1JSeTcxSnFUYU5CY0xIZTFyZUtBM2JiUlpoSVlsZ1BmRTJpTGh5Nlc2Z1JmLVpETGxkTTJjSUhLWlNsWHMyazUyVmJWWFBoRVUtTmttVVh0cGtxcHlPbFBnbHFZdw?oc=5",
+  "source": "비즈니스리포트",
+  "source_type": "media",
+  "published_at": "2026-12-16T02:35:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "56e65252661b408a",
+  "title": "교보생명, 체육꿈나무 6기 장학생 선발…7개 종목 유망주 육성",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yQVV1czZ6cmVBSTdqUF9CNy1FVE50ZzdNUmZTZWhJa3JsMEpYVl84QXM3SHpfSGdBUFRtNjVkSWZ0QkpKdmZjamctdUFCb0hzcjlBV1pMVXktMjJOQU9KVXB6cWJUdV9mcWpxVjAzdExsZ9IBckFVX3lxTE4yQVV1czZ6cmVBSTdqUF9CNy1FVE50ZzdNUmZTZWhJa3JsMEpYVl84QXM3SHpfSGdBUFRtNjVkSWZ0QkpKdmZjamctdUFCb0hzcjlBV1pMVXktMjJOQU9KVXB6cWJUdV9mcWpxVjAzdExsZw?oc=5",
+  "source": "일요주간",
+  "source_type": "media",
+  "published_at": "2026-12-16T02:33:19+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "교보생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "a5bcc60ce69270cf",
   "title": "한화생명·월드비전, ‘2026 오렌지 산타’ 진행…아동 초청 문화예술 체험",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBubkZ0VmV3cUpyMEZIbG14TmpxZURMODZlbTFhdWEwcWJza0VzM2QyTVJiRU1pZ1NlUlp1ZXZ5cFdZQW05RzloMG1mLUFUM3cyR2ptYkNnVU1hQU00Z3lpaw?oc=5",
@@ -3662,6 +8136,29 @@
   "orgs": []
  },
  {
+  "id": "bafa55174b7e8ef2",
+  "title": "계약자 보호보다 주주 배당이 우선?…금융위, 보험사 '출혈경쟁' 부추기나",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iM1RQZFNEaGNKbmt6QnU3ZlJGcFhWLWxyVFJ5eGN1TTdyN2hCWEYzdmYtOFpvbWV2dThIQnc4N2dQeDBDTnR6RFdTQjhfQUJGOEl5bWV1bzBlVjhLaEdJcDlUNVhOR1pX0gFsQVVfeXFMUFREMTFjaVFWZEx6VlNvZWZXMWZoa0R5dDMzQVVuZnBNUkhNMTdOcnl6Nk9ac21MUzkxZjY0NlFKQnFHYlotb1VuRUdUTzJ1X09kWVh1dk9zd1RnclB4OUN2ajhhNGJOYUpmRzdJ?oc=5",
+  "source": "AP신문",
+  "source_type": "media",
+  "published_at": "2026-12-16T02:31:05+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "배당"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
+ },
+ {
   "id": "15184a55f43aa1f3",
   "title": "교보생명, 체육꿈나무 14명 선발…미래 스포츠 인재 육성",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZTHZsamszNnBfTmZGd1UxMXBpYUdSVGZxdUpQczc1MThJNzF3bzQ3ZVFRMlhpbnAzQ191R2hzQmdONHB6STFFWXBZVHNwSkZuNmtPVzg1MlN5b0lpbkUtZXJVOVdYV1pIbEJHX2EyVHLSAXRBVV95cUxOQzV2MlBXRk5GcUF5NWpaQnAtZzVWZldUWklhRjNLbUVvQmsxeUxyczk2Q2tneFdKTy1GYXlVbmFVZXJqaHFmbXVJOURfT2hQY0ZsQlFrNkFzMHU0LXRncklfbHg3T0dObHpmSlgxdlV0alV4TQ?oc=5",
@@ -3678,6 +8175,25 @@
   "companies": [
    "교보생명"
   ],
+  "orgs": []
+ },
+ {
+  "id": "df2c2e9cb28c555e",
+  "title": "연말연시 해외여행 앞두고 여행자보험 관심…손보사별 상품은",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tYS1BMi1wa1M0Yl83VWtQUUVtUWpFZjlUdWZIRHBMSE93MW44SVcyQnIwdVB0V1BVWHF6UlEtLW8ySzBENjZaQVdEWk1ObWlXamlHbl9Ua05IdGRhYVhnQmJfWjROQlBHaXpLbG9n?oc=5",
+  "source": "일요경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T02:25:05+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보사"
+  ],
+  "score": 3,
+  "feed_name": "손보업권",
+  "relevant": true,
+  "companies": [],
   "orgs": []
  },
  {
@@ -3715,6 +8231,26 @@
   "relevant": true,
   "companies": [
    "교보생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "cdef057573567c24",
+  "title": "산업은행, KDB생명 1조원 자본 확충으로 매각 재정비",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJX200UXpSRXRpNlY5QzBORDdxSlRncllzaUh5YkFoeXdOdW5jYVZtSGlzU0JyTVNiNWg5R184YWFSLXlmYnZERXlGclpMUHZJeUZzRjFNZzZMUW5JeUpmeEIyRXJZUjlPUG1nV2hrMEHSAXRBVV95cUxNZGxFbnJXYkNLWWpMRWh2M1hVWFNqQnhMRHhCSnNLeVlBUHRnd1ZxTjJRcDdJbTNVOUFfUkRSZS16d3JfUmxwNUFxelZzRXU3T0NkQ3JTM2R0LTVEUDhPcEFBU2JjUkhET3JJMUV3UXBBUm83WA?oc=5",
+  "source": "팩트인뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T02:23:20+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
   ],
   "orgs": []
  },
@@ -3776,6 +8312,25 @@
   "relevant": true,
   "companies": [
    "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "7e001608b614c645",
+  "title": "[카드] 한화생명, 지역 아동과 함께하는 크리스마스 미술관 나들이",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01TW90Q3JZRVhNYmotNW4xRWVDQ2NocHdDUXU1QWRPYm4tcC1fNzhxNml5Tmd0V1ZkX0x5YkRHNHhYbnI3YWRlcUU0cmRwcEdGN29zNzJkNFJrZ0tnR0p0LUNNOExYNzZ3czZBVHBDUGJpZw?oc=5",
+  "source": "프라임경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T02:19:39+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
   ],
   "orgs": []
  },
@@ -4104,6 +8659,25 @@
   ]
  },
  {
+  "id": "a4b759438679dcd5",
+  "title": "푸본현대생명, ‘가족친화기업’ 재인증…일·생활 균형 지원 강화",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSUkRpcXdnTl96S1JCdkNoclRjVEg3ekpYNEQ3Zk1wSlVfeDUtaDBtTHB0UnlDaDhfQ3JVSk53OTZOUEdxVEJZX2VpcEJ2ZF9aYmFuMk1aRTBxU3hnZ0lEM1ZDQ2VwZmsyM0RlaXlxZWI3S2s?oc=5",
+  "source": "대한경제",
+  "source_type": "media",
+  "published_at": "2026-12-16T01:51:39+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "푸본현대생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "a42aea7b55ed296c",
   "title": "하나손해보험 운전자보험, 제휴 법무법인이 바뀌면 변호사 지원은 어떻게 될까",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSk5IVVBLSFF6dkxQdTlBWS0tcmxUMTJ1ZktRUEtjS0VRYS1kdnRYYThWd3YyOWdpWkFMS1JYRlhtdmJibjdrbFRKajU4b25WMkxza2JJVk0wVnhVRWZIdGlHSk9HMWZtclROVHBXbzRLMl9DTWhnX3FDZzFGa3BfajJIaEw?oc=5",
@@ -4285,6 +8859,27 @@
    "DB손해보험"
   ],
   "orgs": []
+ },
+ {
+  "id": "8c9501d823106e0f",
+  "title": "금감원, 소비자보호 평가서 증권사 다수 '미흡' 판정",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WN0tEalp3d1NyUzEtWlNDRElhNlEtMjRGbjVya211WGtHVmVsNTNydF8xR2tWc1puVUF6eTQwamtJNnJ0UTkyd3g3bmpuYW9PU05HY0pCV3RfU0VKNDNuY3RlZnlFWHVPLXRVVg?oc=5",
+  "source": "메디컬투데이",
+  "source_type": "media",
+  "published_at": "2026-12-16T01:39:50+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "소비자보호"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융감독원",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
  },
  {
   "id": "e30516a4329e001e",
@@ -4613,6 +9208,25 @@
   "orgs": []
  },
  {
+  "id": "e6ba8a4aca961a91",
+  "title": "DB손해보험, 경산시와 딥테크 스타트업 발굴·육성 협약 체결",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Fc3J2cmRraDdBa2lXVnVyc0pjNTA4d1drWW04M0w1MFhlOFQ2SVZ2NjhFNGNCaHg4WkFhTzBNQzRBYlZJSW9iVmdpd0NmdWtVTi1tT240X0hkXzdNOVFORkQ1b0NwX1ZnQVlj?oc=5",
+  "source": "퍼블릭뉴스통신",
+  "source_type": "media",
+  "published_at": "2026-12-16T01:20:48+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
   "id": "c6d5058d90a01260",
   "title": "DB손해보험, 경산시와 딥테크 스타트업 발굴 맞손",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iTjN2UUs5dDJzVFV4WDRXaTUwOWtja2hYUXVBRVdyaDVfaGI1bkhMZWg0b2NLWXk1SUU2aUpwenIwVFdjNDg3Y3NOVjNqYkNrQTNycnVDR1ZNUdIBWEFVX3lxTFBqVUJUaE92LVFZY0FiUmotWUM1TW41SWYxNTNKVzl0NzlFeG5LT3lvN3JwZG9EVS05bUUzTWp6YTlNNnRXRWQza3FmeFROZGZmVUNlV1o5TTE?oc=5",
@@ -4687,6 +9301,30 @@
   "orgs": [
    "금융감독원"
   ]
+ },
+ {
+  "id": "ca4d90349ea7120a",
+  "title": "카카오페이손해보험, AI 통한 보험금 청구 및 지급 절차 개선 인정받아",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3M0sxUFkxZ2QyNGZOTl93b25xdjJRV1hENFY1RUpNOENJOWJ0OWg4VV9XRF9ZbnJRRWQxM0NHNVR4SjVKT1ZwS3R3dVZIMXI5aXprejdBWU1PbGhuYXpJRTNOQlc4Rk0wSUJoOEZR0gFyQVVfeXFMTTNsa25oWS1zWG5SSUpEQ29oWlpoSmh5aHhNUklUa2VqY0IzeEg3NU4wd0dpVUxtZ0E0TEt0eFdXaUVsYXVIV01rQjlyc3BZcjVmWWxHUHUtaXdQd29GbkNlU3Q4bVhENnlDUjhCekZvZ2h3?oc=5",
+  "source": "팝콘뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-16T01:15:19+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "사회·인구·기술 변화"
+  ],
+  "tags": [
+   "손해보험",
+   "AI"
+  ],
+  "score": 3,
+  "feed_name": "사회변화·보험",
+  "relevant": true,
+  "companies": [
+   "카카오페이손해보험"
+  ],
+  "orgs": []
  },
  {
   "id": "5e13abe1f75a8567",
@@ -5866,6 +10504,31 @@
   "orgs": []
  },
  {
+  "id": "ec07796453c99909",
+  "title": "한투證 “코리안리, 이익 둔화에도 배당 성장…5%대 배당수익률 유지 전망”",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclo3X1VEMTdnNzR0SWx0UlpTQnFUN2ZTYnZHTGJWWWIyeGstRm41ZEJIZEFrUW5CVXlHLXhLNFh1aXlFX2lyQ1pwOERCWmpmN3ZnTGRfMEdpcjRqNG1aN2x1OXRjMzlwblBCQnJWOUhvTjRsZHJOZUtpSXFmaE9WbVVjMjM5dklU0gGcAUFVX3lxTE1FWFBEUDdXUFJqcUY5dnF6UnJhXzVYd3R3dm5OUUlJNFdVQ0laR3JSQ1JOTkJ3Vzhoa0RsdjdWb211SFJnU09LT0xnZHVfNzZGUGxwcHM3RC15UWEyeTluLXRoUWtxSjAycDdJb0ZwdzY4MzRnYlFWbjF3bmNrN21ra3ZrVzBCSzZBTFdxanVSZVFCOHhoRWNKSXVaVg?oc=5",
+  "source": "Chosunbiz",
+  "source_type": "media",
+  "published_at": "2026-12-16T00:01:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "위험관리·재보험",
+  "sub_categories": [
+   "금융시장·자산운용",
+   "보험경영·판매"
+  ],
+  "tags": [
+   "배당",
+   "수익률"
+  ],
+  "score": 3,
+  "feed_name": "재보험",
+  "relevant": true,
+  "companies": [
+   "코리안리"
+  ],
+  "orgs": []
+ },
+ {
   "id": "76f90933ddd23e53",
   "title": "보험사 잇단 조직 통폐합…대팀제 도입 속내는",
   "url": "http://www.fins.co.kr/news/articleView.html?idxno=110989",
@@ -6300,6 +10963,44 @@
   "orgs": []
  },
  {
+  "id": "313e19c7446ad818",
+  "title": "상급병원 진단 땐 의료자문 제한…보험사 내부통제 강화",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YU3RlLXJGZ0toNEZZYlAxOUNHNW9nRW1HZ1hvcC1Ick5SWTBHSVR6bEVpb0gwWXozQkZSTVQzblRBWUdneTlpUzNRSjhVdDdaNjNOX3I4TVJNem9Dcmd4Sjk5bnk4cENYMExpckNnbUZCQQ?oc=5",
+  "source": "KB Think",
+  "source_type": "media",
+  "published_at": "2026-12-15T23:53:59+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [],
+  "tags": [
+   "내부통제"
+  ],
+  "score": 2,
+  "feed_name": "기관·손해보험협회",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "534e5ed2ca835a2e",
+  "title": "DB손해보험, 첨단기술 스타트업 발굴 나서…지역 생태계 활성화",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qQkc1YnFTUEwzWEJmT1FRMXdvUVE3ckYwck5TUTRhakd5NDZHaF9USHY0VmJSZUppMFdZZHdNc2tvZXEtX2RER1E1QmpKTG9Gc0c2ZGxZQ0x0dw?oc=5",
+  "source": "파이낸셜뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-15T23:52:48+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·DB·KB",
+  "relevant": true,
+  "companies": [
+   "DB손해보험"
+  ],
+  "orgs": []
+ },
+ {
   "id": "b92519993fd4981f",
   "title": "DB손해보험, 첨단기술 스타트업 발굴 나서…지역 생태계 활성화",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkdlJBaVY0bTloWEdhelY2dlBBYV80cTRaTjg4UnhoUzhaSVk0QWk0MUk2NjdDaWh4S2RwX0VQWHJCdnlfX0lSTE9DYTRTNXJZVFFROHRCWm45Y01wRlF5Uw?oc=5",
@@ -6432,6 +11133,29 @@
   "feed_name": "주요 경제지·금융시장",
   "relevant": false,
   "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "529a249ab1b37407",
+  "title": "이경근 한화생명 사장, '사람 살리는 금융' 릴레이 캠페인 참여",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nOE5DUlFFSlZfdzNLdW5XUER0U21TOHlIbG0tQkVZaHFfQVh4d1FmYlVlUWdpUUNRRDJqUUFxWFFVV1c3N1BObElieHhiVUhWSTNIdmZSdEdQcExQbm9adUdxUnM?oc=5",
+  "source": "https://www.ppss.kr/",
+  "source_type": "media",
+  "published_at": "2026-12-15T23:25:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
   "orgs": []
  },
  {
@@ -6618,6 +11342,25 @@
   "orgs": []
  },
  {
+  "id": "7a2445999d62eae7",
+  "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FSTZpWjRoLU04UnJXUFkzR2RjTUNUdEQxQlY4eDVrSU12eHJkcVdCWVhxal9sSENQUmdCRW52MGxNdjYzOTBsU19uYzJ4UDNWdEhsdjExSEFDZVHSAWBBVV95cUxOUEJOcGt0QjVMdERjVmpRVzNxY1ljZDF5NVpkcng5em94ajl0UmFvUExhQlB2NTQ1ZndXTW56a0FXRUpyUmtWSVlDQ1ZZNnVsZ00tNHpTYXZkTDdMcmNWUlA?oc=5",
+  "source": "연합뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-15T22:27:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "사회·인구·기술 변화",
+  "sub_categories": [],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "8ca2d3bdc2ed5c24",
   "title": "라만 LA시장, 노숙인 69명에 새 보금자리 제공",
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yMU9iUjdvdUZKdHNZSGhRd3hLb2Itc1VaWERObnZDWGNqOGNDSEY5MW01NUZUM3JyMjY3ckhLenRLSnl6cFRCUnlFejlfSlFuOGRVbmgyWDk2ajVqRmU0?oc=5",
@@ -6763,6 +11506,25 @@
   "feed_name": "손보사·DB·KB",
   "relevant": true,
   "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "f2ca03b85ff0f6fc",
+  "title": "삼성생명 지분으로 1조 조달한 이마트, 메리츠 '급전'부터 끈다",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGh3cnZFYURtVDY3aXBWaGdHWVNmTGd0UXM2aHRHcTRIZlFTVUROZF9SMUVOTFlnYWNkc096WnFaaGtsWS1IV2tMeXpVMm51WlRRSXk4LVFBOS1GNS1FazhNOGwzaUZnZFFiQ0VDT2VHcW5uaDZ1cHpvUVVLVVMzQzBRNA?oc=5",
+  "source": "인베스트조선",
+  "source_type": "media",
+  "published_at": "2026-12-15T22:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "삼성생명"
+  ],
   "orgs": []
  },
  {
@@ -7280,6 +12042,25 @@
   ]
  },
  {
+  "id": "696425d7a2e9b2ad",
+  "title": "스타트업 투자 성과 핵심, 무엇을 봐야할까 … ‘산업’ 아닌 ‘지역’에 주목",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44bGEzVy1ibm0wclhaRnFPUlM3ZlNaa0s5NWZPblVneGRub3EyOVJ0bTdYb3gyUEJ3b1dKdDdrVHk1OENmLXFJZUhyVVJ3V016aG9IMQ?oc=5",
+  "source": "매일경제",
+  "source_type": "media",
+  "published_at": "2026-12-15T20:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "투자"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "9bda23a3517ae1de",
   "title": "KDB생명, 내년 CSM·계약유지율 관리 강화…판매수수료 분급제 대비",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FdF9lcExGc3lCNDRwZDNOYnB6LTBNSEVHd083SjBWTFhtM0NkOEkzd3dNYWxrUEo3SEM1Tmk1d0hkdUNGUVlTRzVVQ2E1SlZuQzJMXzdpZU9TSTFlSFF3cEdkUUxIdE9kSDlz?oc=5",
@@ -7448,6 +12229,25 @@
   "orgs": []
  },
  {
+  "id": "b17d706eda881f02",
+  "title": "현대해상, 구세군 자선냄비에 2억원 기부",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUER5UW4ySG1yZG5jcTkxM3NGa0lPeFc0a0NKNzFGX3BBT2dyTERBTUVvUjc5Y1I0Y1VHRlczNzhtYzhOMlBqb0xIMHVWVE1kSlVlSXRNNld1bmVMcWlyWFk2ZC1VR1pMek1CcTZuRXA?oc=5",
+  "source": "코리아리포트",
+  "source_type": "media",
+  "published_at": "2026-12-15T14:37:16+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·현대해상",
+  "relevant": true,
+  "companies": [
+   "현대해상"
+  ],
+  "orgs": []
+ },
+ {
   "id": "4b904ecc98cd5f99",
   "title": "﻿한화생명, ‘사람 살리는 금융’ 릴레이 캠페인 동참:시사앤피플",
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sZWpFejhKbXRRdWQ3T3FXbkxXeDhTMUxKaDNBd3JfRkc4YW90dnBacW8tNDcxdFUtdEE2MnRDRjhMX3lPS0l1LdIBZEFVX3lxTFBGOV82SldrRFNBRHpUdDdKMmpNQjl5SWM5UUpDVU9LTmlBZzltYVdiMkh3SFJzQUZjYkp0dFVtTHBZVi0xSzd6bjdRRno5VlRtS3BuNF9DQWVuYXF5TWdmZThMT2Q?oc=5",
@@ -7467,6 +12267,25 @@
   "relevant": true,
   "companies": [
    "한화생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "82aa999837690099",
+  "title": "[단독] 신한금융, 롯데손보 인수…리딩금융 '마지막 퍼즐' 완성",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KMFUwV2FHV1pWTW0xS1czZEtVeEw5VTBnYWhmRE1pZDlGM2dOR3NHMVA0dHdYODUyNks4c25teHJYLUtlZUlzN3N4NmYwbXRtN1FWc2hLbzhESFdJZnZpTnlWOGtMMTlI?oc=5",
+  "source": "TradingView",
+  "source_type": "media",
+  "published_at": "2026-12-15T14:10:36+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·중소·인터넷",
+  "relevant": true,
+  "companies": [
+   "롯데손해보험"
   ],
   "orgs": []
  },
@@ -7565,6 +12384,25 @@
   "companies": [
    "메트라이프생명"
   ],
+  "orgs": []
+ },
+ {
+  "id": "effb2c6e031f0441",
+  "title": "경기도의회 더불어민주당 ‘생성형 AI’ 활용 의정역량 강화 교육 실시",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YWERFd1dCZzRPY0N2dVVHNTNyanBpR25vbDhmNVBfSFFBQVBTOGNXWS0wUnhZWC0zR2NpUVJpRjZYRDRETExSa3pkWk1peUdmNnpNckxNVFlMZEpGNnhod3Q1NDI2Zw?oc=5",
+  "source": "검경일보",
+  "source_type": "media",
+  "published_at": "2026-12-15T13:34:09+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "자동차보험",
+  "relevant": false,
+  "companies": [],
   "orgs": []
  },
  {
@@ -7711,6 +12549,25 @@
   "feed_name": "주요 경제지·금융시장",
   "relevant": false,
   "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "75a204d6536fd85c",
+  "title": "메트라이프, 사이버 보안 사고로 미국 단체보험 포털 데이터 노출",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BMi1nV0tOM3gxMTFEU1o3dDlQWW1LSzBoWUZXbFp0cmtMOTdoNDJVbWk5UGVYckNuMktoYjdqMHNLeWlYU2hfWTBzejB2YXJHVDAxdmRoUDViWDJlSWZ2Ty0ySThQd2dqZWZGSTNtcw?oc=5",
+  "source": "Investing.com 한국어",
+  "source_type": "media",
+  "published_at": "2026-12-15T11:46:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보업권·외국계",
+  "relevant": true,
+  "companies": [
+   "메트라이프생명"
+  ],
   "orgs": []
  },
  {
@@ -8472,6 +13329,29 @@
   "companies": [
    "KDB생명",
    "DB생명"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "b6d9cd75b53ee66c",
+  "title": "퀀텀에이아이, 신한라이프 'AI개발 에이전트' 구축 착수",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DMkJ1Y0N1b2dLdWxid1RlVHFiY3kyMXgyclROc3lEMHk3QkNUYTYzY3hHd3BFQWxQWThtZEszTjFXekxnVEZBQTRnUzhFZw?oc=5",
+  "source": "전자신문",
+  "source_type": "media",
+  "published_at": "2026-12-15T08:52:01+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "사회·인구·기술 변화"
+  ],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "생보사·교보·신한·농협",
+  "relevant": true,
+  "companies": [
+   "신한라이프"
   ],
   "orgs": []
  },
@@ -9344,6 +14224,27 @@
   "orgs": []
  },
  {
+  "id": "fb1c6438296deddb",
+  "title": "한화손보 사옥 한화리츠에 815억 매각 추진... 계열 내부거래 점검 필요",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTU01UeE9lU3hHLWszY1JPdlZMQ2NubndGY0EwbXBpZ0ZlQV9Kd2ZPa3pnSS1YTE1EWF9zLW92LWxOdEEyejNKQkRaaHdWS0x5eF9UT3Fycm1pM1ZxQ3NuZm5ZNmhYc3k2NGc?oc=5",
+  "source": "프레스맨",
+  "source_type": "media",
+  "published_at": "2026-12-15T08:04:30+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "손보사"
+  ],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
   "id": "06c8320ff0b0b6ab",
   "title": "[영상] ETF로 만드는 똑똑한 자산배분 전략",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85MWxJZ0dnbGpTYlZSMTdybVpmR3JFY3VqZWpQTlM5eU9iX2h1eC0tNnVSVWVoNEJQNzVFV3ZzcTJ1VkVyZzBvZHlOV1ZPc0JzVk5mMg?oc=5",
@@ -9485,6 +14386,25 @@
   "companies": [
    "ABL생명"
   ],
+  "orgs": []
+ },
+ {
+  "id": "3940b973db87ac72",
+  "title": "'보험료·보장내용·해약환급금' 첫 장에 한눈에…내년 4월 보험 '상품설명서' 확 바뀐다 (영상+)",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByQ3V6QnVYY1lzSnZkdFRscTZlMTVUdG5udFlxY3JjdTRqS1RCLUh6b2FOeE05dElPVXdUSnhCRmpsak5ZaDcxV2VzM1AwRGh6a254QmRDMXl3N3BqbmE0NVB1TWpqVVNMU1RKRkU2RQ?oc=5",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-15T07:44:40+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "보험료"
+  ],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": true,
+  "companies": [],
   "orgs": []
  },
  {
@@ -10328,6 +15248,28 @@
   "orgs": []
  },
  {
+  "id": "dc206681ee137d94",
+  "title": "美 생보사 사들인 사모펀드, 보험료로 기업대출…부실 땐 계약자에 ‘불똥’",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3cFRkeUVKRlc5djh3a3UzLWM3Z3Z1cUJHSWdjejRjckV2VnNTOS00SUhQWjdqSnFPVHA2WDljbUJjLTZIcjRJbFBsdl9zRnpTNUFpWk12ekk0RFktQ29NQmwwd3l1MmRsLWtrRnl1Y0RFQmvSAXdBVV95cUxNdHhBSDB1NFd0czlHTGx2SVZwNUZlVUllUEd1TDRUMVZKamNqNXoxR0M0QkR2TG04NFZlTmRqaG1lalU5Njh0djU2bXJiM01za29NSFJhcktNbVAzY2JHaHNKUWlLNWFnZkRpNW5EQkJGUDdQbWktTQ?oc=5",
+  "source": "핀포인트뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-15T06:25:32+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "생보사",
+   "보험료"
+  ],
+  "score": 3,
+  "feed_name": "생보업권·외국계",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "567acef78b28da18",
   "title": "AIA생명, '대한민국 착한 기부대상' 행안부 장관상 수상",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VYmpQcE4tM2MyQW8yYzNyMWxlbTJCRlNJSlZreENBN0Zub2pjd2EzZlBsZXI1X0ZDa2I0aHI0TUpMbS1MUXEzY3dEZjBfWU5ENm9GVzZyNW9sbzBo?oc=5",
@@ -10831,6 +15773,29 @@
    "하나생명"
   ],
   "orgs": []
+ },
+ {
+  "id": "45bd16ff85beb7c2",
+  "title": "금감원 보험사기 특별신고 155건, 포상금 최대 5000만원",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JdkZWQUROR0JZa0RPREt5cXdWeXJVS3lLcjNLZzdfMGxaVzdOSFN1RGpSVjZOTFdYNVNZVG0zTE5ST1huWFFPUzB3VzU3dkY3c2s3YVp5SGJJN0pHUnZiMGVfbVBhRFZGaE10V1hLNFhULXVabF9r?oc=5",
+  "source": "AMEET MEDIA",
+  "source_type": "media",
+  "published_at": "2026-12-15T05:37:25+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "위험관리·재보험",
+  "sub_categories": [
+   "제도·회계·건전성"
+  ],
+  "tags": [
+   "보험사기"
+  ],
+  "score": 3,
+  "feed_name": "자동차보험",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
  },
  {
   "id": "397571b98956f1db",
@@ -11639,6 +16604,27 @@
   "orgs": []
  },
  {
+  "id": "593edc6ffeb54d40",
+  "title": "AI로 불법금융 잡아낸 금감원 민생침해대응총괄국, 적극행정 최우수상",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tSnJ6RVZKbnQ4UjZZTGxvOGpfTVMybFlCMlp6NVdLLW1WR1J4RlkxZ0NxbFp5UU9zV3FQNTFYMTVTaEtSa2VOTTdNeFpENGV0TVQycmttWTQ3bzRmbnhsQzRyVEY3ekYxb0930gFwQVVfeXFMTmwtNktNbzZCRXBSTWdrWHotRHdtMmpKOU5kd2ZQT2hadTRMTWFLUkZrVVRUak5oeGVYanRXWkVxVEw2LTVPZkREZFo3QlVIMVdnTS1rTlU2Ukpncmt5YW1ydDh0eGpGWk9JNDYzbTN0RA?oc=5",
+  "source": "머니투데이",
+  "source_type": "media",
+  "published_at": "2026-12-15T04:42:47+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "AI"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융감독원",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
   "id": "f766406e2693fa38",
   "title": "금감원, 보험사기 특별신고 155건 접수‥포상금 15억 8천만 원",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RYVZsTEJoLUtvdjBJN2QxVTh5bmpQd1g1OUNMSWFKRGVranUxZ1hmZ01rS3ZReEdPa3BHZ0JlSGtZM1BNdE42X0dwRmJ0YklRbDgza0dXbjVRWUVIVUxHczZwUEM0T0wwNk5qSy1Rc1phVEV3dlHSAXZBVV95cUxQYS0xTHAzeGtRU25yX3JTalNISjhyeU1SZ3V0N05nRU5Cal9Xa0lIM2pNNEkzd2I3ZmE3dzYzQUlMNVJnaFlTSUpSQXlzY1BkdEp6RURLdlBpUDl3Z180b1VkUHllcTRZcmxVVF9scFdneFdWYmxR?oc=5",
@@ -12310,6 +17296,28 @@
   ],
   "score": 4,
   "feed_name": "보험매일",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "096c1a6e479225df",
+  "title": "데이터센터 한 곳에 56조원…보험사, 자연재해 위험 분산 위해 재해채권 발행 검토",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sRlJSQWdWWVl5LUN1MmlTZVQwTHMtU1dfSUZzb1FaWDN0eXluVXdMdTNzSXY5SEd0bUlZdEZPblBnWVp4OXBFOExWOXNDb0pxVkVyWUJzMl9RYU9hLXMxM0tGamVTaEhybVE?oc=5",
+  "source": "임팩트온",
+  "source_type": "media",
+  "published_at": "2026-12-15T03:15:34+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "금융시장·자산운용",
+  "sub_categories": [
+   "위험관리·재보험"
+  ],
+  "tags": [
+   "자연재해",
+   "채권"
+  ],
+  "score": 3,
+  "feed_name": "재보험",
   "relevant": true,
   "companies": [],
   "orgs": []
@@ -13111,6 +18119,30 @@
   "orgs": []
  },
  {
+  "id": "868c92c61965ea61",
+  "title": "KDB생명, 신계약 수익성 높인다…'채널·상품' 포트폴리오 손질",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5NkU3aGFBUXM4OVZDM2RXNHpwUXM2RWZSTkFpVHZvdnhqcW1ZemxzN3lMaFJMMi1lYW95aEYyM0IzRmhWLWtsOHdXZw?oc=5",
+  "source": "Daum",
+  "source_type": "media",
+  "published_at": "2026-12-15T02:40:53+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [
+   "생명보험"
+  ],
+  "tags": [
+   "신계약"
+  ],
+  "score": 3,
+  "feed_name": "생보사·중소(국내)",
+  "relevant": true,
+  "companies": [
+   "KDB생명",
+   "DB생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "e0e9b4a89717690c",
   "title": "퀀텀에이아이, 신한라이프 ‘AI 개발 에이전트’ 구축 시동",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBeEJCa29vRnY2UnF0UkRtSDYtakZOTHYxRkJxcHJRR3dvSWd5MmFtMGstVXpURnpSSU82MW5CbzVHUWx6SkxBZ1VLX1FrdlJjTVBCbXR6Q05IOWlVUjg0cHFKNXF3eGRBa3c?oc=5",
@@ -13132,6 +18164,27 @@
    "신한라이프"
   ],
   "orgs": []
+ },
+ {
+  "id": "1def8dfe687f9689",
+  "title": "PG업 정산자금 보호 및 경영건전성 확보를 위한 ｢전자금융거래법 시행령｣ 개정안 국무회의 의",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdTJRSXZzOE9Zb0tNbFhRM1NLcWJ4UF8tZ3NOVnpHUmxoN09UWk1PUWN6OWhTbFdJTWNFRVFYam8xbWlpSmR5ZDNLY0lJU0pQUDRZYVdvTmRmcHNFVVFMUC1DaC1jMXNGUnBQVzA4RC1rX011UFVhVWQ2RVJNRjVNaFZSdVNGYkREalRqU3Vn?oc=5",
+  "source": "금융위원회",
+  "source_type": "press",
+  "published_at": "2026-12-15T02:39:06+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "건전성"
+  ],
+  "score": 2,
+  "feed_name": "금융위원회 검색",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융위원회"
+  ]
  },
  {
   "id": "496fd037950454ad",
@@ -13991,6 +19044,26 @@
   ]
  },
  {
+  "id": "1614253fa0c461a0",
+  "title": "삼성운용 'KODEX 주주환원고배당주', 삼성전자 7.40% 신규 편입",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrdEdnQnpKdy1XNk02X19BdWswYkZ4Z0VDTGZmbF9XUlp4aUM4b2Y2QV96aUVpQ1dJRDdhaXMzckxhZTlya05kMlhXbFNOejJXenUwQjB3UlBpdm1PQjhlT9IBeEFVX3lxTE5Ea3RoTFJ5a2FWenU5QjVyLVNPOEV5WDhRSEd5Rk9uUVZwOXBZamRwXzlTM2ExSTA4a2k2N2Q3UDVWdkZScFhydXgtSjA0OFlSd0xMOV9CUmdlMFJHNVBIdl9lNnduUEc1RUdJSUgxTEV1dFFaZ0hMSQ?oc=5",
+  "source": "뉴시스",
+  "source_type": "media",
+  "published_at": "2026-12-15T01:28:54+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "주주환원",
+   "배당"
+  ],
+  "score": 2,
+  "feed_name": "주요 경제지·금융시장",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "9b373da6ed3d5a05",
   "title": "AIA생명, '착한 기부대상' 행안부 장관상 수상",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeDJwNklydmNLX1QtSHdHYjFBU24tOERpbmRTZ3JmaXBaMkUyYTF0SlNWZUpUZTlFNG1rMXU2OV9rMkVnOEluNnNKbXRDa25ieXZuLUotQ25TOEU4MmdSVVdrcDd2SnliWHBjYmJFNkHSAXRBVV95cUxPZVMyX0lzeGJvTXotbUtUMmhENDZMeXVhZzJSQVlZLVp1bllMMkh5blJiMlpwcVpsbEprRW9QZ0xXYncyV1Q2MW1JdWUtTlJMMUxXaXFEQm5tUkpRc281d0hQUVRZbHNWQzlTNG5XRW1TRmdlbg?oc=5",
@@ -14679,6 +19752,29 @@
   "orgs": []
  },
  {
+  "id": "9c2fec971b3072ff",
+  "title": "이경근 한화생명 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41dXdhQmxNaW5POU5zS0hMbTlpcWRfZFl3ZnV1cXduQmk3Z25tQUtUY3I5dS1KTnJLYkF0S0Jxanp1dVNPUUhDY1RXTWtEalQ0UXpuaGh1bXJMOWpoeHRkQVpSTWFxaEZMam5B?oc=5",
+  "source": "일간투데이",
+  "source_type": "media",
+  "published_at": "2026-12-15T00:47:34+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "캠페인"
+  ],
+  "score": 2,
+  "feed_name": "생보사·삼성·한화",
+  "relevant": true,
+  "companies": [
+   "한화생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "847e9d1db41cbcf0",
   "title": "AIA생명, 제6회 대한민국 착한 기부대상 행정안전부 장관상",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kQ1J3OTlfby14LTljVmZiNjlUZ0JxVUZFNVQzaE81TzdDSHdMbW9RQW9mUlNQSEwwWC1PV3g4OUo4WDhDcmVWc0FBVlBWMTVuVmdIakdDTjZ1cU9kR0Q5Z20xZTEzV3JXZXlSTnpxSG1DaFhV?oc=5",
@@ -15108,6 +20204,25 @@
   "orgs": []
  },
  {
+  "id": "88fd61a12087ba8c",
+  "title": "AIA생명, 소아암 환아 지원부터 마라톤 기부까지…행안부 장관상 수상",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QemRHYkhKSTg4UmVTaUtrN0c4OVRUNER1aU9xTG9aalYyRkR6aGZMaW9wVVY4bGphclAzQWNaeE5XTF8taFRCYzlWemZ4elZZUWJFLWhaWmlOZw?oc=5",
+  "source": "파이낸셜뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-15T00:02:10+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "생명보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "생보업권·외국계",
+  "relevant": true,
+  "companies": [
+   "AIA생명"
+  ],
+  "orgs": []
+ },
+ {
   "id": "10a849dd0d5defec",
   "title": "AIA생명, 소아암 환아 지원부터 마라톤 기부까지…행안부 장관상 수상",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96VUJUQWcxODFqakE0aVo1ellIWC1UYmRhcUpMUzJObUs3eG83NVI4WHNEcjN0WFZnOHQtX3IzemMtdjdyMVdXeVF5MGo5ZDJkTTBhSWdCSVVrUWFudEQ1bQ?oc=5",
@@ -15448,6 +20563,25 @@
   "companies": [
    "ABL생명"
   ],
+  "orgs": []
+ },
+ {
+  "id": "8e0a42a1b2648496",
+  "title": "반도체 운송차와 사고 나면 수백억 배상?…자동차보험 사각지대",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0UXVKMlM4bjRuSnhvVVd5WnF4LTFrVFUweXh0MW5lb2JneGs5Ny1Ib0RmN05XOWZVR0hDU0tsZ2pDV2RiSmxjODQ1OXczcXRsMHVpOXNLenkxUW8yR3c?oc=5",
+  "source": "아시아타임즈",
+  "source_type": "media",
+  "published_at": "2026-12-14T23:19:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "자동차보험",
+  "sub_categories": [],
+  "tags": [
+   "자동차보험"
+  ],
+  "score": 3,
+  "feed_name": "자동차보험",
+  "relevant": true,
+  "companies": [],
   "orgs": []
  },
  {
@@ -16273,6 +21407,23 @@
   "companies": [
    "현대해상"
   ],
+  "orgs": []
+ },
+ {
+  "id": "48bafe1317d8dc5d",
+  "title": "우크라이나 SAMP/T NG 4개 포대 도입…치르콘 요격능력·아스터 공급이 관건",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSbDN5Si01di1rTFlabUttU0lRbmIzR0RvV21DZmZaZlN3UWhWNUJWQW1FMmxFOGVrTV9pcFh5M2pocnVEcG4xaE5wT09nU0xOWDVqd0pwQUNIMFpraUZuQU5lcDJvZm1fYUI1WndtcUIzeFc3dFE?oc=5",
+  "source": "Meta-Defense",
+  "source_type": "media",
+  "published_at": "2026-12-14T16:49:36+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "재보험",
+  "relevant": false,
+  "companies": [],
   "orgs": []
  },
  {
@@ -17902,6 +23053,25 @@
    "신한라이프",
    "현대해상"
   ],
+  "orgs": []
+ },
+ {
+  "id": "a1d0628bdf9aa69f",
+  "title": "내년 4월부터 보험 상품설명서 첫 장에 보험료·보장 내용 한눈에",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05Znoyd3NmNXFsR3FTbzJIckNLNXpnLURibzhNeS16ejVsYzMwV2hXdFRHRkp1YnV0TzdtT014bXUwNnFuekNGTVVSQUxSVXp5QUpKT0N2c1F2cHBVNHlnTW5SVU9iNWU3OGJDSTJkWQ?oc=5",
+  "source": "경북일보",
+  "source_type": "media",
+  "published_at": "2026-12-14T08:22:01+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "보험료"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융감독원",
+  "relevant": true,
+  "companies": [],
   "orgs": []
  },
  {
@@ -20486,6 +25656,25 @@
   "orgs": []
  },
  {
+  "id": "00cc198c565c7399",
+  "title": "보험 상품설명서 첫 장에 보험료·환급금…내년 4월 개편",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41N19zc2xEWVNpT0IwUlllSFNHRV8xNTlyNjVwRVNhR2VDNDlKWVZjZFV3WGUtQ1hNVFBKT2ZPc09qd0ZralNRbUh1YllkWVdkNlIzanpXTm15WXJQUUNlczQ4M3RvaXBySzNv?oc=5",
+  "source": "데일리 이코노미",
+  "source_type": "media",
+  "published_at": "2026-12-14T06:10:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "보험경영·판매",
+  "sub_categories": [],
+  "tags": [
+   "보험료"
+  ],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": true,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "e46ecb73cbde75b1",
   "title": "신한라이프, 소비자중심경영 6회 연속 인증…고객 편의성 강화 성과 인정",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmUGdrQWZrMU0xamtaZmRkQVFpR1Y2OUxhbFV0OVZlMDhEdnJ3YjhDNUJMakxmbDRNNU0wdm1kMHJvMVRCQXpheV9iRjduN2U1N2VQcnQzM0g2dXJ1eHV6TkktVGdzRWVSVDFVaXZJQV9wQdIBckFVX3lxTFBmUGdrQWZrMU0xamtaZmRkQVFpR1Y2OUxhbFV0OVZlMDhEdnJ3YjhDNUJMakxmbDRNNU0wdm1kMHJvMVRCQXpheV9iRjduN2U1N2VQcnQzM0g2dXJ1eHV6TkktVGdzRWVSVDFVaXZJQV9wQQ?oc=5",
@@ -22036,6 +27225,23 @@
   "orgs": []
  },
  {
+  "id": "c3d5aa16791d253c",
+  "title": "“살 때는 좋았는데 팔 때는 눈물” 중고차 가격 뚝 떨어지는 4종",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EOGEtWE9xdmFoRV9SaWRPTzJxcm85SXM4a0pILXNzcjdDNHFCckYtWU5iMmxTNm5DN1BjWGJGbVVDZURpd2VzWV9McDBHNzdUYUM4TnV1cGZuV3dzQWdmbUlNbFRxZTIzellmUU1QZGTSAWtBVV95cUxQV2RfLWFycGVjTU5ac2JyYU5wSEtyc1o2NjNqaE1kRW5IUno1aGRIc0VxblFweUlUSld3cWl2bXZwRDlhVFkxeWFBZzM5UnlacUVuSldkcks0bE1QcG5WSWdZTmhnc1lMY2ZrUQ?oc=5",
+  "source": "더드라이브",
+  "source_type": "media",
+  "published_at": "2026-12-14T04:47:34+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "기관·보험개발원",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "abe36d0308f485ea",
   "title": "[뉴스워커_신한라이프] 소비자중심경영 6회 연속 지정…금융소비자보호 책임자 전무급 격상",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yU3BIUnJkWE1NZFBiUndFVko0R2FpNXYtNlpJVGhSVC10MzZvbkJQWkp0SUpWYmc5YnB5aGhqWEhXWTZIT1V2a2E3ZUd0X0ZCaHMyZHFWX2FQbmFGeDFQMUZOcWZGS1g3VnNnYXFyTXJjQ3hX0gF0QVVfeXFMTzJTcEhScmRYTU1kUGJSd0VWSjRHYWk1di02WklUaFJULXQzNm9uQlBaSnRJSlZiZzlicHloaGpYSFdZNkhPVXZrYTdlR3RfRkJoczJkcVZfYVBuYUZ4MVAxRk5xZkZLWDdWc2dhcXJNcmNDeFc?oc=5",
@@ -23179,6 +28385,27 @@
    "한화손해보험"
   ],
   "orgs": []
+ },
+ {
+  "id": "f92506afbb4d0412",
+  "title": "금감원, 보험 상품설명서 전면 개편…중복 약관요약서 폐지",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhdjlqcDlwaVpzdTZNT0RtUkJYaVJlYy1PY0cyTmhhNmJZM2ljaVI2UGc4bHNhUk1UamVvbGItZldvcHVmUjM3b1VhQVVzcHIxeHlfaHVObGFsYXdKNDZyXw?oc=5",
+  "source": "라온신문",
+  "source_type": "media",
+  "published_at": "2026-12-14T03:28:16+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "제도·회계·건전성",
+  "sub_categories": [],
+  "tags": [
+   "약관"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융감독원",
+  "relevant": true,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
  },
  {
   "id": "94f4b2790cd14291",
@@ -26091,6 +31318,27 @@
   "orgs": []
  },
  {
+  "id": "865bd9f5d937676b",
+  "title": "한화손보, 공정위 ‘소비자중심경영’ 10회 연속 인증",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11OU1kNjBrZk9BejdaeDc0VHY5QTQtRHNyeUtpYWlEeVczMHYydm9RZmNaaGZRY0E0MHd0WUgxVHc2M3V5VTlQcHhqREVtRXh0WjBjWi03M0d1WFJEbTNsVTBnUHhLSUZwMUM4WtIBcEFVX3lxTFBHWVFWUk5XeWhuRjgxV3lhT2R2ckxPWE04ZG5NYng5SW02ZGRSX1lPaDVtcWU1dE1Pb2RTSU1EU1ZCOWNIYkdpTkNjRlo2bTJuQ2tZR3QxYklJS3NfdmY2VFBWeWotbHNFN0VYSUtIVFQ?oc=5",
+  "source": "뉴스케이프",
+  "source_type": "media",
+  "published_at": "2026-12-14T01:26:58+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": [
+   "공정거래위원회"
+  ]
+ },
+ {
   "id": "541f195e68d5664b",
   "title": "KB손해보험, 자립준비청년 ‘런런챌린지’ 6기 마무리",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05eG4xWFl2dVdMNF9jaUU3TFRqbkpRNXlpWExxRUp4VVlPWWZ0TkR5OFE3RHJ1RGo5ZUhaQi1CQ19JSWN3akxKbG5XNGR6aWd6cmRZcVNiNnZ0Ym9uT0t1NTd5TWxydVdJNzVkLU5OZGZUVWfSAXdBVV95cUxPeFlXWkNCNThJSWZuZnBnbXVkajVYcWVNbmwydG1MS0FMVDNDWWR0SEpHaldhcTlORHFSdHBLT2ZrRERIeUlWdXFqSFo1bXFzb3l4WUF3WWJLUllLUU5xX0RjRVZUSUFadXo3bElmSHNFWWNfRlhtcw?oc=5",
@@ -27485,6 +32733,25 @@
   "relevant": true,
   "companies": [
    "KB손해보험"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "f68e634c65fc09f9",
+  "title": "한화손보, 소비자중심경영 10회 연속 인증…21년간 자격 유지",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51Sy0wQlgzZXdyeHFjTmlmT1R2R0s5OFNGT2RkMnlnSGt2QmZyWTd1QVNsSkk5Q3FHOEkwQU41dzRqc01SNGRnYm5kaHUwd3kwb2RHZGJKR1ctMGpXakRoUkFuMFJSQlJKclZ3clI5SnJCZw?oc=5",
+  "source": "중앙이코노미뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-14T00:20:27+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
   ],
   "orgs": []
  },
@@ -30152,6 +35419,23 @@
   "orgs": []
  },
  {
+  "id": "051970161546e115",
+  "title": "리옹 대 마르세유 (1-2) 경기 결과·하이라이트·골 기록 (리그1) | All Football",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VNjZfelFyQTJKeUllWVRNcmhSdTRaMkdvakVvUmZ5bWxIS2V5eUZEUTFLclJ1b05qYjJ2SXB2QXFUZUdiWlNaUTJHTFZfUkhQ?oc=5",
+  "source": "懂球帝",
+  "source_type": "media",
+  "published_at": "2026-12-13T14:27:16+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "재보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "bd89f3bb42ded3a4",
   "title": "나폴리 대 AC 밀란 (1-1) 경기 결과·하이라이트·골 기록 (세리에A) | All Football",
   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqV29lVzR2cWNMWWJWOUxLSkVxT1NXeGdDSTdDSndiYWEtM2t3Nkc1cUtBRjNQc0pyWnpBLU1OWko0TmQ2MF9vUFY3QmxYZ2Rl?oc=5",
@@ -31753,6 +37037,40 @@
   "orgs": []
  },
  {
+  "id": "84cd9bc0c29d9252",
+  "title": "PVF-CAND 대 꾸이년 빈딘 (2-1) 경기 결과·하이라이트·골 기록 (V리그2) | All Football",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5seC1SQkpGRWlqRmg2YU56aVRDNGtmd0RRY1dPTEY3V0MwLTJ2cWRGTTlURXpKVDVoZWFsQkk3eDZ5bTZYS0NPNTFrTG5pb0cy?oc=5",
+  "source": "懂球帝",
+  "source_type": "media",
+  "published_at": "2026-12-13T00:27:49+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "재보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "9725c31679701e7b",
+  "title": "Taichung Rock 대 Taipei Athletic (2-3) 경기 결과·하이라이트·골 기록 (타이완 풋볼 프리미어리그) | All Football",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aTUNTRkNNbDBNM2VQbnV4ZDhnQkVacHd4UHZ1bFZKdGRLRnZ3NExVeS1oU292MHlVVWJaTm9iZnVsRVR5ZmtZQWVKeUg2aGYx?oc=5",
+  "source": "懂球帝",
+  "source_type": "media",
+  "published_at": "2026-12-13T00:27:47+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "재보험",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
   "id": "5aff234793e39f77",
   "title": "아틀레티코 마드리드 대 발렌시아 (2-2) 경기 결과·하이라이트·골 기록 (라리가) | All Football",
   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FdndRanp6R1Y0UjRMZ1ZDNkt4WmZMODJSaEJDbkd0WmU4cXVCV09mRktKVzVCOEk4dUx5dmt1dFpWMFNOVWhsTDNtT1llMHNv?oc=5",
@@ -32887,6 +38205,26 @@
   "tags": [],
   "score": 2,
   "feed_name": "손보사·삼성화재(그 외)",
+  "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "3b7e3f8ee0c5fb9a",
+  "title": "수입수수료 10조원 돌파에도 커진 규제 부담…2026년 ‘GA 시장’ 흔든 10대 이슈 (영상+)",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lVUZVcFJCUmEwNkpVQ3pDNTJIby1IUlB6NDRpb0RZVGpRSW1OYUxSTjVxZWhXdktPNjB6QTVqMHZjdDN3T3duN29GQmFyVjhEalNFLV9aWWhPcXBBYTQ4M0I4RndBRDhmZHlmUTFtMA?oc=5",
+  "source": "보험저널",
+  "source_type": "media",
+  "published_at": "2026-12-12T08:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [
+   "GA",
+   "규제"
+  ],
+  "score": 2,
+  "feed_name": "기관·금융위원회",
   "relevant": false,
   "companies": [],
   "orgs": []
@@ -35653,6 +40991,29 @@
   "orgs": []
  },
  {
+  "id": "7dee932310bd7417",
+  "title": "[인사] 메리츠화재 2027년 임원인사 9人 면면…디지털·경영·영업 전문가 발탁",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDbFc0ZGRpR2NLeEZhdkN1N3RYang4VzZSc1RUanpVNExOaDlVeGpvRXVlNlk2UWxoSDZDcUJBbU1Xc3JWUUg1Vkk5U2Jwa0JodjFCaS1TTm53cUhNVG9VWTBGZFA?oc=5",
+  "source": "https://www.ppss.kr/",
+  "source_type": "media",
+  "published_at": "2026-12-11T09:19:46+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "보험경영·판매"
+  ],
+  "tags": [
+   "영업"
+  ],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "메리츠화재"
+  ],
+  "orgs": []
+ },
+ {
   "id": "6a8fbea9a9fcd26b",
   "title": "2년 전 후순위채 주문 '0원'이던 ABL생명 : 우리금융 편입 뒤 2천억 원 몰렸다",
   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0SGpGamEzZDdlTGNUaDZaLTYteWtMRklzb043Q2U0WTFNS0VmSm1CUFliM2ppUmV5clJJ?oc=5",
@@ -37165,6 +42526,25 @@
   "relevant": true,
   "companies": [
    "삼성화재"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "0da4e4a132e0e99d",
+  "title": "한화손보, ESG 자원순환 어워즈 ‘기후에너지환경부 장관상’ 수상",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SMlpTR2g1RW92Rzg2WDIzRXlJbEh4TllMa0dwMnlLSXl6aXZhUG5RRXRQd1AxZ052OHlWZnBZZEFLR3k0QXN6UmIzcWdWZHRsQzNUZNIBWEFVX3lxTFBHTjlQVU1FcDAxTFdiMl9PZGRLbmMzU29HSWstcndoNWFsWXJJOGdFWEZ3X091RkMwUmc3Wk5wcXBnbnhhTW93ZFhScVc3NWtzcTc4MDV2LTk?oc=5",
+  "source": "미디어펜",
+  "source_type": "media",
+  "published_at": "2026-12-11T07:23:16+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
   ],
   "orgs": []
  },
@@ -43018,6 +48398,25 @@
   "orgs": []
  },
  {
+  "id": "8dabb3d6a2bf84d8",
+  "title": "한화손보, 자원순환 어워즈 장관상…폐사무기기 97.9% 재활용",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CWi00TkhJNE5GYk0yMnFPVGl4Y0hqNC1IMU02N3MyWlJERllQUWRaeHIzZlE5dDIxcktfcExPNlZLTlZ1V0YyYjFudmgzSTdSXzdXT284RXlld0tfMG1EX0p5eGhZTnJJTWxfMGtoWVEzUQ?oc=5",
+  "source": "중앙이코노미뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-11T00:15:39+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
+  ],
+  "orgs": []
+ },
+ {
   "id": "1eccb8ddaceb2312",
   "title": "현대해상, 페달 오조작 방지장치 장착 차량 보험료 할인 추진",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRWDVKVVU5TDFDdW92b2dpcVI0clBxNWVUU25sLTY2Q29lckFQdk1ZcHNrZ2NObEdtS3EtV3ZKdHBCYTBIRVhNa0sxZ2R1TUlPc0x1M096aUJDYk85T1NMWA?oc=5",
@@ -43902,6 +49301,25 @@
   "score": 2,
   "feed_name": "손보사·DB·KB",
   "relevant": false,
+  "companies": [],
+  "orgs": []
+ },
+ {
+  "id": "ffd51d601e1a8815",
+  "title": "“소비자 편의” vs “불법 알선”…‘변호사 연결’ 운전자 보험 두고 보험업계·변협 공방",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEI0XzNYZVVnLWRQM2lXcGtlZzFfZVFNdlZXLTBpSWlVeERWQld4Z3ZUZklYemhvUW8tc0lGR0xFdTZHNTE5Yk1qNFhOS0JjT1lfdER4TF9zRjZ5cUlnUnZnemRPYnAycldid2IwbDN1VG53OTJ1dVVXQmoyWFJybTJyTXRXeld6dTVn?oc=5",
+  "source": "조선일보",
+  "source_type": "media",
+  "published_at": "2026-12-10T23:36:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [
+   "운전자보험"
+  ],
+  "score": 3,
+  "feed_name": "손보업권",
+  "relevant": true,
   "companies": [],
   "orgs": []
  },
@@ -47231,6 +52649,25 @@
    "AIA생명"
   ],
   "orgs": []
+ },
+ {
+  "id": "ce0b81c50c21f9db",
+  "title": "DB Securities/Supplements to the Universal Shelf Registration Statement (Other derivatives-linked bonds)/2026.12.10 - DART - Repository of Korea's Corporate Filings",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpMlMxRHFPQnFibDFwZ2xGQjBjckdHNVhEYnI2TmxhUy1mQ2tVV3NwT2hnd21MdnZOeFhveGk3RUVBZXU2M19sakxycUxmMTBXc1dIUWhFdWhEZnBBbU5tal9WSVJNVUFYMWRoN1hQQTlla1Jx?oc=5",
+  "source": "금융감독원",
+  "source_type": "press",
+  "published_at": "2026-12-10T08:00:00+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "미분류",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "금융감독원 검색",
+  "relevant": false,
+  "companies": [],
+  "orgs": [
+   "금융감독원"
+  ]
  },
  {
   "id": "0c1b3a8314017bb7",
@@ -51827,6 +57264,29 @@
   "orgs": []
  },
  {
+  "id": "dc80b017bac9ac58",
+  "title": "메리츠화재, 금감원 민생금융범죄 유공 시상식서 기관·개인 최우수상 석권",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JZlMzbGxxSDJlN1hnZ2xMcTJ4bWUtamV1anEwNkVVTWdZdHpKTDNRcDdwNGdYQVpUSzM5Vl9renE1ZEVybEFGLXRWQS1obThhSkRTQmNPOFlKYVVHUmxRanVLcHVnTnZ4NlE?oc=5",
+  "source": "컨슈머타임스",
+  "source_type": "media",
+  "published_at": "2026-12-10T04:45:29+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [
+   "제도·회계·건전성"
+  ],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "메리츠화재"
+  ],
+  "orgs": [
+   "금융감독원"
+  ]
+ },
+ {
   "id": "4df751d8f2e7a7c4",
   "title": "무보·카타르개발은행, 방산·에너지 해외 수주 지원 강화 '맞손'",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUWoyNEJuOWtuYVF4anlvcVp1dlpUd3NlcnYzUFpERkZrVldtNUFfd1FESEgzZW1FVTJKdDhXZVNsT0V5cWRWSVBMX0gwWGR6TE1zSW1wb0xJSXZvdzY0WUtWU0dVc2o4TzAxTUlMWkNhcGRHeXVsU3FvQ21Da2pDMmU3ckE?oc=5",
@@ -51945,6 +57405,25 @@
   "relevant": true,
   "companies": [
    "신한라이프"
+  ],
+  "orgs": []
+ },
+ {
+  "id": "ca69bcb02a168d6e",
+  "title": "한화손해보험, ‘여성 웰니스’ 디자인·광고상 수상",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HVVU4WTcxU1pQRWFnRnRYTVdZVGVjZTJEVHNKR3hlck5YczNkVVAwU3VDQ3owSWl4MEdmMFBYTmZQbEllTG53YlBrVl9rX1NGNVo4Vl9hNlJvS3Z5ckJaaGN4UUZOcUpJZ3hIRWRURFBxTnPSAXdBVV95cUxPYUlCdmFMbkpmenowZWp5NGdnQ09XamNpcHg0ODJVOGl2LUhuZEQ2MlhIOGNUTk9KS3JIbU1KTHE5RWhHVldZN2pRU0hqSlJjNGFYdVBIbXZHdlFsMkp0TjY5cGJ0WFFEeXRJTFZnRWV6QkZLQ1JuWQ?oc=5",
+  "source": "핀포인트뉴스",
+  "source_type": "media",
+  "published_at": "2026-12-10T04:40:51+00:00",
+  "collected_at": "2026-12-17T01:35:41.853040+00:00",
+  "category": "손해보험",
+  "sub_categories": [],
+  "tags": [],
+  "score": 2,
+  "feed_name": "손보사·메리츠·한화",
+  "relevant": true,
+  "companies": [
+   "한화손해보험"
   ],
   "orgs": []
  },
